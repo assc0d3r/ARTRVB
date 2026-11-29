@@ -473,7 +473,6 @@ patches-source-host = "github"
 patches-version = "both"
 brand = "TradingView"
 arch = "arm64-v8a"
-arch = "arm64-v8a"
 inclusive-patches = false
 version = "auto"
 build-mode = "apk"
