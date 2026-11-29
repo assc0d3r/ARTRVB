@@ -71,14 +71,14 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "242228534f126de33be791166493abc1",
+      "ch.protonvpn.android": "f88cd645429225fda1c67e19ec32af3c",
       "com.tradingview.tradingviewapp": "a01105d267a5d61e5ff09a8d2741b72c",
-      "shared": "2184b36ce31d92f8f140d400406c8ca3"
+      "shared": "76fa0533ceefec573ecab359a7411259"
     },
     "stable": {
-      "ch.protonvpn.android": "5eb5c6f8f089b018459d8d46c835cdd4",
-      "com.tradingview.tradingviewapp": "3e84dc7efc4daf9280521a2f1211a377",
-      "shared": "03ee10bbbb20579665be4d1433cb3c3c"
+      "ch.protonvpn.android": "f88cd645429225fda1c67e19ec32af3c",
+      "com.tradingview.tradingviewapp": "a01105d267a5d61e5ff09a8d2741b72c",
+      "shared": "ea401e7c168367af4cdf7a15cd74b85a"
     }
   },
   "hyzor/hyzor-morphe-patches": {
