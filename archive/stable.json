@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-11-29T21:13:33Z"
+    "publishedAt": "2026-11-29T22:59:51Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -926,10 +926,10 @@
       "subVariant": null,
       "packageName": "pdb.app",
       "patchSources": [
-        "madushas/patches-0.7.2.mpp"
+        "madushas/patches-0.7.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/madushas/pdb_patch/releases/tag/v0.7.2"
+        "https://github.com/madushas/pdb_patch/releases/tag/v0.7.4"
       ],
       "appliedPatches": [
         "Allow standalone install (split-less APK)",
@@ -957,8 +957,8 @@
         "Spoof app signature",
         "Spoof install source"
       ],
-      "originBuild": "260310",
-      "publishedAt": "2026-11-28T02:45:11Z"
+      "originBuild": "260320",
+      "publishedAt": "2026-11-29T22:59:32Z"
     },
     "gboard-gboardpatches-module-v18.0.3.954559732-release-arm64-v8a-arm64-v8a.zip": {
       "name": "gboard-gboardpatches",
