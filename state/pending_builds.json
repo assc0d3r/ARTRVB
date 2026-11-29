@@ -1,23 +1,4 @@
 {
-  "stable": {
-    "Tasker": {
-      "reason": "new",
-      "arches": [
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "b2fd797de09dc8911d0ea11b6530dbf05f7e1146"
-    },
-    "CapCut": {
-      "reason": "new",
-      "arches": [
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "dec9c4c59e66bddbf908cc36b453af2dddb4ae01"
-    }
-  },
+  "stable": {},
   "beta": {}
 }

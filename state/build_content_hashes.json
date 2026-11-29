@@ -115,7 +115,7 @@
       ]
     },
     "proton-vpn-hxreborn-v5.21.57.0-arm64-v8a": {
-      "hash": "65d200aeb286d114bc1edb33a112c2bf",
+      "hash": "7f083d72714e5d2a3686d730b532411e",
       "kinds": [
         "apk"
       ]
@@ -194,6 +194,12 @@
     },
     "spotify-spicetify-v9.2.4.2644-arm64-v8a": {
       "hash": "7968992dc7a70717b41a36220eaa8d19",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tasker-kinoosaki-v6.7.8-arm64-v8a": {
+      "hash": "66c15fd6f4f54a3161474f02e493f4cd",
       "kinds": [
         "apk"
       ]
