@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-11-29T01:17:34Z"
+    "publishedAt": "2026-11-29T21:13:33Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3286,10 +3286,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.90.0.mpp"
+        "hxreborn/patches-1.91.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.90.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.91.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -3308,8 +3308,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260315",
-      "publishedAt": "2026-11-29T01:17:21Z"
+      "originBuild": "260318",
+      "publishedAt": "2026-11-29T21:13:20Z"
     },
     "nova-launcher-mightymich-v89700-arm64-v8a.apk": {
       "name": "nova-launcher-mightymich",
@@ -3788,6 +3788,31 @@
       ],
       "originBuild": "260302",
       "publishedAt": "2026-11-26T22:10:20Z"
+    },
+    "tasker-kinoosaki-v6.7.8-arm64-v8a.apk": {
+      "name": "tasker-kinoosaki",
+      "version": "6.7.8",
+      "appKey": "tasker",
+      "appName": "Tasker",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "kinoosaki",
+      "brandName": "kinoosaki",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "net.dinglisch.android.taskerm",
+      "patchSources": [
+        "kinoosaki/patches-4.1.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/kinoosaki/Kinos-Patches/releases/tag/v4.1.4"
+      ],
+      "appliedPatches": [
+        "Enable Full Version",
+        "GmsCore support"
+      ],
+      "originBuild": "260318",
+      "publishedAt": "2026-11-29T21:13:20Z"
     }
   }
 }
