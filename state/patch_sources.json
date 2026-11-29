@@ -117,8 +117,8 @@
     "stable_date": "2026-11-25T14:36:34Z"
   },
   "crimera/piko": {
-    "beta": "v3.12.0-dev.6",
-    "beta_date": "2026-11-23T08:00:05Z",
+    "beta": "v3.12.0-dev.7",
+    "beta_date": "2026-11-29T05:53:48Z",
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
