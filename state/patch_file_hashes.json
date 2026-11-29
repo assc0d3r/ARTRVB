@@ -36,7 +36,7 @@
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     },
     "stable": {
-      "com.pinterest": "1f8b785d51f4ef318358d2bd6989fdf3",
+      "com.pinterest": "0fb91c4a88da0da72287a753797f99c4",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     }
   },
@@ -71,9 +71,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "da2aff333d4fa6c67a953e1c2170aa01",
-      "com.tradingview.tradingviewapp": "738c8adf55f29537b25718a352514ef1",
-      "shared": "0d10b351bcdf8e66bf34c439d779e2ca"
+      "ch.protonvpn.android": "d688e216bcdacd22cadf5e782aff4f2c",
+      "com.tradingview.tradingviewapp": "a7eea14e4eb831b9a83d88b4b4e66a04",
+      "shared": "4fa789fc0ffc79ba96424170f3793eeb"
     },
     "stable": {
       "ch.protonvpn.android": "da2aff333d4fa6c67a953e1c2170aa01",
@@ -118,8 +118,8 @@
   "madushas/pdb_patch": {
     "beta": {},
     "stable": {
-      "pdb.app": "62f462a94c145145bdb919ec24c3f24f",
-      "shared": "81b1db0acf3d0fc48a7c2df187547191"
+      "pdb.app": "7f872041894d693491fd80f48aa1e845",
+      "shared": "10fa9a0f3e511dd05abed081fc9f4822"
     }
   },
   "mirbyte/morphe-patches": {
