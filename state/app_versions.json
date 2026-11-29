@@ -81,7 +81,7 @@
     "keys": [
       "Pdbee-madushas"
     ],
-    "version": "2.140.0"
+    "version": "2.141.0"
   },
   "Pinterest": {
     "keys": [
@@ -190,5 +190,17 @@
       "GOOGLE-GLYPHCHEMY"
     ],
     "version": "18.6.10.1002251336"
+  },
+  "CapCut": {
+    "keys": [
+      "CapCut"
+    ],
+    "version": "20.3.0"
+  },
+  "Tasker": {
+    "keys": [
+      "Tasker"
+    ],
+    "version": "6.7.8 (READ NOTES)"
   }
 }
