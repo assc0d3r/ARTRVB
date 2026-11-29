@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-11-29T07:19:56Z"
+    "publishedAt": "2026-11-29T21:09:45Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -923,18 +923,18 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "Akash-Sriram/patches-1.19.0-dev.8.mpp"
+        "Akash-Sriram/patches-1.19.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.8"
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.9"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Morphe Core",
         "GmsCore support"
       ],
-      "originBuild": "260307",
-      "publishedAt": "2026-11-27T18:11:11Z"
+      "originBuild": "260317",
+      "publishedAt": "2026-11-29T21:09:19Z"
     },
     "instagram-hushgram-v453.0.0.57.79-arm64-v8a.apk": {
       "name": "instagram-hushgram",
@@ -1260,10 +1260,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.2.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.2"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -1308,7 +1308,9 @@
         "Hide post buttons",
         "Hide sidebar components",
         "High quality avatars",
+        "High-contrast navigation buttons",
         "Home feed tabs",
+        "Immersive mode",
         "Keep feed position",
         "Keep media viewer in subreddit",
         "Keyword filters",
@@ -1334,8 +1336,8 @@
         "Tablet grid feed",
         "Video playback speed"
       ],
-      "originBuild": "260305",
-      "publishedAt": "2026-11-27T14:32:01Z"
+      "originBuild": "260317",
+      "publishedAt": "2026-11-29T21:09:19Z"
     },
     "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
       "name": "sonyliv-android-tv-chiggi",
@@ -1609,10 +1611,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.3.mpp"
+        "MorpheApp/patches-2.5.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -1624,6 +1626,7 @@
         "Bypass image region restrictions",
         "Bypass link redirects",
         "Captions",
+        "Casting",
         "Change form factor",
         "Change header",
         "Change picture-in-picture actions",
@@ -1711,7 +1714,6 @@
         "Remove background playback restrictions",
         "Remove viewer discretion dialog",
         "Replay slower button",
-        "Restore old Cast behavior",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -1745,8 +1747,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260311",
-      "publishedAt": "2026-11-28T13:48:19Z"
+      "originBuild": "260317",
+      "publishedAt": "2026-11-29T21:09:19Z"
     },
     "google-photos-akashsriram-v7.99.0.1007655401-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
