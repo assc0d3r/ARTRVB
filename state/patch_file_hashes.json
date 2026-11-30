@@ -32,7 +32,7 @@
   },
   "browzomje/browzomje-patches": {
     "beta": {
-      "com.pinterest": "6310954145bab23c37ea00c2a86d905f",
+      "com.pinterest": "1e5e7cde353620cd5f09c1e5052b9156",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     },
     "stable": {
@@ -71,9 +71,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "bb47dc07efbaa2b181fcbe3cfa51afa9",
-      "com.tradingview.tradingviewapp": "2e4a198f7bfac9f6b0b2a565463dbb36",
-      "shared": "2b1278a7f4022c89607cae26b84e1277"
+      "ch.protonvpn.android": "d8a4f30ca5b5ee3184fa87894d2694a7",
+      "com.tradingview.tradingviewapp": "f3ed29f41bfe37fd006ef939b0c50c86",
+      "shared": "69c9075459c3d8c8b6ae0e186496c38e"
     },
     "stable": {
       "ch.protonvpn.android": "bb47dc07efbaa2b181fcbe3cfa51afa9",
