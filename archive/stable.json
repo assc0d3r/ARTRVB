@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-11-29T22:59:51Z"
+    "publishedAt": "2026-11-30T08:14:29Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3391,10 +3391,10 @@
       "subVariant": null,
       "packageName": "com.facebook.katana.hush",
       "patchSources": [
-        "SysAdminDoc/patches-0.25.0.mpp"
+        "SysAdminDoc/patches-0.26.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.25.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.26.0"
       ],
       "appliedPatches": [
         "AMOLED black theme",
@@ -3426,6 +3426,7 @@
         "Following feed on Home",
         "Force dark mode",
         "Frame step",
+        "Friends no longer on your list",
         "GmsCore support",
         "Hide AI-detected posts",
         "Hide Menu promotions",
@@ -3482,6 +3483,7 @@
         "Open links in external browser",
         "Open on a chosen tab",
         "Photo carousel",
+        "Pick the app icon",
         "Picture-in-picture",
         "Pinch to zoom",
         "Post action buttons",
@@ -3491,8 +3493,10 @@
         "Resume long videos",
         "Round stories tray",
         "Sanitize sharing links",
+        "Save files to Downloads",
         "Saved button in search",
         "Search date range",
+        "Search inside profiles",
         "Search posts tab",
         "See who shared",
         "Send chat photos and videos at original quality",
@@ -3526,8 +3530,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260292",
-      "publishedAt": "2026-11-25T15:13:36Z"
+      "originBuild": "260323",
+      "publishedAt": "2026-11-30T08:13:45Z"
     },
     "gboard-glyphchemy-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-glyphchemy",
@@ -3813,6 +3817,44 @@
       ],
       "originBuild": "260318",
       "publishedAt": "2026-11-29T21:13:20Z"
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
+      "name": "proton-vpn-hxreborn",
+      "version": "5.22.3.0",
+      "appKey": "protonvpn",
+      "appName": "Proton VPN",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonvpn.android",
+      "patchSources": [
+        "hxreborn/patches-1.92.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.92.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Disable telemetry",
+        "Floating navigation bar",
+        "Hide upgrade promotions",
+        "Material 3 switches",
+        "Remove server change delay",
+        "Show free server locations",
+        "Split tunneling rules",
+        "Unlock LAN connections",
+        "Unlock NetShield",
+        "Unlock connection preferences",
+        "Unlock custom DNS",
+        "Unlock profiles",
+        "Unlock split tunneling"
+      ],
+      "originBuild": "260323",
+      "publishedAt": "2026-11-30T08:13:45Z"
     }
   }
 }
