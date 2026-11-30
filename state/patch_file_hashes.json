@@ -32,11 +32,11 @@
   },
   "browzomje/browzomje-patches": {
     "beta": {
-      "com.pinterest": "d2f98a5815263509f513c7b5f98c1b51",
+      "com.pinterest": "6310954145bab23c37ea00c2a86d905f",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     },
     "stable": {
-      "com.pinterest": "0fb91c4a88da0da72287a753797f99c4",
+      "com.pinterest": "f3eae3e4209e1869b55cdd10606e2e38",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     }
   },
@@ -59,9 +59,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "c3736271c1bd96272bad83af18e08947",
-      "com.truecaller": "5df7b5a1b1bdb5c710388aee80067a0e",
-      "shared": "6ccafded56314f48911b6f97e2bc2042"
+      "com.astrapaging.vff": "f028b68fb221834c593b6925d42e2282",
+      "com.truecaller": "661b65376e35659f7e2592bb2b4cecff",
+      "shared": "99c2a24a13383c33168ca8ec9ea4e4dc"
     },
     "stable": {
       "com.astrapaging.vff": "840b9f734bffd9883bbcab707ca4a52c",
@@ -71,14 +71,14 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "5b990e077f30c6a0e5a952e96e05f58b",
-      "com.tradingview.tradingviewapp": "eb4684346f214db61214698db98518c2",
-      "shared": "d7b7ad854019d6c6462d75bc38de055d"
+      "ch.protonvpn.android": "bb47dc07efbaa2b181fcbe3cfa51afa9",
+      "com.tradingview.tradingviewapp": "2e4a198f7bfac9f6b0b2a565463dbb36",
+      "shared": "2b1278a7f4022c89607cae26b84e1277"
     },
     "stable": {
-      "ch.protonvpn.android": "5b990e077f30c6a0e5a952e96e05f58b",
-      "com.tradingview.tradingviewapp": "eb4684346f214db61214698db98518c2",
-      "shared": "c77b21a848010bdac2aabdc3f0717ceb"
+      "ch.protonvpn.android": "bb47dc07efbaa2b181fcbe3cfa51afa9",
+      "com.tradingview.tradingviewapp": "cfdb3865b2d2fd63ceed14e369af0e06",
+      "shared": "d63e94e62725277a1f57c77a6e7351d8"
     }
   },
   "hyzor/hyzor-morphe-patches": {
@@ -134,9 +134,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "3cfad92f0d1a42cc802976c134b33c0d",
-      "com.reddit.frontpage": "9b087ed7603a17b5265c0c3211b47a27",
-      "shared": "784bc21b8ca9b40b19b4d5f97194a341"
+      "com.google.android.youtube": "245049f7991e31080f723560723c7f26",
+      "com.reddit.frontpage": "e63f7091853f6aee714431ebd2e77dc9",
+      "shared": "eadd18730d480df1c4207cf11edc099b"
     },
     "stable": {
       "com.google.android.youtube": "186f73957110d9ee6d7717524ab890f6",
@@ -214,8 +214,8 @@
   "sysadmindoc/hushgram": {
     "beta": {},
     "stable": {
-      "com.instagram.android": "c923074034752d32a0aece6d9a153755",
-      "shared": "f31d3e1aa95b8084eab49d3e01c1aa55"
+      "com.instagram.android": "e9ff997695c82ecf9c14e36bd5d71de4",
+      "shared": "c4316b8f8cd561d11d9cf573c51fa5d2"
     }
   },
   "sysadmindoc/hushmessenger": {
