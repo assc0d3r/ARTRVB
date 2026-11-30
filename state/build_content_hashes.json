@@ -169,7 +169,7 @@
       ]
     },
     "facebook-hushfacebook-v588.0.0.42.55-arm64-v8a": {
-      "hash": "15eae0c0832d1b8c988878440572016d",
+      "hash": "8b8b00583e2dd528b58837e7bbb2a311",
       "kinds": [
         "apk"
       ]
@@ -200,6 +200,12 @@
     },
     "tasker-kinoosaki-v6.7.8-arm64-v8a": {
       "hash": "66c15fd6f4f54a3161474f02e493f4cd",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
+      "hash": "baf5e460db7eee60ac770eba6bc1a9b5",
       "kinds": [
         "apk"
       ]
