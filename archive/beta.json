@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-11-30T16:26:05Z"
+    "publishedAt": "2026-11-30T21:23:16Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1743,46 +1743,6 @@
       "originBuild": "260230",
       "publishedAt": "2026-11-18T17:18:38Z"
     },
-    "truecaller-heval99-v26.44.6-arm64-v8a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.44.6",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.0.0-dev.2.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.0.0-dev.2"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "GmsCore support",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Privacy defaults",
-        "Spoof signature",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260215",
-      "publishedAt": "2026-11-16T18:27:44Z"
-    },
     "gboard-combined-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-combined",
       "version": "18.6.3.1002251336-release-arm64-v8a",
@@ -2208,10 +2168,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.93.1-dev.3.mpp"
+        "hxreborn/patches-1.94.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.93.1-dev.3"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.94.0-dev.1"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2230,8 +2190,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260324",
-      "publishedAt": "2026-11-30T16:25:37Z"
+      "originBuild": "260326",
+      "publishedAt": "2026-11-30T21:23:04Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
