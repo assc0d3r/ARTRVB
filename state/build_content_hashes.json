@@ -271,6 +271,12 @@
       "kinds": [
         "apk"
       ]
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
+      "hash": "d2787c9ce378635bf3bb8f3203f500a7",
+      "kinds": [
+        "apk"
+      ]
     }
   }
 }
