@@ -73,12 +73,12 @@
     "beta": {
       "ch.protonvpn.android": "5b990e077f30c6a0e5a952e96e05f58b",
       "com.tradingview.tradingviewapp": "eb4684346f214db61214698db98518c2",
-      "shared": "9125e80830d4f861f3fe4d86f5ffa925"
+      "shared": "d7b7ad854019d6c6462d75bc38de055d"
     },
     "stable": {
-      "ch.protonvpn.android": "da2aff333d4fa6c67a953e1c2170aa01",
-      "com.tradingview.tradingviewapp": "738c8adf55f29537b25718a352514ef1",
-      "shared": "0038ae3c4720f660c875a902047951f1"
+      "ch.protonvpn.android": "5b990e077f30c6a0e5a952e96e05f58b",
+      "com.tradingview.tradingviewapp": "eb4684346f214db61214698db98518c2",
+      "shared": "c77b21a848010bdac2aabdc3f0717ceb"
     }
   },
   "hyzor/hyzor-morphe-patches": {
@@ -207,8 +207,8 @@
   "sysadmindoc/hushfacebook": {
     "beta": {},
     "stable": {
-      "com.facebook.katana": "b363f7aeb65566875d8562d6d6e7422d",
-      "shared": "13610320b6e832a1113865ca44bbf863"
+      "com.facebook.katana": "dfea02cbe6ee12a66098778ee9a84601",
+      "shared": "114cf962b1bc304ea2a4761dccce426d"
     }
   },
   "sysadmindoc/hushgram": {
@@ -221,7 +221,7 @@
   "sysadmindoc/hushmessenger": {
     "beta": {},
     "stable": {
-      "com.facebook.orca": "8e41931b44462c794ac383ccf5175c95",
+      "com.facebook.orca": "a07828d17254d93d755899a27fe1e972",
       "shared": "e4bd6faa292bd8ca4a790e035f549fd5"
     }
   },
