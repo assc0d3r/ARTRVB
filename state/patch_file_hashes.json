@@ -32,7 +32,7 @@
   },
   "browzomje/browzomje-patches": {
     "beta": {
-      "com.pinterest": "1e5e7cde353620cd5f09c1e5052b9156",
+      "com.pinterest": "ecc98c02bf69d909d83f89110ede1e9d",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     },
     "stable": {

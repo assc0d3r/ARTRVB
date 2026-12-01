@@ -219,7 +219,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/adobe-scan/com.adobe.scan.android"
   },
   "VN-Riky": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.frontrow.vlog",
     "app-name": "VN Video Editor",
     "patches-source": "riky-dev/morphe-patches",
@@ -469,7 +469,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/joaomgcd/tasker"
   },
   "CapCut": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.lemon.lvoverseas",
     "app-name": "CapCut",
     "brand": "durgesh0505",
