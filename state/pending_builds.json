@@ -1,5 +1,15 @@
 {
-  "stable": {},
+  "stable": {
+    "CapCut": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "48c95126676b31b05a98c1f0148fcaff9454ddcf"
+    }
+  },
   "beta": {
     "VesselFinder-Heval": {
       "reason": "retry",
