@@ -215,8 +215,14 @@ grep -q '^#### Clone$' "$t/a/apps/instagram/README.md" \
 # Pagination splits on block boundaries and navigates absolutely.
 run "$GEN" 1 "$t/split"
 [ -f "$t/split/apps/youtube/2.md" ] || fail "cap 1 did not paginate the YouTube app"
-grep -q 'newer builds →](https://github.com/nullcpy/archive/blob/main/apps/youtube/README.md)' \
+grep -Fq '[← newer builds](https://github.com/nullcpy/archive/blob/main/apps/youtube/README.md)' \
 	"$t/split/apps/youtube/2.md" || fail "page 2 lacks an absolute link back to page 1"
+# Footer keeps the left arrow on the newer link and the right arrow on the older
+# link, in that order, on both surfaces.
+case "$(grep 'older builds →' "$t/split/apps/youtube/2.md")" in
+	*'[← newer builds]'*'[older builds →]'*) ;;
+	*) fail "README page 2 does not read left-newer then right-older" ;;
+esac
 
 # Second surface: with a pages base set, index.md mirrors each page for Jekyll.
 # GitHub renders front matter as a metadata table, so only the index.md copies may
@@ -247,6 +253,10 @@ grep -q 'blob/main' "$t/two/apps/youtube/index.md" \
 	&& fail "index.md leaked blob/main links"
 grep -q 'https://github.com/nullcpy/archive/blob/main/apps/youtube/README.md' \
 	"$t/two/apps/youtube/2.md" || fail "README surface page 2 lacks a link back to page 1"
+case "$(grep 'older builds →' "$t/two/apps/youtube/page-2.md")" in
+	*'[← newer builds]'*'[older builds →]'*) ;;
+	*) fail "Pages surface page 2 does not read left-newer then right-older" ;;
+esac
 grep -q 'https://github.com/nullcpy/archive/releases/download/' \
 	"$t/two/apps/youtube/index.md" || fail "index.md lost the absolute release links"
 
@@ -259,5 +269,25 @@ sed '1,4d' "$t/two/apps/youtube/index.md" \
 sed -e 's#https://github.com/nullcpy/archive/blob/main/apps/youtube/#BASE#g' \
 	"$t/two/apps/youtube/README.md" > "$t/b_readme"
 cmp -s "$t/b_index" "$t/b_readme" || fail "index.md and README.md bodies diverged"
+
+# A title containing ": " must be a quoted YAML scalar. Unquoted, Jekyll drops
+# the front matter and derives a double-escaped title from the H1 instead.
+yaml_fix="$t/yaml-manifests"
+mkdir -p "$yaml_fix"
+python3 - "$FIX/260001.json" "$yaml_fix" <<'PY'
+import json, os, sys
+src, dest = sys.argv[1], sys.argv[2]
+m = json.load(open(src, encoding="utf-8"))
+for e in m["files"].values():
+    e["appName"] = "Albo: Save & Organize"
+with open(os.path.join(dest, "260001.json"), "w", encoding="utf-8", newline="\n") as fh:
+    json.dump(m, fh, indent=2, ensure_ascii=False)
+    fh.write("\n")
+PY
+ARCHIVE_PAGES_BASE="$PAGES" python3 "$GEN" --manifests "$yaml_fix" --out "$t/yaml-out" >/dev/null \
+	|| fail "generator failed on a YAML-hostile app name"
+title=$(sed -n '2p' "$t/yaml-out/apps/youtube/index.md")
+[ "$title" = 'title: "Albo: Save & Organize"' ] \
+	|| fail "front matter title is not a quoted YAML scalar: $title"
 
 echo "PASS: archive page generation"

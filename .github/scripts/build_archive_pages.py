@@ -373,14 +373,18 @@ def render_page(app_name, items, page, total, page_url, front_matter):
     """One page for one surface. page is 0-based; page_url takes a 1-based number."""
     lines = []
     if front_matter:
-        lines += ["---", f"title: {app_name}", "---", ""]
+        # Quote the scalar: an app name such as "Albo: Save & Organize" would
+        # otherwise be read as a YAML mapping and Jekyll would drop the front
+        # matter. JSON's double-quoted string is also a YAML double-quoted one.
+        title = json.dumps(app_name, ensure_ascii=False)
+        lines += ["---", f"title: {title}", "---", ""]
     lines += [f"# {app_name}", ""]
     if total > 1:
         nav = []
         if page > 0:
-            nav.append(f"[newer builds →]({page_url(page)})")
+            nav.append(f"[← newer builds]({page_url(page)})")
         if page + 1 < total:
-            nav.append(f"[← older builds]({page_url(page + 2)})")
+            nav.append(f"[older builds →]({page_url(page + 2)})")
     last_brand, last_variant, last_sub = None, None, None
     for brand, variant, sub, tags, per_build in items:
         if brand != last_brand:
