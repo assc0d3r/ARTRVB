@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260328",
+    "channel": "stable",
+    "publishedAt": "2026-12-01T07:18:42Z"
+  },
+  "files": {
+    "capcut-durgesh0505-v20.0.0-arm64-v8a.apk": {
+      "name": "capcut-durgesh0505",
+      "version": "20.0.0",
+      "appKey": "capcut",
+      "appName": "CapCut",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "durgesh0505",
+      "brandName": "durgesh0505",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.lemon.lvoverseas",
+      "patchSources": [
+        "durgesh0505/patches-1.27.8.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.27.8"
+      ],
+      "appliedPatches": [
+        "Allow Functional Network Hosts",
+        "Block All Login Screens",
+        "Block Telemetry & Trackers",
+        "Bypass Effects Region Restriction",
+        "Bypass GeoBlock Region Restriction",
+        "Bypass Signature Check",
+        "Bypass Unsafe Package Modal",
+        "Disable Forced Update",
+        "Hide VPN and Proxy Flags",
+        "Neutralize Play Billing",
+        "Remove Ads",
+        "Remove Login Prompts",
+        "Remove Watermark",
+        "Spoof Region to USA",
+        "Unlock Premium",
+        "Unlock Premium Templates",
+        "Unlock Ultra HD Export",
+        "Unlock Ultra Plan"
+      ],
+      "originBuild": "260328",
+      "publishedAt": "2026-12-01T07:18:42Z"
+    },
+    "soundcloud-v4n1x-v2026.11.20-release-arm64-v8a.apk": {
+      "name": "soundcloud-v4n1x",
+      "version": "4n1x-v2026.11.20-release",
+      "appKey": "soundcloud",
+      "appName": "SoundCloud",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "v4n1x",
+      "brandName": "V4n1X",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.soundcloud.android",
+      "patchSources": [
+        "V4n1X/patches-1.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/V4n1X/morphe-patches/releases/tag/v1.5.0"
+      ],
+      "appliedPatches": [
+        "Disable analytics",
+        "Disable consent popup",
+        "Enable SoundCloud Go"
+      ],
+      "originBuild": "260328",
+      "publishedAt": "2026-12-01T07:18:42Z"
+    }
+  }
+}

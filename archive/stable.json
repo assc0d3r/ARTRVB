@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-01T06:14:29Z"
+    "publishedAt": "2026-12-01T07:19:18Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3422,8 +3422,8 @@
         "Disable consent popup",
         "Enable SoundCloud Go"
       ],
-      "originBuild": "260289",
-      "publishedAt": "2026-11-24T22:58:05Z"
+      "originBuild": "260328",
+      "publishedAt": "2026-12-01T07:18:42Z"
     },
     "telegram-hushtelegram-v13.3.1-arm64-v8a.apk": {
       "name": "telegram-hushtelegram",
@@ -3894,8 +3894,8 @@
         "Unlock Ultra HD Export",
         "Unlock Ultra Plan"
       ],
-      "originBuild": "260327",
-      "publishedAt": "2026-12-01T06:13:52Z"
+      "originBuild": "260328",
+      "publishedAt": "2026-12-01T07:18:42Z"
     }
   }
 }
