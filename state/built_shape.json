@@ -489,7 +489,7 @@
       "cfg": {
         "patches-source": "'durgesh0505/chiggi_morphe_patches'",
         "patches-source-host": "github",
-        "patches-version": "auto",
+        "patches-version": "stable",
         "brand": "durgesh0505",
         "app-name": "CapCut",
         "pkg-name": "com.lemon.lvoverseas",
