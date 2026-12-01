@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-01T07:19:18Z"
+    "publishedAt": "2026-12-01T23:41:49Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -218,8 +218,8 @@
         "Remove Attribution",
         "Remove Login"
       ],
-      "originBuild": "260288",
-      "publishedAt": "2026-11-24T19:37:48Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "adobe-scan-rushi-v26.08.01-arm64-v8a.apk": {
       "name": "adobe-scan-rushi",
@@ -401,8 +401,8 @@
         "Remove video ads",
         "Suppress geo / VPN block"
       ],
-      "originBuild": "260251",
-      "publishedAt": "2026-11-20T17:17:22Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "twitter-piko-v12.19.1-release.0-arm64-v8a.apk": {
       "name": "twitter-piko",
@@ -496,8 +496,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260251",
-      "publishedAt": "2026-11-20T17:17:22Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "vn-video-editor-riky-v2.20.0-arm64-v8a.apk": {
       "name": "vn-video-editor-riky",
@@ -673,8 +673,8 @@
       "appliedPatches": [
         "Unlock Pro"
       ],
-      "originBuild": "260251",
-      "publishedAt": "2026-11-20T17:17:22Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "wavelet-o0b-v26.05-arm64-v8a.apk": {
       "name": "wavelet-o0b",
@@ -697,8 +697,8 @@
       "appliedPatches": [
         "Unlock Pro"
       ],
-      "originBuild": "260251",
-      "publishedAt": "2026-11-20T17:17:22Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "universal-tv-remote-rushiranpise-v1.8.1-arm64-v8a.apk": {
       "name": "universal-tv-remote-rushiranpise",
@@ -728,8 +728,8 @@
         "Spoof install source",
         "Unlock Premium"
       ],
-      "originBuild": "260251",
-      "publishedAt": "2026-11-20T17:17:22Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "vesselfinder-heval-v6.7.8-arm64-v8a.apk": {
       "name": "vesselfinder-heval",
@@ -744,17 +744,17 @@
       "subVariant": null,
       "packageName": "com.astrapaging.vff",
       "patchSources": [
-        "heval99/patches-3.0.0.mpp"
+        "heval99/patches-3.2.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.0.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
       ],
       "appliedPatches": [
         "Disable ads",
         "Disable license check"
       ],
-      "originBuild": "260251",
-      "publishedAt": "2026-11-20T17:17:22Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "accuweather-rushi-v21.1.15-3-rc-arm64-v8a.apk": {
       "name": "accuweather-rushi",
@@ -777,8 +777,8 @@
       "appliedPatches": [
         "Unlock Premium+"
       ],
-      "originBuild": "260251",
-      "publishedAt": "2026-11-20T17:17:22Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "vn-video-editor-riky-v2.22.1-arm64-v8a.apk": {
       "name": "vn-video-editor-riky",
@@ -957,8 +957,8 @@
         "Spoof app signature",
         "Spoof install source"
       ],
-      "originBuild": "260320",
-      "publishedAt": "2026-11-29T22:59:32Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "gboard-gboardpatches-module-v18.0.3.954559732-release-arm64-v8a-arm64-v8a.zip": {
       "name": "gboard-gboardpatches",
@@ -1342,8 +1342,8 @@
         "Hide screenshot detection",
         "Monochrome icon support"
       ],
-      "originBuild": "260312",
-      "publishedAt": "2026-11-28T13:51:18Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "gboard-combined-experimental-module-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.zip": {
       "name": "gboard-combined-experimental",
@@ -1586,8 +1586,8 @@
         "Tablet grid feed",
         "Video playback speed"
       ],
-      "originBuild": "260299",
-      "publishedAt": "2026-11-26T14:40:15Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "youtube-morphe-v21.30.216-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -1737,8 +1737,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260299",
-      "publishedAt": "2026-11-26T14:40:15Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "google-photos-akashsriram-v7.99.0.1007655401-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
@@ -1765,8 +1765,8 @@
         "Media engine & AI fixes",
         "Spoof features"
       ],
-      "originBuild": "260295",
-      "publishedAt": "2026-11-26T02:54:45Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "discord-venus-v351.11-Stable-arm64-v8a.apk": {
       "name": "discord-venus",
@@ -1866,8 +1866,8 @@
         "View raw data",
         "Voice channel options"
       ],
-      "originBuild": "260282",
-      "publishedAt": "2026-11-24T00:37:41Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "sd-maid-se-rushi-v2.2.2-rc0-arm64-v8a.apk": {
       "name": "sd-maid-se-rushi",
@@ -2325,10 +2325,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.2.mpp"
+        "bearinmindcat/patches-2.10.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.2"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -2364,8 +2364,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260306",
-      "publishedAt": "2026-11-27T14:35:15Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "whatsapp-xposed-modules-repo-v2.26.45.94-all.apk": {
       "name": "whatsapp-xposed-modules-repo",
@@ -2905,12 +2905,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.93.0.mpp",
+        "hxreborn/patches-1.94.0.mpp",
         "mirbyte/patches-1.6.0.mpp",
         "sahilwasgood/patches-1.5.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.93.0",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.94.0",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.5.0"
       ],
@@ -2926,9 +2926,12 @@
         "Hide ads",
         "Hide ads and upgrade promotions",
         "Hide broker UI",
+        "Hide broker UI",
         "Hide profile upsell banner",
+        "Hide referral and rating rows",
         "Hide upgrade promotions",
         "Holy larp",
+        "Skip chart tour",
         "Skip sign-up screen",
         "Strip permissions",
         "Ultimate user badge",
@@ -2936,8 +2939,8 @@
         "Unlock multi-chart layouts",
         "Watchlist Cloud Sync & Manager"
       ],
-      "originBuild": "260325",
-      "publishedAt": "2026-11-30T16:32:10Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "gboard-combined-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-combined",
@@ -3100,8 +3103,8 @@
         "Enable Prime",
         "Remove internet & tracking permissions"
       ],
-      "originBuild": "260312",
-      "publishedAt": "2026-11-28T13:51:18Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "truecaller-heval99-v26.45.5-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -3141,8 +3144,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260312",
-      "publishedAt": "2026-11-28T13:51:18Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "facebook-hushfacebook-v588.0.0.42.55-arm64-v8a.apk": {
       "name": "facebook-hushfacebook",
@@ -3296,8 +3299,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260323",
-      "publishedAt": "2026-11-30T08:13:45Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "gboard-glyphchemy-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-glyphchemy",
@@ -3422,8 +3425,8 @@
         "Disable consent popup",
         "Enable SoundCloud Go"
       ],
-      "originBuild": "260328",
-      "publishedAt": "2026-12-01T07:18:42Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "telegram-hushtelegram-v13.3.1-arm64-v8a.apk": {
       "name": "telegram-hushtelegram",
@@ -3526,8 +3529,8 @@
         "Use system font",
         "Strip link tracking"
       ],
-      "originBuild": "260325",
-      "publishedAt": "2026-11-30T16:32:10Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "spotify-spicetify-v9.2.4.2644-arm64-v8a.apk": {
       "name": "spotify-spicetify",
@@ -3556,8 +3559,8 @@
         "Spicetify extensions",
         "Theme colors"
       ],
-      "originBuild": "260302",
-      "publishedAt": "2026-11-26T22:10:20Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "tasker-kinoosaki-v6.7.8-arm64-v8a.apk": {
       "name": "tasker-kinoosaki",
@@ -3581,8 +3584,8 @@
         "Enable Full Version",
         "GmsCore support"
       ],
-      "originBuild": "260318",
-      "publishedAt": "2026-11-29T21:13:20Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -3597,16 +3600,15 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.93.0.mpp"
+        "hxreborn/patches-1.94.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.93.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.94.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Custom accent color",
         "Disable telemetry",
-        "Floating navigation bar",
         "Hide upgrade promotions",
         "Material 3 switches",
         "Remove server change delay",
@@ -3619,8 +3621,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260325",
-      "publishedAt": "2026-11-30T16:32:10Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "instagram-hushgram-v457.0.0.55.73-arm64-v8a.apk": {
       "name": "instagram-hushgram",
@@ -3853,8 +3855,8 @@
         "Watch again in the feed",
         "Zoom comment photos"
       ],
-      "originBuild": "260325",
-      "publishedAt": "2026-11-30T16:32:10Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     },
     "capcut-durgesh0505-v20.0.0-arm64-v8a.apk": {
       "name": "capcut-durgesh0505",
@@ -3894,8 +3896,8 @@
         "Unlock Ultra HD Export",
         "Unlock Ultra Plan"
       ],
-      "originBuild": "260328",
-      "publishedAt": "2026-12-01T07:18:42Z"
+      "originBuild": "260331",
+      "publishedAt": "2026-12-01T23:40:52Z"
     }
   }
 }
