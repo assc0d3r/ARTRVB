@@ -36,5 +36,163 @@
         "apk"
       ]
     }
+  },
+  "stable": {
+    "truecaller-heval99-v26.45.5-arm64-v8a": {
+      "hash": "64a9febc13494e64bfa8a7f40b6d5b67",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "discord-venus-v351.11-Stable-arm64-v8a": {
+      "hash": "70a1f1f7bdc84d87502f511cb0ff3a22",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-v457.0.0.55.73-arm64-v8a": {
+      "hash": "05813b284e261896ee8625e4796a951d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a": {
+      "hash": "c650fba7bf8be358d708ae1e58452914",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-v588.0.0.42.55-arm64-v8a": {
+      "hash": "21560e176c8f6bce8278b4fae2c45af2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-morphe-v21.30.216-arm64-v8a": {
+      "hash": "fccf3f143faeb8c592550285ee4d8bea",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-v7.99.0.1007655401-arm64-v8a": {
+      "hash": "f25ecc8512ba2662511d95e60ca4d5c0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitter-piko-v12.19.1-release.0-arm64-v8a": {
+      "hash": "0cbdedf9d651340b8ed36ae53f81ff9f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "spotify-spicetify-v9.2.4.2644-arm64-v8a": {
+      "hash": "ff9486195bebf0453315529b7731dfcb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "nova-launcher-mightymich-v89700-arm64-v8a": {
+      "hash": "5b99d5f9bab927124103364ef51926a8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-morphe-v2026.40.0-arm64-v8a": {
+      "hash": "99ed4619b3dbce34647483cae3793dcc",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a": {
+      "hash": "fba11cce148f17d2e5f7edbd6a142f97",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "adobe-scan-aidan-v26.09.25-arm64-v8a": {
+      "hash": "663e421872fdbf14d3d9fc03117280c9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "railone-vipinvip-v2.1.71-arm64-v8a": {
+      "hash": "a4d5e4049ee04e12f4a10931f885acc3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "netguard-rushi-v2.337-arm64-v8a": {
+      "hash": "967006f9ec9491a70f25e7284fc1210a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "wavelet-o0b-v26.05-arm64-v8a": {
+      "hash": "a5a0f07bb6533b26d171c2b4940a7cc9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "vesselfinder-heval-v6.7.8-arm64-v8a": {
+      "hash": "b8df27e4dfdfbb4a9f73ae7e528d0345",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
+      "hash": "a55104a142bfb712dab6609b3ec71287",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "accuweather-rushi-v21.1.15-3-rc-arm64-v8a": {
+      "hash": "f42624f4cc74b55641548d69fd78c9c2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "soundcloud-v4n1x-v2026.11.20-release-arm64-v8a": {
+      "hash": "be25ae0afd334650e8bae5cc2b39fb86",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "universal-tv-remote-rushiranpise-v1.8.1-arm64-v8a": {
+      "hash": "0ccae7944cc9722ff6f87384bcfe4486",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pdbee-madushas-v2.135.1-arm64-v8a": {
+      "hash": "5077fe07e887b03640f045aea7e14059",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
+      "hash": "a40b9679f4b4aae73729229cb1933214",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-v13.3.1-arm64-v8a": {
+      "hash": "dca183d1d48de022d7b4f6226c6b3a95",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "capcut-durgesh0505-v20.0.0-arm64-v8a": {
+      "hash": "7352429fdec4cbc40615bfa296b4acfe",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tasker-kinoosaki-v6.7.8-arm64-v8a": {
+      "hash": "66c15fd6f4f54a3161474f02e493f4cd",
+      "kinds": [
+        "apk"
+      ]
+    }
   }
 }
