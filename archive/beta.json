@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-01T16:08:59Z"
+    "publishedAt": "2026-12-01T23:27:25Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -189,10 +189,10 @@
       "subVariant": null,
       "packageName": "com.adobe.scan.android",
       "patchSources": [
-        "ihatenodejs/patches-1.11.0-dev.1.mpp"
+        "ihatenodejs/patches-1.11.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/ihatenodejs/aidans-patches/releases/tag/v1.11.0-dev.1"
+        "https://github.com/ihatenodejs/aidans-patches/releases/tag/v1.11.0-dev.2"
       ],
       "appliedPatches": [
         "Local Premium",
@@ -200,8 +200,8 @@
         "Remove Attribution",
         "Remove Login"
       ],
-      "originBuild": "260293",
-      "publishedAt": "2026-11-25T18:43:51Z"
+      "originBuild": "260330",
+      "publishedAt": "2026-12-01T23:26:57Z"
     },
     "gboard-gboardpatches-v18.0.3.954559732-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-gboardpatches",
@@ -933,8 +933,8 @@
         "Morphe Core",
         "GmsCore support"
       ],
-      "originBuild": "260317",
-      "publishedAt": "2026-11-29T21:09:19Z"
+      "originBuild": "260330",
+      "publishedAt": "2026-12-01T23:26:57Z"
     },
     "instagram-hushgram-v453.0.0.57.79-arm64-v8a.apk": {
       "name": "instagram-hushgram",
@@ -1309,8 +1309,8 @@
         "Theme",
         "Video playback speed"
       ],
-      "originBuild": "260329",
-      "publishedAt": "2026-12-01T16:08:27Z"
+      "originBuild": "260330",
+      "publishedAt": "2026-12-01T23:26:57Z"
     },
     "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
       "name": "sonyliv-android-tv-chiggi",
@@ -1463,8 +1463,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260316",
-      "publishedAt": "2026-11-29T07:19:24Z"
+      "originBuild": "260330",
+      "publishedAt": "2026-12-01T23:26:57Z"
     },
     "universal-tv-remote-rushiranpise-v1.8.1-arm64-v8a.apk": {
       "name": "universal-tv-remote-rushiranpise",
@@ -1721,8 +1721,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260329",
-      "publishedAt": "2026-12-01T16:08:27Z"
+      "originBuild": "260330",
+      "publishedAt": "2026-12-01T23:26:57Z"
     },
     "google-photos-akashsriram-v7.99.0.1007655401-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
@@ -2244,8 +2244,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260329",
-      "publishedAt": "2026-12-01T16:08:27Z"
+      "originBuild": "260330",
+      "publishedAt": "2026-12-01T23:26:57Z"
     }
   }
 }
