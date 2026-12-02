@@ -23,17 +23,5 @@
       "cfg": "1e28abeb89801739b9ebe2fa63f8fcbcfd1ee0bc"
     }
   },
-  "beta": {
-    "VesselFinder-Heval": {
-      "reason": "retry",
-      "arches": [
-        "arm64-v8a"
-      ],
-      "attempts": 5,
-      "parked": true,
-      "run": 46767789260,
-      "ts": "2026-12-01T23:26:37Z",
-      "cfg": "4c4d823800ab30da65632ffc0da2d6c37ac6e1a8"
-    }
-  }
+  "beta": {}
 }

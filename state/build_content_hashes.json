@@ -13,7 +13,7 @@
       ]
     },
     "google-photos-akashsriram-v8.0.0.1011730683-arm64-v8a": {
-      "hash": "9480ae8e64b57d184005e4e320f2aa30",
+      "hash": "34cc2acd00ce17d0094addacb1e63fbe",
       "kinds": [
         "apk"
       ]
@@ -32,6 +32,18 @@
     },
     "adobe-scan-aidan-v26.09.25-arm64-v8a": {
       "hash": "d51ecd52d943430f40e91de95327092e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
+      "hash": "41b5b27cfc7ad15b0a9702cdb8313ed3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
+      "hash": "2d93856b91dfeedfd412a547b640f649",
       "kinds": [
         "apk"
       ]
