@@ -29,10 +29,10 @@
       "arches": [
         "arm64-v8a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 46870569826,
-      "ts": "2026-12-02T11:33:43Z",
+      "run": 46898060446,
+      "ts": "2026-12-02T14:12:10Z",
       "cfg": "4c4d823800ab30da65632ffc0da2d6c37ac6e1a8"
     }
   }
