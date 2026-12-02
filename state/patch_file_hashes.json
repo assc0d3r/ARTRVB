@@ -1,8 +1,8 @@
 {
   "akash-sriram/morphe-google-photos": {
     "beta": {
-      "com.google.android.apps.photos": "2f3a584b3094c18a337228c700c9db32",
-      "shared": "b1f176f677b465e21442f72501734d75"
+      "com.google.android.apps.photos": "60c4f8a8da103605e80aa4bacf1d1064",
+      "shared": "04d5197d575f3a40e9426ab78d72b80f"
     },
     "stable": {
       "com.google.android.apps.photos": "e605462c67660db4932e16e466c992c2",
@@ -12,7 +12,7 @@
   "assc0d3r/glyphchemy": {
     "beta": {},
     "stable": {
-      "com.google.android.inputmethod.latin": "893f9577581d1688ca0d040067419e01",
+      "com.google.android.inputmethod.latin": "09425c84771e6b7cf1f267f25d04bce8",
       "shared": "2f025b28b26709558500749c83af0a08"
     }
   },
@@ -29,7 +29,7 @@
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     },
     "stable": {
-      "com.pinterest": "f3eae3e4209e1869b55cdd10606e2e38",
+      "com.pinterest": "7cc00c5b9f20eab170d7c9391925d11f",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     }
   },
@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "8d1cae6b3c87c3d68231146243bfb334",
-      "com.tradingview.tradingviewapp": "0d904457098d94608c23c3b2113f37ff",
-      "shared": "9e1daf868954f89ddc2f726d85883bd3"
+      "ch.protonvpn.android": "fec62685d6887e68407b04df705924ec",
+      "com.tradingview.tradingviewapp": "023fccaed55444165a6565eb7c402761",
+      "shared": "5618b6c6f02637c623600d0cdd7ba8c1"
     },
     "stable": {
       "ch.protonvpn.android": "8d1cae6b3c87c3d68231146243bfb334",
