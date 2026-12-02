@@ -5,10 +5,10 @@
       "arches": [
         "arm64-v8a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 46767789260,
-      "ts": "2026-12-01T23:40:05Z",
+      "run": 46818833621,
+      "ts": "2026-12-02T05:54:25Z",
       "cfg": "ea0b0288cf9368b9832534c180b03fcfaf39f365"
     },
     "AdobeAcrobat-Rushi": {
@@ -16,10 +16,10 @@
       "arches": [
         "arm64-v8a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 46767789260,
-      "ts": "2026-12-01T23:40:05Z",
+      "run": 46818833621,
+      "ts": "2026-12-02T05:54:25Z",
       "cfg": "1e28abeb89801739b9ebe2fa63f8fcbcfd1ee0bc"
     }
   },
