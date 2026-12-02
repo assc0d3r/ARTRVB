@@ -1,16 +1,16 @@
 {
   "Akash-Sriram/morphe-google-photos": {
-    "beta": "v1.19.0-dev.10",
-    "beta_date": "2026-12-02T02:04:24Z",
+    "beta": "v1.20.0-dev.1",
+    "beta_date": "2026-12-02T11:10:21Z",
     "blocked": false,
     "host": "github",
     "repo": "Akash-Sriram/morphe-google-photos",
-    "stable": "v1.18.0",
-    "stable_date": "2026-11-16T01:23:36Z"
+    "stable": "v1.19.0",
+    "stable_date": "2026-12-02T09:12:15Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.5.0-dev.8",
-    "beta_date": "2026-12-01T14:48:22Z",
+    "beta": "v2.5.0-dev.9",
+    "beta_date": "2026-12-02T10:45:07Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -135,8 +135,8 @@
     "stable_date": "2026-11-09T19:03:42Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v3.3.0-dev.7",
-    "beta_date": "2026-12-01T10:48:35Z",
+    "beta": "v3.3.0-dev.8",
+    "beta_date": "2026-12-02T06:32:09Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
@@ -153,13 +153,13 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.95.0-dev.11",
-    "beta_date": "2026-12-02T05:29:25Z",
+    "beta": "v1.95.0-dev.18",
+    "beta_date": "2026-12-02T08:17:03Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.94.0",
-    "stable_date": "2026-12-01T22:51:05Z"
+    "stable": "v1.95.0",
+    "stable_date": "2026-12-02T08:51:22Z"
   },
   "ihatenodejs/aidans-patches": {
     "beta": "v1.11.0-dev.2",

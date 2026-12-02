@@ -1,12 +1,12 @@
 {
   "akash-sriram/morphe-google-photos": {
     "beta": {
-      "com.google.android.apps.photos": "60c4f8a8da103605e80aa4bacf1d1064",
+      "com.google.android.apps.photos": "3b2e3142affb9bc98c88a1f2cc28d19a",
       "shared": "04d5197d575f3a40e9426ab78d72b80f"
     },
     "stable": {
-      "com.google.android.apps.photos": "e605462c67660db4932e16e466c992c2",
-      "shared": "38be9df14e7e796bc4be389a6a7c5618"
+      "com.google.android.apps.photos": "bdceb2c2ef98c1dea818817a27d3bd22",
+      "shared": "04d5197d575f3a40e9426ab78d72b80f"
     }
   },
   "assc0d3r/glyphchemy": {
@@ -53,9 +53,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "19bc28cdaf98ba3fdf5dac5a9acde65d",
-      "com.truecaller": "1c49e1d8ddf577be9dc96c7a6d581bbe",
-      "shared": "99c2a24a13383c33168ca8ec9ea4e4dc"
+      "com.astrapaging.vff": "9279a260ca73a959454f87bf852a0a54",
+      "com.truecaller": "50a0d89bd6ec6cb4dc5d742e0c2a5443",
+      "shared": "d0b3e4797c4bb4439e0b6886306a91de"
     },
     "stable": {
       "com.astrapaging.vff": "840b9f734bffd9883bbcab707ca4a52c",
@@ -65,14 +65,14 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "fec62685d6887e68407b04df705924ec",
-      "com.tradingview.tradingviewapp": "023fccaed55444165a6565eb7c402761",
-      "shared": "5618b6c6f02637c623600d0cdd7ba8c1"
+      "ch.protonvpn.android": "bdc4d28dc0e0897ab374234f306b2543",
+      "com.tradingview.tradingviewapp": "6be33534d9e0785af231147e33bc7e0f",
+      "shared": "64aa622120d47e97c4773fce3c2953d5"
     },
     "stable": {
-      "ch.protonvpn.android": "8d1cae6b3c87c3d68231146243bfb334",
-      "com.tradingview.tradingviewapp": "4e1c13968ca55f23da5feb8ee4c1eceb",
-      "shared": "2be4575471b57ff13f88fe2f85748708"
+      "ch.protonvpn.android": "bdc4d28dc0e0897ab374234f306b2543",
+      "com.tradingview.tradingviewapp": "ed6b8363250b98ddad5dc316f3adae12",
+      "shared": "904f38937fa78e70319da29da1af098e"
     }
   },
   "ihatenodejs/aidans-patches": {
@@ -111,9 +111,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "55f621983bfee016f4caa4f19ae73d81",
-      "com.reddit.frontpage": "a3a6ebda33d5803bce7308f032180fd0",
-      "shared": "3a03ed60f0d09fd663e47bb72ffe7ded"
+      "com.google.android.youtube": "99bad0db1eadcaee1dd2de9a96266b70",
+      "com.reddit.frontpage": "83a23d1b19f285dcce8ec6d26d27ef5f",
+      "shared": "f5b13fde5d6f6c915b9ba3e9c2bac414"
     },
     "stable": {
       "com.google.android.youtube": "186f73957110d9ee6d7717524ab890f6",
