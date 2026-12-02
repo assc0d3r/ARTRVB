@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-02T11:40:44Z"
+    "publishedAt": "2026-12-02T21:37:59Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -805,35 +805,6 @@
       ],
       "originBuild": "260251",
       "publishedAt": "2026-11-20T17:17:22Z"
-    },
-    "google-photos-akashsriram-v7.98.0.1001971222-arm64-v8a.apk": {
-      "name": "google-photos-akashsriram",
-      "version": "7.98.0.1001971222",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "akashsriram",
-      "brandName": "AkashSriram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.photos",
-      "patchSources": [
-        "Akash-Sriram/patches-1.16.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.16.1"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "DCIM & backup control",
-        "Flag manager & Toolkit",
-        "Media engine & AI fixes",
-        "Spoof features",
-        "GmsCore support"
-      ],
-      "originBuild": "260062",
-      "publishedAt": "2026-10-28T05:39:53Z"
     },
     "discord-venus-v350.8-Stable-arm64-v8a.apk": {
       "name": "discord-venus",
@@ -3896,8 +3867,8 @@
         "Unlock Ultra HD Export",
         "Unlock Ultra Plan"
       ],
-      "originBuild": "260331",
-      "publishedAt": "2026-12-01T23:40:52Z"
+      "originBuild": "260338",
+      "publishedAt": "2026-12-02T21:37:29Z"
     },
     "google-photos-akashsriram-v8.0.0.1011730683-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
