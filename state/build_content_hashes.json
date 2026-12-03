@@ -211,6 +211,12 @@
       "kinds": [
         "apk"
       ]
+    },
+    "gboard-combined-v18.8.1.1022711984-beta-arm64-v8a-arm64-v8a": {
+      "hash": "2fc1939a916843401dcf97a287795828",
+      "kinds": [
+        "apk"
+      ]
     }
   }
 }
