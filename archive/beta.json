@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-03T18:32:15Z"
+    "publishedAt": "2026-12-03T20:37:58Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1850,12 +1850,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.96.0-dev.10.mpp",
+        "hxreborn/patches-1.97.0-dev.3.mpp",
         "mirbyte/patches-1.6.0-dev.1.mpp",
         "sahilwasgood/patches-1.3.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0-dev.10",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.3",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0-dev.1",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.3.0-dev.1"
       ],
@@ -1879,8 +1879,8 @@
         "Strip permissions",
         "Unlock chart features"
       ],
-      "originBuild": "260339",
-      "publishedAt": "2026-12-03T04:30:59Z"
+      "originBuild": "260344",
+      "publishedAt": "2026-12-03T20:37:43Z"
     },
     "truecaller-heval99-v26.45.5-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -2062,10 +2062,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.97.0-dev.2.mpp"
+        "hxreborn/patches-1.97.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.2"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.3"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2083,8 +2083,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260343",
-      "publishedAt": "2026-12-03T18:31:59Z"
+      "originBuild": "260344",
+      "publishedAt": "2026-12-03T20:37:43Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
