@@ -1,7 +1,7 @@
 {
   "Akash-Sriram/morphe-google-photos": {
-    "beta": "v1.20.0-dev.1",
-    "beta_date": "2026-12-02T11:10:21Z",
+    "beta": "v1.20.0-dev.2",
+    "beta_date": "2026-12-03T10:42:08Z",
     "blocked": false,
     "host": "github",
     "repo": "Akash-Sriram/morphe-google-photos",
@@ -9,8 +9,8 @@
     "stable_date": "2026-12-02T09:12:15Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.5.0-dev.9",
-    "beta_date": "2026-12-02T10:45:07Z",
+    "beta": "v2.5.0-dev.11",
+    "beta_date": "2026-12-03T12:45:15Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -113,8 +113,8 @@
     "blocked": false,
     "host": "github",
     "repo": "browzomje/browzomje-patches",
-    "stable": "v1.21.5",
-    "stable_date": "2026-12-01T23:41:29Z"
+    "stable": "v1.21.6",
+    "stable_date": "2026-12-03T12:32:07Z"
   },
   "crimera/piko": {
     "beta": "v3.12.0-dev.7",
@@ -153,8 +153,8 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.96.0-dev.10",
-    "beta_date": "2026-12-02T23:18:17Z",
+    "beta": "v1.97.0-dev.1",
+    "beta_date": "2026-12-03T15:19:47Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
