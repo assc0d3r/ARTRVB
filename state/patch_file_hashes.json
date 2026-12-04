@@ -53,14 +53,14 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "b61959da4a807782bc642ed405f7c905",
-      "com.truecaller": "39e3868e9e461d2e445f3bc3e3f1593b",
+      "com.astrapaging.vff": "d42eaf6aa0835418555df118cba2761f",
+      "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
       "shared": "e2ce18c964409cf0dc4f91bc4ef85543"
     },
     "stable": {
-      "com.astrapaging.vff": "840b9f734bffd9883bbcab707ca4a52c",
-      "com.truecaller": "bda011eeac7fdb93360ab8bf9c464422",
-      "shared": "7b517c65f3c59ee8f1ace3f39a90c2ba"
+      "com.astrapaging.vff": "d42eaf6aa0835418555df118cba2761f",
+      "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
+      "shared": "e2ce18c964409cf0dc4f91bc4ef85543"
     }
   },
   "hxreborn/morphe-patches": {
@@ -70,9 +70,9 @@
       "shared": "f0f066ce2b55b06497d921bdb16f3900"
     },
     "stable": {
-      "ch.protonvpn.android": "4bbbd259ea8119b9f6bc500adb320c7c",
-      "com.tradingview.tradingviewapp": "b3d7d47c46dcf7158dbf32cc0ae9a1b5",
-      "shared": "5573c8a803b7fffb91c4087e2a8442fb"
+      "ch.protonvpn.android": "4b87bc7d9af284c1b18ff8c3245ba4d7",
+      "com.tradingview.tradingviewapp": "e41b9daafff9ba7bf9dd0055297361d4",
+      "shared": "3dbf3700e1a585947480189e505bb78b"
     }
   },
   "ihatenodejs/aidans-patches": {
@@ -111,14 +111,14 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "442a24491c93d054aefe5f533dfcb214",
-      "com.reddit.frontpage": "5996e0481df98b786dd9dd247ed2592d",
-      "shared": "705c69fb7cdb6d5b3bd0720581b4a6ff"
+      "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
+      "com.reddit.frontpage": "ce8e35e28c03a10217c793cb74bf91a3",
+      "shared": "62c3208c5c00e15c74714d1564e62458"
     },
     "stable": {
-      "com.google.android.youtube": "186f73957110d9ee6d7717524ab890f6",
-      "com.reddit.frontpage": "37481eb47f3cdf26e3e41d00aa0605f1",
-      "shared": "68538fa20773c87b6443d10f3b68cbdb"
+      "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
+      "com.reddit.frontpage": "ce8e35e28c03a10217c793cb74bf91a3",
+      "shared": "62c3208c5c00e15c74714d1564e62458"
     }
   },
   "o0b/morphe-patches": {
