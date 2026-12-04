@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-04T01:10:40Z"
+    "publishedAt": "2026-12-04T21:25:58Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2062,10 +2062,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.97.0-dev.5.mpp"
+        "hxreborn/patches-1.98.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.5"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.1"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2083,8 +2083,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260345",
-      "publishedAt": "2026-12-04T01:10:16Z"
+      "originBuild": "260347",
+      "publishedAt": "2026-12-04T21:25:37Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -2280,6 +2280,32 @@
       ],
       "originBuild": "260342",
       "publishedAt": "2026-12-03T15:30:18Z"
+    },
+    "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a.apk": {
+      "name": "google-photos-akashsriram",
+      "version": "8.2.1.1030301731",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.20.0-dev.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0-dev.3"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Morphe Core",
+        "GmsCore support"
+      ],
+      "originBuild": "260347",
+      "publishedAt": "2026-12-04T21:25:37Z"
     }
   }
 }
