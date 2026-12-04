@@ -191,7 +191,7 @@
   "madushas/pdb_patch": {
     "beta": "",
     "beta_date": "",
-    "blocked": false,
+    "blocked": true,
     "host": "github",
     "repo": "madushas/pdb_patch",
     "stable": "v0.7.4",
