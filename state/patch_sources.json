@@ -1,7 +1,7 @@
 {
   "Akash-Sriram/morphe-google-photos": {
-    "beta": "v1.20.0-dev.2",
-    "beta_date": "2026-12-03T10:42:08Z",
+    "beta": "v1.20.0-dev.3",
+    "beta_date": "2026-12-04T17:28:20Z",
     "blocked": false,
     "host": "github",
     "repo": "Akash-Sriram/morphe-google-photos",
@@ -153,8 +153,8 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.97.0-dev.5",
-    "beta_date": "2026-12-03T21:42:03Z",
+    "beta": "v1.98.0-dev.1",
+    "beta_date": "2026-12-04T19:31:54Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
