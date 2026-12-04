@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-03T20:37:58Z"
+    "publishedAt": "2026-12-04T01:10:40Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2062,10 +2062,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.97.0-dev.3.mpp"
+        "hxreborn/patches-1.97.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.3"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.5"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2083,8 +2083,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260344",
-      "publishedAt": "2026-12-03T20:37:43Z"
+      "originBuild": "260345",
+      "publishedAt": "2026-12-04T01:10:16Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -2099,10 +2099,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.3.0-dev.8.mpp"
+        "heval99/patches-3.3.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0-dev.8"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0-dev.10"
       ],
       "appliedPatches": [
         "Disable ads",
@@ -2124,8 +2124,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260333",
-      "publishedAt": "2026-12-02T11:34:05Z"
+      "originBuild": "260345",
+      "publishedAt": "2026-12-04T01:10:16Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
