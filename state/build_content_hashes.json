@@ -117,7 +117,7 @@
       ]
     },
     "reddit-morphe-v2026.40.0-arm64-v8a": {
-      "hash": "1ea8e6f14a420a7f3c4855bbad5ff607",
+      "hash": "b854f74e846515c0f7cc94e1da2dbf67",
       "kinds": [
         "apk"
       ]
@@ -159,7 +159,7 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "5d37b34be81de69e823f36d2219d0ea9",
+      "hash": "98684ca96b0755df595a7d6acec48158",
       "kinds": [
         "apk"
       ]
@@ -220,6 +220,18 @@
     },
     "gboard-combined-v18.8.1.1022711984-beta-arm64-v8a-arm64-v8a": {
       "hash": "2fc1939a916843401dcf97a287795828",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-arm64-v8a": {
+      "hash": "e9e74d9ced3dbb10cca433b8b748baf8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-morphe-v21.35.448-arm64-v8a": {
+      "hash": "b33f0345bf3e024383324984bb5b19ad",
       "kinds": [
         "apk"
       ]
