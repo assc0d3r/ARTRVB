@@ -37,7 +37,7 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "8a313d89e7bd1399bbfc903dc25b4ac9",
+      "hash": "410981f2cbedf6a323cd6a6c3ad2d846",
       "kinds": [
         "apk"
       ]
@@ -50,6 +50,12 @@
     },
     "youtube-morphe-v21.35.448-arm64-v8a": {
       "hash": "4481018089ad55d79f083066eb82b2ce",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a": {
+      "hash": "6c13c2e8fd975f4e4417fc7343d0484b",
       "kinds": [
         "apk"
       ]
