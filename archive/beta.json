@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-04T21:25:58Z"
+    "publishedAt": "2026-12-04T23:35:32Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1605,35 +1605,6 @@
       "originBuild": "260333",
       "publishedAt": "2026-12-02T11:34:05Z"
     },
-    "google-photos-akashsriram-v7.99.0.1007655401-arm64-v8a.apk": {
-      "name": "google-photos-akashsriram",
-      "version": "7.99.0.1007655401",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "akashsriram",
-      "brandName": "AkashSriram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.photos",
-      "patchSources": [
-        "Akash-Sriram/patches-1.19.0-dev.2.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.2"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "DCIM & backup control",
-        "Flag manager & Toolkit",
-        "Media engine & AI fixes",
-        "Spoof features",
-        "GmsCore support"
-      ],
-      "originBuild": "260230",
-      "publishedAt": "2026-11-18T17:18:38Z"
-    },
     "gboard-combined-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-combined",
       "version": "18.6.3.1002251336-release-arm64-v8a",
@@ -2062,10 +2033,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.98.0-dev.1.mpp"
+        "hxreborn/patches-1.98.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.1"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.3"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2083,8 +2054,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260347",
-      "publishedAt": "2026-12-04T21:25:37Z"
+      "originBuild": "260348",
+      "publishedAt": "2026-12-04T23:35:20Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
