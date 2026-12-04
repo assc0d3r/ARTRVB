@@ -1,7 +1,7 @@
 {
   "beta": {
     "truecaller-heval99-v26.46.7-arm64-v8a": {
-      "hash": "30d9e3d8ee048db776bfb6b36f902ce4",
+      "hash": "6cd744035f3658e4aad1690b5d4d650a",
       "kinds": [
         "apk"
       ]
@@ -37,7 +37,7 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "32d2f5cc794d411ea5e084d5d7a094c2",
+      "hash": "8a313d89e7bd1399bbfc903dc25b4ac9",
       "kinds": [
         "apk"
       ]
