@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-05T13:59:04Z"
+    "publishedAt": "2026-12-05T21:05:51Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2038,10 +2038,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.98.0-dev.3.mpp"
+        "hxreborn/patches-1.98.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.3"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.5"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2059,8 +2059,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260348",
-      "publishedAt": "2026-12-04T23:35:20Z"
+      "originBuild": "260352",
+      "publishedAt": "2026-12-05T21:05:32Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -2270,18 +2270,18 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "Akash-Sriram/patches-1.20.0-dev.4.mpp"
+        "Akash-Sriram/patches-1.20.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0-dev.4"
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0-dev.5"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Morphe Core",
         "GmsCore support"
       ],
-      "originBuild": "260350",
-      "publishedAt": "2026-12-05T07:40:30Z"
+      "originBuild": "260352",
+      "publishedAt": "2026-12-05T21:05:32Z"
     }
   }
 }
