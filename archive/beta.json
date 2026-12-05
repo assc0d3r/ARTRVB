@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-05T07:40:49Z"
+    "publishedAt": "2026-12-05T13:59:04Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1103,16 +1103,17 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.9.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.9"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "Always show Hide",
         "App icon",
         "AutoModerator comments",
         "Collapse all comments",
+        "Collapsed page headers",
         "Colorize comment indent lines",
         "Comment emoji reply",
         "Content-type filter",
@@ -1136,6 +1137,7 @@
         "Feed auto-scroll",
         "Feed media max height",
         "Finer text size",
+        "Fix NSFW warnings and unintended reveals",
         "Flair filters",
         "Force system font",
         "Full width feed media",
@@ -1151,6 +1153,7 @@
         "Hide communities shelf",
         "Hide community highlights",
         "Hide community menu badge",
+        "Hide exit hint",
         "Hide home tabs",
         "Hide interactive posts",
         "Hide media viewer components",
@@ -1170,12 +1173,13 @@
         "Open links directly",
         "Open links externally",
         "Open system share sheet",
+        "Permanently disable NSFW content",
+        "Post quick buttons",
         "Post side panel",
         "Private browsing mode",
         "Redgifs audio",
         "Remember collapsed comments",
         "Remove subreddit dialog",
-        "Repost button downloads",
         "Sanitize sharing links",
         "Search hidden profiles",
         "See-through status bar",
@@ -1188,10 +1192,11 @@
         "Tablet grid feed",
         "Theme",
         "Video picture-in-picture",
-        "Video playback speed"
+        "Video playback speed",
+        "Volume key navigation"
       ],
-      "originBuild": "260333",
-      "publishedAt": "2026-12-02T11:34:05Z"
+      "originBuild": "260351",
+      "publishedAt": "2026-12-05T13:58:33Z"
     },
     "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
       "name": "sonyliv-android-tv-chiggi",
@@ -1263,10 +1268,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.12.0-dev.7.mpp"
+        "crimera/patches-3.12.0-dev.8.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7"
+        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.8"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -1344,8 +1349,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260330",
-      "publishedAt": "2026-12-01T23:26:57Z"
+      "originBuild": "260351",
+      "publishedAt": "2026-12-05T13:58:33Z"
     },
     "universal-tv-remote-rushiranpise-v1.8.1-arm64-v8a.apk": {
       "name": "universal-tv-remote-rushiranpise",
@@ -2111,10 +2116,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.5.0-dev.11.mpp"
+        "MorpheApp/patches-2.6.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2249,8 +2254,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260342",
-      "publishedAt": "2026-12-03T15:30:18Z"
+      "originBuild": "260351",
+      "publishedAt": "2026-12-05T13:58:33Z"
     },
     "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
