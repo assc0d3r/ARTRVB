@@ -35,8 +35,8 @@
   },
   "crimera/piko": {
     "beta": {
-      "com.twitter.android": "5675a80e70f208a028560d3e1a351ce3",
-      "shared": "c01db3a472f6fb27f437ac8d68f14db5"
+      "com.twitter.android": "85803414135e4d91109324606af48fa1",
+      "shared": "3a18882ec98a70e8dda70aeffdc83f13"
     },
     "stable": {
       "com.twitter.android": "333e61cd2831aace8ead433d56722a39",
@@ -111,9 +111,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
-      "com.reddit.frontpage": "ce8e35e28c03a10217c793cb74bf91a3",
-      "shared": "62c3208c5c00e15c74714d1564e62458"
+      "com.google.android.youtube": "cf59bde8665375b65fb50a0d787c4dcd",
+      "com.reddit.frontpage": "028f0cf510d87ed344fa9878aa41bf46",
+      "shared": "5e9ef777a6b4a9fbe22357d872d73fc5"
     },
     "stable": {
       "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
