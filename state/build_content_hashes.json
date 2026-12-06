@@ -171,7 +171,7 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "98684ca96b0755df595a7d6acec48158",
+      "hash": "5a641c2b0ae2c14670987ccb9baaa8b4",
       "kinds": [
         "apk"
       ]
@@ -201,7 +201,7 @@
       ]
     },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
-      "hash": "63b55cda2555072f652d158acd6b169f",
+      "hash": "2667511d13d92d53460191afe43f7a0e",
       "kinds": [
         "apk"
       ]
@@ -244,6 +244,12 @@
     },
     "youtube-morphe-v21.35.448-arm64-v8a": {
       "hash": "87d3fd68bcda6e35be9d487819274c6f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-v13.4.4-arm64-v8a": {
+      "hash": "daab445c4c543a97784624d02bc8dadf",
       "kinds": [
         "apk"
       ]
