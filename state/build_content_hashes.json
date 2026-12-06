@@ -81,7 +81,7 @@
       ]
     },
     "instagram-hushgram-v457.0.0.55.73-arm64-v8a": {
-      "hash": "05813b284e261896ee8625e4796a951d",
+      "hash": "d4c03de1e452be0ec544a4057249654b",
       "kinds": [
         "apk"
       ]
@@ -111,7 +111,7 @@
       ]
     },
     "twitter-piko-v12.19.1-release.0-arm64-v8a": {
-      "hash": "0cbdedf9d651340b8ed36ae53f81ff9f",
+      "hash": "e48543e0de3fe6e46aca8342177b8db8",
       "kinds": [
         "apk"
       ]
@@ -250,6 +250,12 @@
     },
     "telegram-hushtelegram-v13.4.4-arm64-v8a": {
       "hash": "daab445c4c543a97784624d02bc8dadf",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-v589.0.0.103.55-arm64-v8a": {
+      "hash": "2db23ce7a8dbc1153edcb71aa3c1626f",
       "kinds": [
         "apk"
       ]
