@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "5374e9781bb296c1bc9342dc87dbae37",
-      "com.tradingview.tradingviewapp": "ad94ceeff93f7afab381cd8bd8eb4f5e",
-      "shared": "d7aba3775a483b825bde9c40b2255873"
+      "ch.protonvpn.android": "87666601479e08fc5bf08e31fbc62310",
+      "com.tradingview.tradingviewapp": "dc0a853c29f44bc253ebc579e4ebee40",
+      "shared": "192f0cff0b5bfc601545505f9d0776a5"
     },
     "stable": {
       "ch.protonvpn.android": "17a3c174e112e858b5c2befe5f5d3076",
@@ -195,8 +195,8 @@
   "sysadmindoc/hushpinterest": {
     "beta": {},
     "stable": {
-      "com.pinterest": "a03e37f58c4ff80d709d07762fb3840b",
-      "shared": "19053d15eb225c0750277280bf1e72ee"
+      "com.pinterest": "46d0c4dab5062c12b52deeb40fd5aaf0",
+      "shared": "7657f9c7f1950e8134fda77fc766b19b"
     }
   },
   "sysadmindoc/hushtelegram": {
