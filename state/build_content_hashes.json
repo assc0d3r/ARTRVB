@@ -1,7 +1,7 @@
 {
   "beta": {
     "truecaller-heval99-v26.46.7-arm64-v8a": {
-      "hash": "6cd744035f3658e4aad1690b5d4d650a",
+      "hash": "5608902bf029660c9d56d0b49995e195",
       "kinds": [
         "apk"
       ]
@@ -25,7 +25,7 @@
       ]
     },
     "twitter-piko-v12.19.1-release.0-arm64-v8a": {
-      "hash": "33819106950ab30d0afb90cd36efa42f",
+      "hash": "e60501f76790a75ca590a209e3a667c8",
       "kinds": [
         "apk"
       ]
@@ -56,6 +56,12 @@
     },
     "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a": {
       "hash": "c49550dbc20b8b4f7375fab66f6115a2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a": {
+      "hash": "7d423c91a5ff23dd1727bff350ce3883",
       "kinds": [
         "apk"
       ]
