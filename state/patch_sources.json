@@ -9,8 +9,8 @@
     "stable_date": "2026-12-02T09:12:15Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.6.0-dev.1",
-    "beta_date": "2026-12-05T10:50:17Z",
+    "beta": "v2.6.0-dev.2",
+    "beta_date": "2026-12-06T11:05:37Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -59,8 +59,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushTelegram",
-    "stable": "v0.0.27",
-    "stable_date": "2026-11-25T08:57:25Z"
+    "stable": "v0.0.28",
+    "stable_date": "2026-12-06T12:17:47Z"
   },
   "V4n1X/morphe-patches": {
     "beta": "",
@@ -153,13 +153,13 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.98.0-dev.5",
-    "beta_date": "2026-12-05T19:26:42Z",
+    "beta": "v1.99.0-dev.1",
+    "beta_date": "2026-12-06T13:55:01Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.97.0",
-    "stable_date": "2026-12-04T07:34:59Z"
+    "stable": "v1.98.0",
+    "stable_date": "2026-12-06T08:53:58Z"
   },
   "ihatenodejs/aidans-patches": {
     "beta": "v1.11.0-dev.2",
