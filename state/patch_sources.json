@@ -1,7 +1,7 @@
 {
   "Akash-Sriram/morphe-google-photos": {
-    "beta": "v1.20.0-dev.5",
-    "beta_date": "2026-12-05T18:10:53Z",
+    "beta": "v1.20.0-dev.6",
+    "beta_date": "2026-12-06T05:50:56Z",
     "blocked": false,
     "host": "github",
     "repo": "Akash-Sriram/morphe-google-photos",
@@ -117,8 +117,8 @@
     "stable_date": "2026-12-06T00:24:20Z"
   },
   "crimera/piko": {
-    "beta": "v3.12.0-dev.8",
-    "beta_date": "2026-12-05T07:59:56Z",
+    "beta": "v3.12.0-dev.9",
+    "beta_date": "2026-12-06T02:51:59Z",
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
@@ -135,8 +135,8 @@
     "stable_date": "2026-11-09T19:03:42Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v3.3.0-dev.11",
-    "beta_date": "2026-12-04T13:22:20Z",
+    "beta": "v3.4.0-dev.1",
+    "beta_date": "2026-12-06T03:42:44Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",

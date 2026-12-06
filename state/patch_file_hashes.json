@@ -1,8 +1,8 @@
 {
   "akash-sriram/morphe-google-photos": {
     "beta": {
-      "com.google.android.apps.photos": "6f7784242beae724c6b64708443f1d54",
-      "shared": "5d01fdc56862bec33483fa957c4a3be3"
+      "com.google.android.apps.photos": "26125ea544406eae3fb8ccdd2adf1992",
+      "shared": "ee618fd46e020a04bbd752d446d1df6a"
     },
     "stable": {
       "com.google.android.apps.photos": "bdceb2c2ef98c1dea818817a27d3bd22",
@@ -36,7 +36,7 @@
   "crimera/piko": {
     "beta": {
       "com.twitter.android": "85803414135e4d91109324606af48fa1",
-      "shared": "3a18882ec98a70e8dda70aeffdc83f13"
+      "shared": "d137aa2f035da05edb86a97ec52307f7"
     },
     "stable": {
       "com.twitter.android": "333e61cd2831aace8ead433d56722a39",
@@ -53,9 +53,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "d42eaf6aa0835418555df118cba2761f",
-      "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
-      "shared": "e2ce18c964409cf0dc4f91bc4ef85543"
+      "com.astrapaging.vff": "1c5f21b2893d0e2a4e7bd5ffd08dd3bd",
+      "com.truecaller": "0f5195315a5e25145fe86369801d7d7d",
+      "shared": "9c5cf2a6137270b3c783c030bcc69225"
     },
     "stable": {
       "com.astrapaging.vff": "d42eaf6aa0835418555df118cba2761f",
