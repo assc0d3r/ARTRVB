@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-06T07:31:54Z"
+    "publishedAt": "2026-12-06T14:08:45Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -790,32 +790,6 @@
       "originBuild": "260127",
       "publishedAt": "2026-11-05T13:04:43Z"
     },
-    "google-photos-akashsriram-v8.0.0.1011730683-arm64-v8a.apk": {
-      "name": "google-photos-akashsriram",
-      "version": "8.0.0.1011730683",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "akashsriram",
-      "brandName": "AkashSriram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.photos",
-      "patchSources": [
-        "Akash-Sriram/patches-1.20.0-dev.2.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0-dev.2"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Morphe Core",
-        "GmsCore support"
-      ],
-      "originBuild": "260342",
-      "publishedAt": "2026-12-03T15:30:18Z"
-    },
     "instagram-hushgram-v453.0.0.57.79-arm64-v8a.apk": {
       "name": "instagram-hushgram",
       "version": "453.0.0.57.79",
@@ -1103,10 +1077,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -1183,9 +1157,11 @@
         "Sanitize sharing links",
         "Search hidden profiles",
         "See-through status bar",
+        "Settings assistant",
         "Settings in sidebar",
         "Share post content",
         "Show flairs in home feed",
+        "Snap feed scrolling",
         "Spoof signature",
         "Start as guest",
         "Swipe up for comments",
@@ -1195,8 +1171,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260351",
-      "publishedAt": "2026-12-05T13:58:33Z"
+      "originBuild": "260354",
+      "publishedAt": "2026-12-06T14:08:20Z"
     },
     "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
       "name": "sonyliv-android-tv-chiggi",
@@ -2038,10 +2014,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.98.0-dev.5.mpp"
+        "hxreborn/patches-1.99.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.5"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0-dev.1"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2059,8 +2035,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260352",
-      "publishedAt": "2026-12-05T21:05:32Z"
+      "originBuild": "260354",
+      "publishedAt": "2026-12-06T14:08:20Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -2116,10 +2092,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.1.mpp"
+        "MorpheApp/patches-2.6.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2229,6 +2205,7 @@
         "Save to Watch later",
         "Seekbar",
         "Series tracking",
+        "Settings assistant",
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
@@ -2254,8 +2231,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260351",
-      "publishedAt": "2026-12-05T13:58:33Z"
+      "originBuild": "260354",
+      "publishedAt": "2026-12-06T14:08:20Z"
     },
     "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
