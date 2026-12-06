@@ -1,7 +1,7 @@
 {
   "Akash-Sriram/morphe-google-photos": {
-    "beta": "v1.20.0-dev.6",
-    "beta_date": "2026-12-06T05:50:56Z",
+    "beta": "v1.20.0-dev.7",
+    "beta_date": "2026-12-06T15:05:47Z",
     "blocked": false,
     "host": "github",
     "repo": "Akash-Sriram/morphe-google-photos",
@@ -23,8 +23,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushFacebook",
-    "stable": "v0.26.0",
-    "stable_date": "2026-11-30T04:42:08Z"
+    "stable": "v0.27.0",
+    "stable_date": "2026-12-06T14:21:19Z"
   },
   "SysAdminDoc/HushGram": {
     "beta": "",
@@ -32,8 +32,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushGram",
-    "stable": "v0.0.23",
-    "stable_date": "2026-11-30T10:31:16Z"
+    "stable": "v0.0.24",
+    "stable_date": "2026-12-06T14:45:18Z"
   },
   "SysAdminDoc/HushMessenger": {
     "beta": "",
@@ -122,8 +122,8 @@
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
-    "stable": "v3.11.1",
-    "stable_date": "2026-11-10T12:59:39Z"
+    "stable": "v3.12.0",
+    "stable_date": "2026-12-06T15:00:52Z"
   },
   "durgesh0505/chiggi_morphe_patches": {
     "beta": "",
