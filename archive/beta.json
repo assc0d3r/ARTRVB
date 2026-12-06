@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-06T14:08:45Z"
+    "publishedAt": "2026-12-06T17:08:01Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2273,10 +2273,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "Akash-Sriram/patches-1.20.0-dev.6.mpp"
+        "Akash-Sriram/patches-1.20.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0-dev.6"
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0-dev.7"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2291,8 +2291,8 @@
         "Timeline folder filter",
         "GmsCore support"
       ],
-      "originBuild": "260353",
-      "publishedAt": "2026-12-06T07:31:22Z"
+      "originBuild": "260356",
+      "publishedAt": "2026-12-06T17:07:45Z"
     }
   }
 }
