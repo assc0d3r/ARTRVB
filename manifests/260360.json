@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260360",
+    "channel": "stable",
+    "publishedAt": "2026-12-07T16:37:58Z"
+  },
+  "files": {
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
+      "name": "proton-vpn-hxreborn",
+      "version": "5.22.3.0",
+      "appKey": "protonvpn",
+      "appName": "Proton VPN",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonvpn.android",
+      "patchSources": [
+        "hxreborn/patches-1.99.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Disable telemetry",
+        "Hide upgrade promotions",
+        "Material 3 switches",
+        "Remove server change delay",
+        "Show free server locations",
+        "Split tunneling rules",
+        "Unlock LAN connections",
+        "Unlock NetShield",
+        "Unlock connection preferences",
+        "Unlock custom DNS",
+        "Unlock profiles",
+        "Unlock split tunneling"
+      ],
+      "originBuild": "260360",
+      "publishedAt": "2026-12-07T16:37:58Z"
+    },
+    "spotify-spicetify-v9.2.4.2644-arm64-v8a.apk": {
+      "name": "spotify-spicetify",
+      "version": "9.2.4.2644",
+      "appKey": "spotify",
+      "appName": "Spotify",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "spicetify",
+      "brandName": "Spicetify",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.spotify.music",
+      "patchSources": [
+        "spicetify/patches-1.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/spicetify/morphe-patches/releases/tag/v1.4.0"
+      ],
+      "appliedPatches": [
+        "Clean sharing links",
+        "Hide Home and Browse ads",
+        "Hide Premium tab",
+        "Hide player ad cards",
+        "Pin shortcuts on Home",
+        "Spicetify extensions",
+        "Theme colors"
+      ],
+      "originBuild": "260360",
+      "publishedAt": "2026-12-07T16:37:58Z"
+    }
+  }
+}
