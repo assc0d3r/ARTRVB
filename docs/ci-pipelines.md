@@ -37,7 +37,7 @@ step's output is the next step's input:
 |---|---|---|
 | Fetch configs & state | `fetch_data_branch.sh` | hard-fails if `data` is missing — no silent fallback to stale state |
 | Compile Base Configs | `compile_patch_configs.py` | every app's pool membership from `configs/patches/*.toml` |
-| Sync Patch Sources | `sync_patch_sources.py` | discovers all `(patches-source, host)` pairs, lists releases on GitHub/GitLab/Codeberg, rewrites `state/patch_sources.json`, prunes sources no config uses, emits `TRIGGER_STABLE`/`TRIGGER_BETA`/`TRIGGER_BLOCKED` and writes `changed_sources.json` |
+| Sync Patch Sources | `sync_patch_sources.py` | discovers all `(patches-source, host)` pairs, lists releases on GitHub/GitLab/Codeberg or an opt-in Forgejo URL host, rewrites `state/patch_sources.json`, prunes sources no config uses, emits `TRIGGER_STABLE`/`TRIGGER_BETA`/`TRIGGER_BLOCKED` and writes `changed_sources.json` |
 | Fetch App Versions | `ci_fetch_app_versions.sh` | scrapes current store versions (honours `"_check_only_listed"` in `state/app_versions.json`). Sources are asked in `DL_SRCS` order — the engine's own download order, read from `scripts/utils.sh` — so the version recorded is the one the build would be handed first; `cache_repo`, `direct` and `archive` are never asked for a listing (the cache and the mirror answer "do you have X?", not "what is the latest X?", and a direct URL's version only exists in its bytes). Every answer names the source it came from, and a source that loads but lists nothing is warned about by name before the search continues: a silent fall-through is what let one flaky Uptodown scrape hand a group to APKMirror, a release ahead, and record that as an update. Stays **soft** — no source answering at all writes `::error::` and moves on with the previous baseline, because one store rate-limiting the runner must not stall every other app's build |
 | Compare App Versions | `ci_compare` step | `TRIGGER_APP_UPDATE` when a tracked app moved **up**. Both sides are first reduced to their release key — everything before the first space, because stores print one release two ways (`349.9`, `349.9 - Stable`) — and the new key must beat the old under `get_highest_ver`, the engine's own comparator. A reformat of the same release and a lower version are each refused with a `::warning::` naming both values and leave `state/app_versions.json` byte-identical: re-recording either would re-key the build's cache name and re-patch an APK that never moved |
 | Detect config changes | `ci_detect_config_changes.sh` | always runs: diffs the compiled config against `state/built_shape.json` — its arch set **and** each app's tracked config map — enqueues new apps/arches (`reason: new`), apps whose tracked config moved (`reason: config`, with the field diff written to `changed_apps.json`) and carried-over retries into `state/pending_builds.json`, prunes queue entries whose app/arch left the config (the `built_shape` memory is kept, so re-enabling an app is not a new build request), **re-arms** an entry whose app config changed since it was written (`cfg` fingerprint: attempts reset, park lifted), names the reason for every woken app in the step log (the tracked-field diff, or `no tracked field differs from the last-built baseline; still owed: <arch>:<kind>` when the fields match but artifacts are missing - the shape that printed as a bare colon in run 41590950846; an app with an empty diff stays out of `changed_apps.json` and so out of the announcement), and emits `TRIGGER_CONFIG_CHANGE` — which means "the watcher's state moved", not "build this": it is the only signal that gets `state/*.json` committed to `data`, and whether a run starts is decided downstream by the enabled-app count in the pool (why: [decisions/0010](decisions/0010-config-change-pending-builds.md), [0014](decisions/0014-config-changes-that-earn-a-rebuild.md)) |
@@ -52,6 +52,17 @@ step's output is the next step's input:
 
 Some design rules worth preserving:
 
+- **Reseam sources are bundle-diffable through their bundle manifest.**
+  `patchers.py:ci_bundle_diffable` certifies `revanced`, `morphe`, and `reseam`;
+  `ci_check_app_patches.py` sends a `.reseam` asset to `process_reseam_zip`
+  while other bundles keep the ReVanced/Morphe directory walk. The Reseam
+  manifest records a fingerprint per patch/module; for each configured app the
+  hasher walks that app's compatible patches and their local dependencies and
+  hashes the resulting records. Universal patches are conservatively included
+  for every app because config can opt them in; package-specific patches for
+  packages absent from the config are ignored. This is the same per-app update
+  model the bundle advertises, not a guess at its jar layout. Reseam itself
+  uses the GitHub mirror; a Forgejo URL host is supported separately.
 - **`changed_sources.json` is written once**, by the sync step
   (`derive_source_changes.py`). Config generation, the patch-relevance scan and
   the trigger flags all project from that one record, so three steps can never
@@ -186,7 +197,7 @@ Step order, with the reason each is where it is:
    runs as a job `service` on `:8000`.
 7. `scripts/build.sh <config>` — the engine ([build-engine.md](build-engine.md)).
    `UPLOAD_APKS_REPO` + `APKS_REPO_TOKEN` turn on the shared cache repo;
-   `RVB_MORPHE_PASSTHROUGH`, `RVB_DEDUP_MODE` and the `RELEASE_NOTES_*_LINK`
+   `RVB_BUNDLE_PASSTHROUGH`, `RVB_DEDUP_MODE` and the `RELEASE_NOTES_*_LINK`
    vars are passed here. On any per-app failure the engine writes a record to
    `temp/failures/` (kept across the run's end, wiped at start), which the next
    step consumes. An app whose freshly patched APK matches its published
@@ -560,9 +571,11 @@ the runner's git config.
 |---|---|---|---|
 | secret | `GITHUB_TOKEN` (auto) | all | `contents: write` on the jobs that push branches |
 | secret | `KEYSTORE_B64`, `KEYSTORE_P12_B64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` | build | signing identity; **all four required** — `install_keystore.sh` fails the run when any is missing and no keystore ships in the repo ([decisions/0008](decisions/0008-signing-identity-is-secret-only.md)) |
+| secret | `KEYSTORE_RESEAM_P12_B64` | build | the **ECDSA P-256** key the Reseam CLI signs with, same alias/password as the identity above; only the `reseam-cli` flow opens it, so an app on that toolchain fails without it. Unset elsewhere skips it with a warning ([decisions/0020](decisions/0020-reseam-signs-with-its-own-ec-key.md)) |
 | secret | `APKS_REPO_TOKEN` | build, cleanup | cross-repo write to `nullcpy/apks`, doubles as dispatch token |
 | secret | `ARCHIVE_REPO_TOKEN` | build | cross-repo write to `nullcpy/archive` (per-build mirror + manifest push) and the `workflow_dispatch` that rebuilds its pages, which needs Actions write; with `ARCHIVE_REPO` unset the whole feature is off |
-| secret | `CODEBERG_TOKEN` | watcher | raises Codeberg/Forgejo rate limits |
+| secret | `CODEBERG_TOKEN` | watcher | raises Codeberg rate limits |
+| secret | `FORGEJO_TOKEN` | watcher | raises rate limits on opt-in Forgejo URL hosts |
 | secret | `TG_TOKEN`, `WEBSITE_DISPATCH_TOKEN` (optional) | notify steps | |
 | secret | `DISCORD_WEBHOOK_PATCH_ALERT`, `DISCORD_WEBHOOK_GITHUB_LOG`, `DISCORD_WEBHOOK_BUILDER_LOG` (optional) | notify steps | per-channel Discord mirrors; unset means that sink is not mirrored ([§Discord mirror](#discord-mirror-notify_discordsh)) |
 | var | `APKS_REPO`, `WEBSITE_REPO` | build, cleanup | alternate cache/site repos for forks |
@@ -570,7 +583,7 @@ the runner's git config.
 | var | `TG_CHAT_ID`, `TG_CHAT_ID_BROADCAST`, `TG_THREAD_CI`, `TG_THREAD_STABLE`, `TG_THREAD_BETA`, `TG_THREAD_NOTIFY`, `TG_THREAD_ANNOUNCE` | notifications | the chat handle and every topic ID come from here only, and an unset one fails its notify step (see the target guard above) instead of falling back to a written-in chat; `TG_THREAD_NOTIFY` is the log topic and receives two separate kinds of message — the per-app build/download failure report, and the watcher's build-queue notice listing what the run resolved to build; `TG_THREAD_ANNOUNCE` is the announcement topic — config additions and config-change rebuild notices together (that step is `continue-on-error`, so an unset one only skips the notice). It replaced `TG_THREAD_NEWAPPS`, which pointed at the same topic under the narrower name |
 | var | `GH_BUILDLOG_CATEGORY` | build | the GitHub Discussions category for the per-build log; **unset skips the additive log entirely**, it is never defaulted to a written-in name ([decision 0018](decisions/0018-github-discussions-are-an-additive-build-log.md)) |
 | var | `RELEASE_NOTES_DISCORD_LINK`, `RELEASE_NOTES_DONATE_LINK`, `RELEASE_NOTES_WEBSITE_LINK` | build, watcher | the footer links of the generated release body; `RELEASE_NOTES_WEBSITE_LINK` doubles as the announcement's download link (`WEBSITE_LINK`). No URL is written into the workflows or the scripts, so an unset var drops its entry — the announcement loses the whole download line — instead of inventing a target |
-| var | `RVB_MORPHE_PASSTHROUGH` | build | bundle handling escape hatch |
+| var | `RVB_BUNDLE_PASSTHROUGH` | build | bundle handling escape hatch for morphe and reseam; `false` restores merge-at-download |
 | var | `RVB_MORPHE_STRIPLIBS` | build | bisect switch for morphe's own `--striplibs`, which is then the **only** native-lib strip a plain-APK input gets — the engine stops rewriting that input, because deleting entries from it would delete its signing block ([build-engine.md](build-engine.md)); `false` restores the engine `zip -d` rewrite and drops the flag (bundle trims are unaffected) |
 
 ## Log conventions

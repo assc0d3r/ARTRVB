@@ -21,9 +21,9 @@ remove-rv-integrations-checks = true # remove checks from the revanced integrati
 dpi = "320dpi nodpi"            # apkmirror 'Screen DPI' values to accept; 'auto' also takes whatever else the release has. default: "nodpi anydpi auto"
 
 patches-source = "revanced/revanced-patches" # where to fetch patches bundle from. default: "MorpheApp/morphe-patches"
-patches-source-host = "github"               # source host for patches: "github", "gitlab" or "codeberg". default: "github"
+patches-source-host = "github"               # source host for patches: "github", "gitlab", "codeberg" or a Forgejo http(s) URL. default: "github"
 cli-source = "ReVanced/revanced-cli"             # where to fetch cli from. default: "MorpheApp/morphe-desktop"
-cli-source-host = "github"                       # source host for cli: "github", "gitlab" or "codeberg". default: "github"
+cli-source-host = "github"                       # source host for cli: "github", "gitlab", "codeberg" or a Forgejo http(s) URL. default: "github"
 # options like cli-source can also set per app
 brand = "Morphe"                     # patch brand/engine identity (e.g. "ReVanced Advanced", "Piko", "Morphe", "Android TV"). default: patches-source owner.
 
@@ -293,6 +293,14 @@ patches-version = "'stable' 'v1.2.3'"             # per-source versions
 > bundle is downloaded from the release asset's `browser_download_url`, whatever the file
 > is called (`app-release.apk` is common for Xposed modules), and the changelog link is
 > built as `https://codeberg.org/<owner>/<repo>/releases/tag/<tag>`.
+>
+> **Other Forgejo instances** are opt-in: put the instance URL itself in the host
+> field, e.g. `patches-source-host = "https://git.reseam.app"`. It uses the same
+> Gitea API and channel rules as Codeberg, with the URL as the web root; a
+> `FORGEJO_TOKEN` secret raises its API rate limit. Named forges are unchanged.
+> Note that a Forgejo release may carry no assets (Reseam's do not — its files
+> live on the GitHub mirror), in which case the build fails loudly rather than
+> falling back to another forge.
 
 > [!TIP]
 > **Per-bundle patch selection**: When using multiple sources, separate patch lists 
@@ -363,6 +371,42 @@ patches-version = "stable"
 included-patches = "'unlock_developer_options' 'remove_snooze_warning' 'remove_ads' 'instafel'"
 ```
 
+## Reseam CLI
+
+`cli-source = "Reseam/reseam"` selects the Reseam patcher. It is a native binary
+(not a JAR), and `patches-source = "Reseam/patches"` supplies signed `.reseam`
+bundles. Use the GitHub mirror for both sources; the Forgejo releases carry no
+downloadable assets.
+
+```toml
+[YouTube-reseam]
+cli-source = "Reseam/reseam"
+cli-version = "stable"
+patches-source = "Reseam/patches"
+patches-version = "stable"
+version = "auto"
+arch = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube/"
+```
+
+The bundle signer key is read from the bundle's own signed metadata; do **not**
+put a `--trust` key or a password into `patcher-args`. Existing patch-selection
+keys keep their meaning: `included-patches`/`exclusive-patches` become
+`--enable`, `excluded-patches` becomes `--disable`, and `patcher-args` is passed
+verbatim (so Reseam flags such as `--option` and `--ignore-versions` can be set
+there). `version = "exp"` is rejected: Reseam has no per-version experimental
+channel. Reseam bundles declare version names but no ABI-tagged version codes,
+so `version-code = auto` resolves empty — set a code explicitly if a download
+source needs one.
+
+Reseam can also take a vendor `.apkm`/`.xapk`/`.apks` stock directly: the
+tool-neutral `RVB_BUNDLE_PASSTHROUGH` switch (on by default) keeps the bundle
+whole instead of apkeditor-merging it at download time; there is no separate
+Reseam switch. Reseam then selects the requested ABI itself, and the engine
+folds the resulting `.apks` back into the single APK the release and catalogue
+expect. Set `RVB_BUNDLE_PASSTHROUGH=false` to return to merged-APK input for
+every tool.
+
 ## Morphe Bundle Passthrough
 
 When the tool is **morphe-desktop** (`cli-source = "MorpheApp/morphe-desktop"`,
@@ -404,7 +448,7 @@ bundle download, for nothing.)
   needs nothing. All three work with passthrough active.
 - **Cache repo (`nullcpy/apks`)**: the bundle is uploaded as-is (it is the file
   the build used); the downloader side already accepts bundle extensions.
-- **Kill switch**: set the repo variable `RVB_MORPHE_PASSTHROUGH=false`
+- **Kill switch**: set the repo variable `RVB_BUNDLE_PASSTHROUGH=false`
   (Settings → Secrets and variables → Actions → Variables) to revert to the old
   merge-at-download behavior without a code change. Existing merged-`.apk`
   cache entries keep working for any non-morphe tool.
@@ -416,7 +460,7 @@ Configurations are organized in `configs/patches/*.toml` (e.g. `morphe.toml`, `a
 You do **not** need separate files for stable and beta:
 - **Single-File Co-existence**: All variants and builds for a brand or patch source can reside in the same `.toml` file.
 - **Top-Level Inheritance**: Keys defined at the top of the file before the first `[...]` header (such as `patches-source`, `brand`, `variant`, and `patches-version`) act as file-level defaults. Apps automatically inherit them, keeping app blocks concise and DRY.
-- **Default CLI Engine**: `cli-source` defaults to `"MorpheApp/morphe-desktop"` globally and can be completely omitted unless using alternative tools like `7723mod/NPatch` or `instafel/p-rel`.
+- **Default CLI Engine**: `cli-source` defaults to `"MorpheApp/morphe-desktop"` globally and can be completely omitted unless using alternative tools like `7723mod/NPatch`, `instafel/p-rel` or `Reseam/reseam`.
 - **Dynamic Pool Routing**:
   - **Stable Only (Default)**: If neither the file-level header nor the app specifies `patches-version`, the app is automatically compiled into the **stable** build pool only.
   - **Both Pools**: Setting `patches-version = "both"` (at the top of the file or in an app block) compiles the app into **both** stable and beta pools.

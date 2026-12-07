@@ -121,6 +121,9 @@ jobs:
         env:
           KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
           KEYSTORE_P12_B64: ${{ secrets.KEYSTORE_P12_B64 }}
+          KEYSTORE_RESEAM_P12_B64: ${{ secrets.KEYSTORE_RESEAM_P12_B64 }}
+          KEYSTORE_RESEAM_PASSWORD: ${{ secrets.KEYSTORE_RESEAM_PASSWORD }}
+          KEYSTORE_RESEAM_ALIAS: ${{ secrets.KEYSTORE_RESEAM_ALIAS }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: bash .github/scripts/install_keystore.sh
@@ -162,7 +165,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           NEXT_VER_CODE: ${{ steps.version.outputs.NEXT_VER_CODE }}
           CF_SOLVER_URL: "http://localhost:8000"
-          RVB_MORPHE_PASSTHROUGH: "${{ vars.RVB_MORPHE_PASSTHROUGH || 'true' }}"
+          RVB_BUNDLE_PASSTHROUGH: "${{ vars.RVB_BUNDLE_PASSTHROUGH || 'true' }}"
           RVB_MORPHE_STRIPLIBS: "${{ vars.RVB_MORPHE_STRIPLIBS || 'true' }}"
           RVB_DEDUP_MODE: ${{ env.RVB_DEDUP_MODE }}
           RELEASE_NOTES_DISCORD_LINK: ${{ vars.RELEASE_NOTES_DISCORD_LINK }}

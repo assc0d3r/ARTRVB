@@ -37,10 +37,25 @@ DEFAULT_UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 # BC provider and need nothing installed.
 # One alias, and the engine has a single RVB_KEYSTORE_PASS it passes as both store
 # and key password, so the two files must be built that way.
+#
+# A third store, RVB_KEYSTORE_RESEAM_P12, exists because the Reseam CLI signs only
+# with an ECDSA P-256 key (its PKCS#8 decoder rejects every other algorithm), so it
+# cannot use the RSA pair above. It is its own identity with its own password and
+# alias, held in a different key pair under the same RVB_KEYSTORE_RESEAM_PASS /
+# RVB_KEYSTORE_RESEAM_ALIAS variables. Only the reseam-cli flow and the merge_splits
+# call it makes read it. It is optional: configs that do not name Reseam never open
+# it, so it is not in require_signing_identity's required list - patch_apk names it
+# when it is missing. See docs/decisions/0020-reseam-signs-with-its-own-ec-key.md.
 RVB_KEYSTORE="${RVB_KEYSTORE-}"
 RVB_KEYSTORE_P12="${RVB_KEYSTORE_P12-}"
+RVB_KEYSTORE_RESEAM_P12="${RVB_KEYSTORE_RESEAM_P12-}"
+RVB_KEYSTORE_RESEAM_PASS="${RVB_KEYSTORE_RESEAM_PASS-}"
+RVB_KEYSTORE_RESEAM_ALIAS="${RVB_KEYSTORE_RESEAM_ALIAS-}"
 RVB_KEYSTORE_PASS="${RVB_KEYSTORE_PASS-}"
 RVB_KEY_ALIAS="${RVB_KEY_ALIAS-}"
+# Reseam patch id → display name map, populated by patch_apk's reseam-cli branch
+# so write_build_info can publish human-readable names instead of bundle ids.
+__RESEAM_PATCH_NAMES_JSON=""
 
 # Refuse before the first download instead of after patching: every build path
 # signs (the CLI --keystore flags, apksigner on merged bundles, -k for the xposed
@@ -55,6 +70,24 @@ require_signing_identity() {
 	done
 	if [ -n "${RVB_KEYSTORE-}" ] && [ ! -f "$RVB_KEYSTORE" ]; then epr "keystore not found: $RVB_KEYSTORE"; bad=1; fi
 	if [ -n "${RVB_KEYSTORE_P12-}" ] && [ ! -f "$RVB_KEYSTORE_P12" ]; then epr "keystore not found: $RVB_KEYSTORE_P12"; bad=1; fi
+	# The Reseam store is optional (only Reseam configs open it), but a path that
+	# is set must point at a store: otherwise the reseam branch blames the secret
+	# after the download instead of here.
+	if [ -n "${RVB_KEYSTORE_RESEAM_P12-}" ] && [ ! -f "$RVB_KEYSTORE_RESEAM_P12" ]; then
+		epr "Reseam keystore not found: $RVB_KEYSTORE_RESEAM_P12"
+		bad=1
+	fi
+	# The password is interpolated into an eval'd command line (and into single
+	# quotes for the -k arguments), so anything outside [0-9A-Za-z] would either
+	# split the argument or terminate it early.
+	if [ -n "${RVB_KEYSTORE_RESEAM_PASS-}" ] && [[ "$RVB_KEYSTORE_RESEAM_PASS" =~ [^0-9A-Za-z] ]]; then
+		epr "RVB_KEYSTORE_RESEAM_PASS must be alphanumeric: it is embedded in eval'd CLI arguments"
+		bad=1
+	fi
+	if [ -n "${RVB_KEYSTORE_RESEAM_ALIAS-}" ] && [[ "$RVB_KEYSTORE_RESEAM_ALIAS" =~ [^0-9A-Za-z_.-] ]]; then
+		epr "RVB_KEYSTORE_RESEAM_ALIAS must not contain characters that break eval'd CLI arguments"
+		bad=1
+	fi
 	# The password is interpolated into an eval'd command line (and into single
 	# quotes for the -k arguments), so anything outside [0-9A-Za-z] would either
 	# split the argument or terminate it early.
@@ -67,7 +100,7 @@ require_signing_identity() {
 		bad=1
 	fi
 	if [ "$bad" -ne 0 ]; then
-		epr "no usable signing identity - in CI set KEYSTORE_B64, KEYSTORE_P12_B64, KEYSTORE_PASSWORD and KEY_ALIAS; locally export RVB_KEYSTORE, RVB_KEYSTORE_P12, RVB_KEYSTORE_PASS and RVB_KEY_ALIAS"
+		epr "no usable signing identity - in CI set KEYSTORE_B64, KEYSTORE_P12_B64, KEYSTORE_PASSWORD and KEY_ALIAS; locally export RVB_KEYSTORE, RVB_KEYSTORE_P12, RVB_KEYSTORE_PASS and RVB_KEY_ALIAS (plus RVB_KEYSTORE_RESEAM_P12 for configs whose cli-source is Reseam)"
 		return 1
 	fi
 	return 0
@@ -78,13 +111,19 @@ require_signing_identity() {
 RVB_INSTAFEL_FALLBACK_COMMIT="${RVB_INSTAFEL_FALLBACK_COMMIT:-8e4756f}"
 RVB_INSTAFEL_DEFAULT_PATCHES="${RVB_INSTAFEL_DEFAULT_PATCHES:-unlock_developer_options remove_snooze_warning remove_ads amoled_theme instafel}"
 
-# Morphe bundle passthrough: when the CLI tool is morphe-desktop, the freshly
-# downloaded stock is a bundle format (.xapk/.apkm/.apks), and this switch is
-# on, the bundle is kept as the cache artifact (instead of apkeditor-merging
-# it) and passed to morphe directly — morphe merges bundles natively, and some
-# APKs misbehave after apkeditor's rewrite+re-sign. Set
-# RVB_MORPHE_PASSTHROUGH=false to revert to the old merge-at-download flow.
-RVB_MORPHE_PASSTHROUGH="${RVB_MORPHE_PASSTHROUGH:-true}"
+# Bundle passthrough: when a tool that merges bundles natively (morphe, reseam)
+# gets a bundle stock (.xapk/.apkm/.apks) and this switch is on, the vendor file
+# is kept as the cache artifact and handed to the patcher directly instead of
+# apkeditor-merging it at download time. Set it to false to revert to the
+# merge-at-download flow for every tool.
+RVB_BUNDLE_PASSTHROUGH="${RVB_BUNDLE_PASSTHROUGH:-true}"
+case "$RVB_BUNDLE_PASSTHROUGH" in
+true | false) ;;
+*)
+	printf 'ERROR: RVB_BUNDLE_PASSTHROUGH must be true or false, got %s\n' "$RVB_BUNDLE_PASSTHROUGH" >&2
+	exit 1
+	;;
+esac
 
 # Morphe's own native-lib strip: --striplibs filters at output assembly, so it reaches the
 # two things a rewrite of the input cannot - the multi-ABI libs a bundle's base.apk
@@ -106,6 +145,7 @@ declare -gA __PATCH_VER_CACHE__
 declare -gA __PKG_VERS_CACHE__
 declare -gA __DL_RESP_CACHE__
 declare -gA __EFF_PATCH_VER_CACHE__
+declare -gA __RESEAM_JSON_CACHE__
 
 # Patcher tool registry: resolve_patcher() + PATCHER_* flags.
 # RVB_PATCHERS_SH lets the trace harness point at it when utils.sh is sourced
@@ -414,6 +454,15 @@ java() {
 	env -i "${java_env[@]}" java ${RVB_JVM_MEM_ARG} --enable-native-access=ALL-UNNAMED "$@";
 }
 
+# Accepted source-host values. A full http(s) URL opts into a Forgejo/Gitea
+# instance at that address; the three named forges keep their existing meaning.
+_valid_source_host() {
+	case "${1,,}" in
+	github | gitlab | codeberg | http://* | https://*) return 0 ;;
+	*) return 1 ;;
+	esac
+}
+
 # Per-forge release API endpoints. $2 is always "owner/repo" (gitlab URL-encodes
 # it because its API keys projects by numeric/encoded path).
 # codeberg.org runs Forgejo, whose REST API is the Gitea one: paths hang off
@@ -426,6 +475,9 @@ source_release_api_base() {
 	case "$host" in
 		github) echo "https://api.github.com/repos/${src}/releases" ;;
 		codeberg) echo "https://codeberg.org/api/v1/repos/${src}/releases" ;;
+		# A full http(s) URL is an opt-in Forgejo/Gitea instance: it is both the
+		# host value and its own base URL, so no new config key or hidden map.
+		http://* | https://*) echo "${host%/}/api/v1/repos/${src}/releases" ;;
 		gitlab)
 			encoded=$(jq -nr --arg v "$src" '$v | @uri')
 			echo "https://gitlab.com/api/v4/projects/${encoded}/releases"
@@ -442,7 +494,7 @@ source_release_list_url() {
 	local host=${1,,} src=$2 base
 	base=$(source_release_api_base "$host" "$src") || return 1
 	case "$host" in
-	codeberg) echo "${base}?limit=50" ;;
+	codeberg | http://* | https://*) echo "${base}?limit=50" ;;
 	*) echo "${base}?per_page=100" ;;
 	esac
 }
@@ -456,6 +508,7 @@ source_release_web_url() {
 		github) echo "https://github.com/${src}/releases/tag/${tag}" ;;
 		# Forgejo/Gitea keeps GitHub's /releases/tag/<tag> web layout
 		codeberg) echo "https://codeberg.org/${src}/releases/tag/${tag}" ;;
+		http://* | https://*) echo "${host%/}/${src}/releases/tag/${tag}" ;;
 		gitlab) echo "https://gitlab.com/${src}/-/releases/${tag}" ;;
 		*) return 1 ;;
 	esac
@@ -468,7 +521,7 @@ source_release_tag_api() {
 		# This is the path a resolved tag takes (a concrete pin, or a channel keyword
 		# answered from state/patch_sources.json), so every supported forge needs an
 		# arm here - Forgejo keeps GitHub's /releases/tags/<tag> layout.
-		github | codeberg) echo "${base}/tags/${tag}" ;;
+		github | codeberg | http://* | https://*) echo "${base}/tags/${tag}" ;;
 		gitlab) echo "${base}/${tag}" ;;
 		*) return 1 ;;
 	esac
@@ -480,7 +533,7 @@ source_release_assets_json() {
 		# Codeberg assets sit directly under .assets[] like GitHub's, and a release
 		# there commonly ships a metadata sidecar (output-metadata.json) next to the
 		# apk, so the same .json/.asc filter matters.
-		github | codeberg) jq -e '[.assets[]? | select(.name | (endswith("asc") or endswith("json")) | not)]' ;;
+		github | codeberg | http://* | https://*) jq -e '[.assets[]? | select(.name | (endswith("asc") or endswith("json")) | not)]' ;;
 		gitlab) jq -e '[.assets.links[]? | select(.name | (endswith("asc") or endswith("json")) | not)]' ;;
 		*) return 1 ;;
 	esac
@@ -492,7 +545,7 @@ source_release_asset_url() {
 		github) jq -r '.url' ;;
 		# .url is null on Forgejo/Gitea installations; browser_download_url is the
 		# only usable link (and needs no auth header for public repos).
-		codeberg) jq -r '.browser_download_url // .url' ;;
+		codeberg | http://* | https://*) jq -r '.browser_download_url // .url' ;;
 		gitlab) jq -r '.direct_asset_url // .url' ;;
 		*) return 1 ;;
 	esac
@@ -517,7 +570,7 @@ source_release_pick_from_list() {
 	# contain it (v1.2.3-dev.4) - that is matched by the gitlab pattern below.
 	local host=${1,,} mode=$2
 	case "$host" in
-		github | codeberg)
+		github | codeberg | http://* | https://*)
 			# .draft is always false for GitHub (its API omits drafts entirely) but
 			# Forgejo lists them, and an unpublished release is nobody's channel entry.
 			# Both forges carry a per-release pre-release flag, so the flag alone
@@ -577,10 +630,24 @@ get_prebuilts() {
 # hxreborn/morphe-patches vs hxreborn/hxreborn-tiktok-patches), or the same
 # owner/repo on GitHub vs GitLab, never share a folder and cross-match by version.
 # Lowercased; '/' becomes '__'; the legacy '-rv' (ReVanced) marker is kept.
-rv_release_dir() { # $1=host (github|gitlab) $2=owner/repo -> ${TEMP_DIR}/<host>__<owner>__<repo>-rv
-	local slug=${2,,}
+rv_release_dir() { # $1=host $2=owner/repo -> ${TEMP_DIR}/<host>__<owner>__<repo>-rv
+	local host=${1,,} slug=${2,,}
+	# A Forgejo URL host carries slashes and a scheme; keep it a single path
+	# component. Named forges (github/gitlab/codeberg) are unchanged by this.
+	host=${host//[^a-z0-9]/_}
 	slug=${slug//\//__}
-	printf '%s/%s__%s-rv' "$TEMP_DIR" "${1,,}" "$slug"
+	printf '%s/%s__%s-rv' "$TEMP_DIR" "$host" "$slug"
+}
+
+# The exact release asset a native (non-JAR) CLI is published as. Substring or
+# "first asset" matching is unsafe here: Reseam ships a Windows binary beside
+# the Linux one, and neither name carries the release tag. Fail loudly in
+# get_prebuilts when this rule has no answer or the asset is absent.
+_native_cli_asset() {
+	case "${1:-}" in
+	reseam) echo "reseam-linux-x64" ;;
+	*) return 1 ;;
+	esac
 }
 
 # Canonical release channel of a version value, or empty when it is not a channel
@@ -663,7 +730,7 @@ _get_prebuilts() {
 
 	local host=$cli_host src=$cli_src tag="CLI" ver=${cli_ver} fprefix="cli"
 	host=${host,,}
-	if ! isoneof "$host" github gitlab codeberg; then abort "source host '$host' is not supported"; fi
+	if ! _valid_source_host "$host"; then abort "source host '$host' is not supported"; fi
 
 	local grab_cl=false
 	local dir
@@ -698,44 +765,68 @@ _get_prebuilts() {
 	file=$(find "$dir" -name "*${fprefix}-${name_ver#v}.*" -type f 2>/dev/null | head -1)
 	if [ -z "$file" ]; then
 		matches=$(source_release_assets_json "$host" <<<"$release") || return 1
-		if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
-			local matches_new
-			matches_new=$(jq -e -r 'map(select(.name | test("\\.(jar|zip)$"; "i")))' <<<"$matches" 2>/dev/null) || true
-			if [ -n "$matches_new" ] && [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
-				matches=$matches_new
+		if [ "${PATCHER_BINARY:-false}" = true ]; then
+			# A native CLI release may carry a Windows binary beside the Linux
+			# one, and its asset names carry no version: pick by exact name and
+			# fail loudly. "Falling back to the first asset" could hand a Linux
+			# runner a .exe.
+			local wanted native_matches
+			wanted=$(_native_cli_asset "$PATCHER_KIND") || {
+				epr "No native CLI asset rule for patcher '$PATCHER_KIND'"
+				return 1
+			}
+			native_matches=$(jq -e -r --arg want "$wanted" 'map(select(.name == $want))' <<<"$matches") || native_matches='[]'
+			if [ "$(jq 'length' <<<"$native_matches")" -ne 1 ]; then
+				epr "Expected exactly one '$wanted' asset in '$src@$tag_name' (found $(jq 'length' <<<"$native_matches"))"
+				return 1
 			fi
-		fi
-		if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
-			local matches_new
-			matches_new=$(jq -e -r 'map(select(.name | contains("-dev") | not))' <<<"$matches")
-			if [ "$(jq 'length' <<<"$matches_new")" -eq 1 ]; then
-				matches=$matches_new
+			matches=$native_matches
+		else
+			if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
+				local matches_new
+				matches_new=$(jq -e -r 'map(select(.name | test("\\.(jar|zip)$"; "i")))' <<<"$matches" 2>/dev/null) || true
+				if [ -n "$matches_new" ] && [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
+					matches=$matches_new
+				fi
 			fi
-		fi
-		if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
-			local matches_new
-			matches_new=$(jq -e -r 'map(select(.name | contains("debug") | not))' <<<"$matches")
-			if [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
-				matches=$matches_new
+			if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
+				local matches_new
+				matches_new=$(jq -e -r 'map(select(.name | contains("-dev") | not))' <<<"$matches")
+				if [ "$(jq 'length' <<<"$matches_new")" -eq 1 ]; then
+					matches=$matches_new
+				fi
 			fi
-		fi
-		if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
-			local matches_new
-			matches_new=$(jq --arg ver "${name_ver#v}" -e -r 'map(select(.name | contains($ver)))' <<<"$matches")
-			if [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
-				matches=$matches_new
+			if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
+				local matches_new
+				matches_new=$(jq -e -r 'map(select(.name | contains("debug") | not))' <<<"$matches")
+				if [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
+					matches=$matches_new
+				fi
 			fi
-		fi
-		if [ "$(jq 'length' <<<"$matches")" -eq 0 ]; then
-			epr "No asset was found"
-			return 1
-		elif [ "$(jq 'length' <<<"$matches")" -ne 1 ]; then
-			wpr "More than 1 asset was found for this release. Falling back to the first one found..."
+			if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
+				local matches_new
+				matches_new=$(jq --arg ver "${name_ver#v}" -e -r 'map(select(.name | contains($ver)))' <<<"$matches")
+				if [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
+					matches=$matches_new
+				fi
+			fi
+			if [ "$(jq 'length' <<<"$matches")" -eq 0 ]; then
+				epr "No asset was found"
+				return 1
+			elif [ "$(jq 'length' <<<"$matches")" -ne 1 ]; then
+				wpr "More than 1 asset was found for this release. Falling back to the first one found..."
+			fi
 		fi
 		asset=$(jq -r ".[0]" <<<"$matches")
 		url=$(source_release_asset_url "$host" <<<"$asset")
 		name=$(jq -r .name <<<"$asset")
-		file="${dir}/${name}"
+		if [ "${PATCHER_BINARY:-false}" = true ]; then
+			# Upstream names have no tag, so the cache needs a canonical name
+			# that still matches the "*cli-<version>.*" lookup above.
+			file="${dir}/cli-${name_ver#v}.bin"
+		else
+			file="${dir}/${name}"
+		fi
 		if [ "$prebuilts_header_printed" != true ]; then pr "Getting prebuilts (${first_patch_src%/*})" >&2; prebuilts_header_printed=true; fi
 		if [ "$host" = github ]; then
 			gh_dl "$file" "$url" >&2 || return 1
@@ -747,8 +838,18 @@ _get_prebuilts() {
 	else
 		grab_cl=false
 		name=$(basename "$file")
-		tag_name=$(cut -d'-' -f3- <<<"$name")
-		tag_name=v${tag_name%.*}
+		if [ "${PATCHER_BINARY:-false}" = true ]; then
+			# Canonical native name is cli-<tag>.bin. The asset's own name has
+			# no tag, so the version here is the one from the cache filename.
+			tag_name="v$(sed -nE 's/^cli-([^.]+)\..*/\1/p' <<<"$name")"
+			[ -n "${tag_name#v}" ] || { epr "Cached native CLI '$name' has no version; remove it and retry"; return 1; }
+		else
+			tag_name=$(cut -d'-' -f3- <<<"$name")
+			tag_name=v${tag_name%.*}
+		fi
+	fi
+	if [ "${PATCHER_BINARY:-false}" = true ]; then
+		chmod +x "$file" || { epr "Could not make native CLI '$file' executable"; return 1; }
 	fi
 
 	echo -n "$file "
@@ -764,7 +865,7 @@ _get_prebuilts() {
 		local ver="${p_vers[$i]:-${p_vers[0]}}"
 
 		host=${host,,}
-		if ! isoneof "$host" github gitlab codeberg; then abort "source host '$host' is not supported"; fi
+		if ! _valid_source_host "$host"; then abort "source host '$host' is not supported"; fi
 		local tag="Patches" fprefix="patches"
 		local grab_cl=true
 
@@ -1017,6 +1118,13 @@ source_release_req() {
 		codeberg)
 			if [ -n "${CODEBERG_TOKEN-}" ]; then
 				_req "$url" "$out" -H "Accept: application/json" -H "Authorization: token ${CODEBERG_TOKEN}"
+			else
+				_req "$url" "$out" -H "Accept: application/json"
+			fi
+			;;
+		http://* | https://*)
+			if [ -n "${FORGEJO_TOKEN-}" ]; then
+				_req "$url" "$out" -H "Accept: application/json" -H "Authorization: token ${FORGEJO_TOKEN}"
 			else
 				_req "$url" "$out" -H "Accept: application/json"
 			fi
@@ -1341,6 +1449,100 @@ _cache_touch_apks() {
 	done
 }
 
+# -------------------- Reseam bundle metadata adapter --------------------
+# Reseam has no list-versions/list-patches subcommands: the signed catalog in a
+# .reseam bundle is read with `bundle list --json`. These helpers turn that JSON
+# into the same text shapes the existing resolvers already consume, so no
+# version/compatibility rule has to learn a second vocabulary. Nothing is
+# invented: a bundle's version codes carry no ABI mapping, so no versionCodes
+# annotation is emitted, and version-code=auto stays empty for this tool.
+
+_reseam_bundle_json() { # $1=native CLI $2=space-separated bundle paths
+	local cli=$1 bundles=$2 key="${1}|${2}" out b
+	if [ -n "${__RESEAM_JSON_CACHE__["$key"]:-}" ]; then
+		printf '%s\n' "${__RESEAM_JSON_CACHE__["$key"]}"
+		return 0
+	fi
+	local -a files=()
+	for b in $bundles; do
+		[ -n "$b" ] || continue
+		if ! out=$("$cli" bundle list --json "$b" 2>&1); then
+			epr "Could not list Reseam bundle '$b': '$out'"
+			return 1
+		fi
+		# The JSON may come from a CRLF-captured log; jq tolerates it, but the
+		# -r -extracted signer key must not carry a stray CR into --trust.
+		out=${out//$'\r'/}
+		if ! jq -e '.bundles != null and (.patches | type == "array")' <<<"$out" >/dev/null 2>&1; then
+			epr "Reseam listing for '$b' is not an InspectResponse"
+			return 1
+		fi
+		files+=("$out")
+	done
+	[ ${#files[@]} -gt 0 ] || { epr "No Reseam bundle was given for listing"; return 1; }
+	local combined
+	combined=$(printf '%s\n' "${files[@]}" | jq -s '{bundles: [.[].bundles[]?], patches: [.[].patches[]?]}') || return 1
+	__RESEAM_JSON_CACHE__["$key"]="$combined"
+	printf '%s\n' "$combined"
+}
+
+_reseam_listing_versions() { # $1=combined JSON $2=package
+	local json=$1 pkg=$2 rows
+	rows=$(jq -r --arg pkg "$pkg" '
+		[ .patches[] | select(.hidden != true)
+		  | (.compatibility.packages // [])[] | select(.package == $pkg)
+		  | .versions[]? ]
+		| group_by(.) | map({v: .[0], n: length}) | .[]
+		| "\(.v)\t\(.n)"
+	' <<<"$json") || return 1
+	echo "Most common compatible versions:"
+	if [ -z "$rows" ]; then
+		echo "Any"
+		return 0
+	fi
+	printf '%s\n' "$rows" | sort -t$'\t' -k2,2nr -k1,1V \
+		| awk -F'\t' '{printf "%s (%d patches)\n", $1, $2}'
+}
+
+_reseam_listing_patches() { # $1=combined JSON $2=package
+	local json=$1 pkg=$2
+	jq -r --arg pkg "$pkg" '
+		.patches[]
+		| select(.hidden != true)
+		| select((.compatibility.kind == "universal") or
+		         ((.compatibility.packages // []) | any(.package == $pkg)))
+		| "Name: \(.name)", "Enabled: \(.enabled_by_default)", "Compatible versions:",
+		  ((if .compatibility.kind == "universal" then ["Any"]
+		    else ([(.compatibility.packages // [])[] | select(.package == $pkg) | .versions[]?] | unique)
+		    end) as $vs | if ($vs | length) == 0 then "  Any" else ($vs[] | "  \(.)") end),
+		  # _resolve_list_and_version gates on the package string appearing in
+		  # this listing; ReVanced/Morphe print a "Package name:" field there.
+		  (if .compatibility.kind == "universal" then empty
+		   else (.compatibility.packages[]? | "Package name: \(.package)") end),
+		  # The module-mode microG scan splits patch blocks on blank lines.
+		  ""
+	' <<<"$json"
+}
+
+_reseam_trust_args() { # $1=combined JSON -> "--trust '<hex>'" for every bundle
+	local json=$1 key bundle_count key_count
+	bundle_count=$(jq -r '.bundles | length' <<<"$json") || return 1
+	key_count=$(jq -r '[.bundles[]? | .public_key // empty | select(. != "")] | length' <<<"$json") || return 1
+	if [ "$bundle_count" -eq 0 ] || [ "$key_count" -ne "$bundle_count" ]; then
+		epr "Reseam bundle(s) publish no signer key ($key_count of $bundle_count); refusing to patch with --trust unset"
+		return 1
+	fi
+	while IFS= read -r key; do
+		key=${key%$'\r'}
+		[ -n "$key" ] || continue
+		if [[ ! "$key" =~ ^[0-9a-fA-F]+$ ]]; then
+			epr "Refusing to pass a non-hex Reseam signer key to --trust: '$key'"
+			return 1
+		fi
+		printf " --trust '%s'" "$key"
+	done < <(jq -r '.bundles[]? | .public_key // empty' <<<"$json")
+}
+
 patches_list_versions() {
 	local cache_key="${1}_${2}_${3}_${4}_${5:-}"
 	if [ -n "${__PATCH_VER_CACHE__["$cache_key"]:-}" ]; then
@@ -1356,6 +1558,12 @@ patches_list_versions() {
 _patches_list_versions() {
 	local cli_jar=$1 patches_jar=$2 pkg_name=$3 cli_source=$4 extra_args=${5:-} op
 	resolve_patcher "$cli_source"
+	if [ "$PATCHER_KIND" = reseam ]; then
+		local reseam_json
+		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
+		_reseam_listing_versions "$reseam_json" "$pkg_name"
+		return 0
+	fi
 	if [ "$PATCHER_HAS_PATCH_LIST" = false ]; then
 		echo ""
 		return 0
@@ -1463,6 +1671,12 @@ _instafel_shadow_core() {
 _patches_list() {
 	local cli_jar=$1 patches_jar=$2 pkg_name=$3 cli_source=$4 no_exp=${5:-false} op
 	resolve_patcher "$cli_source"
+	if [ "$PATCHER_KIND" = reseam ]; then
+		local reseam_json
+		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
+		_reseam_listing_patches "$reseam_json" "$pkg_name"
+		return 0
+	fi
 	if [ "$PATCHER_FLOW" = xposed-module ]; then
 		echo "Name: xposed-module-dummy"
 		return 0
@@ -1895,7 +2109,7 @@ isoneof() {
 }
 
 # -------------------- morphe bundle passthrough helpers --------------------
-# When _CACHE_BUNDLE_OK=true (morphe + RVB_MORPHE_PASSTHROUGH) the cache may
+# When _CACHE_BUNDLE_OK=true (morphe/reseam + RVB_BUNDLE_PASSTHROUGH) the cache may
 # hold the vendor bundle (.xapk/.apkm/.apks) instead of a merged apk.
 
 _bundle_ext_of() { # $1=path -> echoes extension without dot if it is a bundle
@@ -1937,6 +2151,15 @@ _trim_bundle_for_arch() {
 		zip -q -d "$dst" "${drop[@]}" 2>/dev/null || return 1
 	fi
 	return 0
+}
+
+# Bundle passthrough is shared by the two tools that can consume a vendor bundle
+# natively: morphe and reseam. RVB_BUNDLE_PASSTHROUGH is the one kill switch.
+_bundle_passthrough_ok() {
+	case "${PATCHER_KIND:-}" in
+	morphe | reseam) [ "$RVB_BUNDLE_PASSTHROUGH" = true ] ;;
+	*) return 1 ;;
+	esac
 }
 
 # Who removes the foreign-ABI native libs of a plain-APK build: the patcher, from the flag
@@ -2070,7 +2293,12 @@ _meta_field_of() {
 }
 
 merge_splits() {
-	local bundle=$1 output=$2
+	# $3 = PKCS#12 store to re-sign with. Defaults to the RSA identity; the
+	# reseam-cli flow passes RVB_KEYSTORE_RESEAM_P12 so a merged Reseam build keeps
+	# the signer the CLI used. $4/$5 = password/alias for that store; default to
+	# the shared RSA identity.
+	local bundle=$1 output=$2 pkcs12="${3:-$RVB_KEYSTORE_P12}"
+	local pass="${4:-$RVB_KEYSTORE_PASS}" alias="${5:-$RVB_KEY_ALIAS}"
 	# Serialize merges (and the apkeditor/apksigner writes they do) targeting
 	# the same output: build.sh may run several tables over one shared stock
 	# cache path concurrently when parallel-jobs > 1. Lock name is flattened
@@ -2080,13 +2308,14 @@ merge_splits() {
 		exec 201>"$_ms_lock"
 		flock -x 201
 	fi
-	_merge_splits_locked "$bundle" "$output"
+	_merge_splits_locked "$bundle" "$output" "$pkcs12" "$pass" "$alias"
 	local _ms_ret=$?
 	exec 201>&-
 	return $_ms_ret
 }
 _merge_splits_locked() {
-	local bundle=$1 output=$2
+	local bundle=$1 output=$2 pkcs12="${3:-$RVB_KEYSTORE_P12}"
+	local pass="${4:-$RVB_KEYSTORE_PASS}" alias="${5:-$RVB_KEY_ALIAS}"
 	if unzip -l "$bundle" 2>/dev/null | grep -q '^[[:space:]]*[0-9].*AndroidManifest\.xml$'; then
 		pr "Downloaded bundle is actually a standard APK. Bypassing merge."
 		mv -f "$bundle" "$output"
@@ -2110,7 +2339,7 @@ _merge_splits_locked() {
 		return 1
 	fi
 	# sign the merged stock apk
-	if ! OP=$(java -jar "$APKSIGNER" sign --ks "$RVB_KEYSTORE_P12" --ks-pass pass:$RVB_KEYSTORE_PASS --key-pass pass:$RVB_KEYSTORE_PASS --ks-key-alias "$RVB_KEY_ALIAS" \
+	if ! OP=$(java -jar "$APKSIGNER" sign --ks "$pkcs12" --ks-pass pass:$pass --key-pass pass:$pass --ks-key-alias "$alias" \
 		--out "${output}-merge-tmp" "${output}-merge-tmp.unsigned"); then
 		epr "apksigner error: $OP"
 		rm -f "${output}-merge-tmp.unsigned" "${output}-merge-tmp"
@@ -4565,7 +4794,7 @@ get_direct_pkg_name() {
 
 patch_apk() {
 	local stock_input=$1 patched_apk=$2 patcher_args=$3 cli_jar=$4 patches_jar=$5 cli_source=$6
-	local per_bundle_ed="${7:-}"
+	local per_bundle_ed="${7:-}" arch_token="${8:-}"
 	local tmp_dir="${CWD}/${patched_apk}-temporary-files"
 	local IFS=$'\n'
 	local p_jars=($(echo "$patches_jar" | tr ' ' '\n' | grep -v '^$'))
@@ -4573,6 +4802,119 @@ patch_apk() {
 
 	local cli_source_l="${cli_source,,}"
 	resolve_patcher "$cli_source"
+	if [ "$PATCHER_FLOW" = reseam-cli ]; then
+		# Reseam is a native binary with its own command grammar: --bundle and
+		# --trust are repeatable, patch selection is --enable/--disable/--preset,
+		# and the signer is a PKCS#12 store whose password comes from the environment.
+		# Nothing here changes the argv of any other patcher.
+		local reseam_json reseam_trust inc_sel="" exc_sel="" preset="" abi_arg="" bundle_args="" j
+		local patch_output="$patched_apk" input_is_bundle=false
+		if _bundle_ext_of "$stock_input" >/dev/null 2>&1; then
+			# Reseam writes split input as one .apks archive. The rest of rvb
+			# publishes a single APK per arch, so merge it back afterwards;
+			# no new extension enters the release/catalogue grammar.
+			input_is_bundle=true
+			patch_output="${patched_apk%.apk}.apks"
+		fi
+		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
+		# id → display name map for the applied-patches catalog; consumed by
+		# write_build_info so the website shows names instead of bundle ids.
+		__RESEAM_PATCH_NAMES_JSON=$(jq -r '.patches[] | select(.id != null) | "\(.id)\t\(.name // .id)"' <<<"$reseam_json" | jq -R -s 'split("\n") | map(select(length>0) | split("\t")) | map({(.[0]): .[1]}) | add // {}' 2>/dev/null) || __RESEAM_PATCH_NAMES_JSON=""
+		reseam_trust=$(_reseam_trust_args "$reseam_json") || return 1
+		# Use the engine's already-assembled per-bundle selection, not the raw
+		# config keys: module mode injects -d entries there to turn off microG /
+		# GmsCore patches, and rebuilding from the config would drop them.
+		# eval only re-reads words join_args quoted; --enable/--disable are
+		# emitted through join_args again, so quoting stays in one place.
+		local ed_flat="${per_bundle_ed//|/ }" ed_name inc_names="" exc_names=""
+		if [ -n "$ed_flat" ]; then
+			eval "set -- $ed_flat" || return 1
+			while [ $# -gt 0 ]; do
+				case "$1" in
+				-e | --enable)
+					shift
+					[ $# -gt 0 ] || { epr "Malformed patch selection for '$cli_source': -e has no name"; return 1; }
+					inc_names+="$1"$'\n'; shift ;;
+				-d | --disable)
+					shift
+					[ $# -gt 0 ] || { epr "Malformed patch selection for '$cli_source': -d has no name"; return 1; }
+					exc_names+="$1"$'\n'; shift ;;
+				--exclusive)
+					preset=" --preset none"; shift ;;
+				*) shift ;;
+				esac
+			done
+		fi
+		if [ -n "$inc_names" ]; then
+			local inc_group
+			inc_group=$(printf '%s' "$inc_names" | _group_patch_names)
+			inc_group="${inc_group%"${inc_group##*[![:space:]]}"}"
+			inc_sel=$(join_args "$inc_group" --enable)
+		fi
+		if [ -n "$exc_names" ]; then
+			local exc_group
+			exc_group=$(printf '%s' "$exc_names" | _group_patch_names)
+			exc_group="${exc_group%"${exc_group##*[![:space:]]}"}"
+			exc_sel=$(join_args "$exc_group" --disable)
+		fi
+		if [ "${args[inclusive_patches]:-false}" = true ]; then
+			preset=" --preset all"
+		elif [ "${args[exclusive_patches]:-false}" != false ]; then
+			preset=" --preset none"
+		fi
+		case "$arch_token" in
+		arm64-v8a | arm64) abi_arg=" --abi arm64-v8a" ;;
+		arm-v7a | armeabi-v7a | arm) abi_arg=" --abi armeabi-v7a" ;;
+		all | auto | universal | "") : ;;
+		x86 | x86_64) abi_arg=" --abi $arch_token" ;;
+		*) wpr "Unknown arch '$arch_token' for Reseam; leaving the ABI filter to the CLI" ;;
+		esac
+		for j in "${p_jars[@]}"; do
+			bundle_args+=" --bundle '$j'"
+		done
+		local reseam_keystore="${RVB_KEYSTORE_RESEAM_P12:-}"
+		if [ -z "$reseam_keystore" ]; then
+			epr "No Reseam PKCS#12 signing key. Set KEYSTORE_RESEAM_P12_B64 in Actions (or RVB_KEYSTORE_RESEAM_P12 locally) to an ECDSA P-256 keystore. Reseam cannot use the RSA key in RVB_KEYSTORE_P12."
+			return 1
+		fi
+		if [ ! -f "$reseam_keystore" ]; then
+			epr "Reseam PKCS#12 keystore not found: RVB_KEYSTORE_RESEAM_P12='$reseam_keystore'"
+			return 1
+		fi
+		# Kept out of the printed command: Actions masks the secret, but a local
+		# build log need not contain it at all.
+		if [ "${RVB_KEYSTORE_RESEAM_PASS-}" = "$RVB_KEYSTORE_PASS" ] \
+			&& [ "${RVB_KEYSTORE_RESEAM_ALIAS-}" = "$RVB_KEY_ALIAS" ]; then
+			# The Reseam store shares its password/alias with the RSA identity,
+			# so we can use the same variables.
+			export RESEAM_KEYSTORE_PASSWORD="$RVB_KEYSTORE_PASS"
+		else
+			# The Reseam store has its own password and alias.
+			export RESEAM_KEYSTORE_PASSWORD="$RVB_KEYSTORE_RESEAM_PASS"
+		fi
+		local cmd="'$cli_jar' patch '$stock_input'$bundle_args$reseam_trust$preset $inc_sel $exc_sel $patcher_args --output '$patch_output'$abi_arg --keystore '$reseam_keystore'"
+		pr "$cmd"
+		PATCH_OUTPUT=$(eval "$cmd" 2>&1)
+		local ret=$?
+		unset RESEAM_KEYSTORE_PASSWORD
+		echo "$PATCH_OUTPUT"
+		if [ $ret -eq 0 ] && [ -f "$patch_output" ]; then
+			if [ "$input_is_bundle" = true ]; then
+				# A single-component .apks is just extracted (signature kept);
+				# multi-split output is merged and re-signed with the same
+				# PKCS#12 identity reseam used.
+				if ! merge_splits "$patch_output" "$patched_apk" "$reseam_keystore" "$RVB_KEYSTORE_RESEAM_PASS" "$RVB_KEYSTORE_RESEAM_ALIAS"; then
+					epr "Could not flatten Reseam's '$patch_output' into '$patched_apk'"
+					rm -f "$patch_output" "$patched_apk" 2>/dev/null || :
+					return 1
+				fi
+				rm -f "$patch_output" "${patch_output%.apks}.idsig" 2>/dev/null || :
+			fi
+			[ -f "$patched_apk" ] && return 0
+		fi
+		rm -f "$patch_output" "$patched_apk" 2>/dev/null || :
+		return 1
+	fi
 	if [ "$PATCHER_FLOW" = xposed-module ]; then
 		local p_args_modules=""
 		for j in "${p_jars[@]}"; do
@@ -4852,6 +5194,7 @@ write_build_info() {
 	#   revanced: INFO: "Patch Name" succeeded
 	#   morphe:   INFO: Applied: Patch Name
 	#   instafel: I: Patch 'Patch Name' loaded
+	#   reseam:   INFO …: patch applied patch=<bundle>/<id>
 	local applied_json=""
 	if [ -n "${PATCH_RESULT_FILE:-}" ]; then
 		applied_json=$(_applied_from_result "$PATCH_RESULT_FILE")
@@ -4869,9 +5212,21 @@ write_build_info() {
 		fi
 	fi
 	if [ -z "$applied_json" ]; then
-		applied_json=$(printf '%s\n' "$PATCH_OUTPUT" | grep -oP '(?<=INFO: ")[^"\n]+(?=" succeeded)|(?<=INFO: Applied: ).*|(?<=I: Patch \x27)[^\x27]+(?=\x27 loaded)' | jq -R -s -c 'split("\n") | map(select(length > 0))' 2>/dev/null || true)
+		# reseam: INFO …: patch applied patch=<bundle>/<id> (tracing fields are
+		# plain key=value when stderr is captured). Reseam emits ANSI colors,
+		# so strip them before matching. Skipped/failed lines say
+		# "patch skipped"/"patch failed" and are deliberately not matched.
+		local stripped_output
+		stripped_output=$(printf '%s\n' "$PATCH_OUTPUT" | sed 's/\x1b\[[0-9;]*m//g')
+		applied_json=$(printf '%s\n' "$stripped_output" | grep -oP '(?<=INFO: ")[^"\n]+(?=" succeeded)|(?<=INFO: Applied: ).*|(?<=I: Patch \x27)[^\x27]+(?=\x27 loaded)|(?<=patch ?applied patch=)[^\s]+' | jq -R -s -c 'split("\n") | map(select(length > 0))' 2>/dev/null || true)
 	fi
 	[[ "$applied_json" != \[* ]] && applied_json='[]'
+
+	# Reseam reports patches by bundle id; translate to human-readable names
+	# from the bundle JSON so the website catalog displays them properly.
+	if [ "${PATCHER_KIND:-}" = reseam ] && [ -n "${__RESEAM_PATCH_NAMES_JSON:-}" ] && [ "$__RESEAM_PATCH_NAMES_JSON" != "null" ] && [ "$applied_json" != "[]" ]; then
+		applied_json=$(printf '%s\n' "$applied_json" | jq --argjson m "$__RESEAM_PATCH_NAMES_JSON" '[.[] | . as $id | ($m[$id] // $m[(split("/")[-1])] // .)]')
+	fi
 
 	# A name the config explicitly asked for that the run did not report applying means
 	# the catalog would advertise a patch that is not in the APK: usually the author
@@ -5804,7 +6159,9 @@ build_rv() {
 	fi
 
 	local p_patcher_args=()
-	if _patch_force_needed "$version_mode"; then
+	# Reseam has no -f (force-ignore-versions) flag; its own compatibility gate
+	# is the authority. Every other CLI keeps the existing behaviour.
+	if [ "${PATCHER_KIND:-}" != reseam ] && _patch_force_needed "$version_mode"; then
 		p_patcher_args+=("-f")
 	fi
 
@@ -5821,14 +6178,14 @@ build_rv() {
 	cli_source_l="${cli_source_l,,}"
 	resolve_patcher "${args[cli_source]:-}"
 	local cli_lv_extra="$PATCHER_LIST_X"
-	# Morphe bundle passthrough: keep vendor bundles (.xapk/.apkm/.apks) as the
-	# cache artifact and hand them to morphe directly (it merges bundles natively)
-	# — only when the tool is morphe-desktop and RVB_MORPHE_PASSTHROUGH is on.
-	# Other tools keep the apkeditor-merge-at-download flow unchanged.
+	# Bundle passthrough: keep vendor bundles (.xapk/.apkm/.apks) as the cache
+	# artifact and hand them to a tool that merges them natively (morphe, reseam)
+	# instead of apkeditor-merging at download time. Both tools share the existing
+	# RVB_BUNDLE_PASSTHROUGH kill switch; other tools keep the old flow.
 	local MORPHE_PASSTHROUGH_ACTIVE=false
 	local _CACHE_BUNDLE_OK=false
 	local morphe_bundle_path=""
-	if [ "$PATCHER_KIND" = morphe ] && [ "$RVB_MORPHE_PASSTHROUGH" = true ]; then
+	if _bundle_passthrough_ok; then
 		MORPHE_PASSTHROUGH_ACTIVE=true
 		_CACHE_BUNDLE_OK=true
 	fi
@@ -6629,15 +6986,22 @@ build_rv() {
 		fi
 
 		local stock_apk_to_patch
-		local _pt_bext=""
+		local _pt_bext="" _pt_src="${morphe_bundle_path:-$stock_apk}"
 		if [ -n "$morphe_bundle_path" ] || _pt_bext=$(_bundle_ext_of "$stock_apk"); then
-			# morphe passthrough input: trim the bundle's config members to the
-			# target arch (no apkeditor, no re-sign); "all" ships the raw bundle.
+			# Passthrough input: the vendor bundle reaches the patcher whole, with
+			# no apkeditor merge and no re-sign of the stock. Morphe trims other
+			# ABIs' config members here; Reseam does its own ABI selection at
+			# output assembly from --abi, so pre-trimming would duplicate (and
+			# could disagree with) that decision. "all" ships the raw bundle.
+			_pt_bext=$(_bundle_ext_of "$_pt_src") || _pt_bext=""
 			[ -z "$_pt_bext" ] && _pt_bext=xapk
 			stock_apk_to_patch="${TEMP_DIR}/${file_prefix}-${version_f}-${arch_f}.stripped.${_pt_bext}"
 			if [ ! -f "$stock_apk_to_patch" ]; then
-				if [ "$arch_f" = "all" ] || [ "$arch_f" = "universal" ]; then
-					cp -f "$stock_apk" "$stock_apk_to_patch"
+				if [ "$PATCHER_KIND" = reseam ] || [ "$arch_f" = "all" ] || [ "$arch_f" = "universal" ]; then
+					cp -f "$stock_apk" "$stock_apk_to_patch" || {
+						epr "Failed to stage bundle for $arch_f"
+						return 0
+					}
 				else
 					_trim_bundle_for_arch "$stock_apk" "$stock_apk_to_patch" "$arch_f" || {
 						epr "Failed to trim bundle for $arch_f"
@@ -6682,7 +7046,7 @@ build_rv() {
 
 		local apk_output="${BUILD_DIR}/${file_prefix}-v${version_f}-${arch_f}.apk"
 		if [ "${NORB:-}" != true ] || { [ ! -f "$patched_apk" ] && [ ! -f "$apk_output" ]; }; then
-			if ! patch_apk "$stock_apk_to_patch" "$patched_apk" "${patcher_args[*]}" "${args[cli]}" "${args[ptjar]}" "${args[cli_source]}" "$per_bundle_ed_joined"; then
+			if ! patch_apk "$stock_apk_to_patch" "$patched_apk" "${patcher_args[*]}" "${args[cli]}" "${args[ptjar]}" "${args[cli_source]}" "$per_bundle_ed_joined" "$arch_f"; then
 				epr "Building '${table}' failed!"
 				# rc 0 keeps the per-app fail-soft, but it also made this failure
 				# invisible to the report: the parent reads the clean return as
