@@ -53,9 +53,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "1c5f21b2893d0e2a4e7bd5ffd08dd3bd",
-      "com.truecaller": "0f5195315a5e25145fe86369801d7d7d",
-      "shared": "9c5cf2a6137270b3c783c030bcc69225"
+      "com.astrapaging.vff": "69cf9863d586719360704a302f608fb8",
+      "com.truecaller": "b39f53b3a9cca20b129819b3b7302fdd",
+      "shared": "48839363269f1662e8fbd8431cb6449b"
     },
     "stable": {
       "com.astrapaging.vff": "d42eaf6aa0835418555df118cba2761f",
@@ -70,9 +70,9 @@
       "shared": "192f0cff0b5bfc601545505f9d0776a5"
     },
     "stable": {
-      "ch.protonvpn.android": "17a3c174e112e858b5c2befe5f5d3076",
-      "com.tradingview.tradingviewapp": "928710c0734205a4901c2b7acb223711",
-      "shared": "94fae8f1dc6250cbb60cf1a9ecfadfea"
+      "ch.protonvpn.android": "87666601479e08fc5bf08e31fbc62310",
+      "com.tradingview.tradingviewapp": "dc0a853c29f44bc253ebc579e4ebee40",
+      "shared": "18f998ccfd0649adea750ac60e3fd9d7"
     }
   },
   "ihatenodejs/aidans-patches": {
@@ -111,9 +111,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "0ddd2825b16c649445aeb41c8fcfa7d8",
-      "com.reddit.frontpage": "42b7e40fd829f0793bf80e324639008b",
-      "shared": "5ffd36d7c07aac834750222255d738ad"
+      "com.google.android.youtube": "18e0084fb579062966b050182d5656e4",
+      "com.reddit.frontpage": "e0be430fd1f083678e53e3292c608f67",
+      "shared": "14948fc6463575086263a53845354b0b"
     },
     "stable": {
       "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
@@ -160,8 +160,8 @@
       "shared": "3312914ee0e1566751fe55365e21f9a4"
     },
     "stable": {
-      "com.spotify.music": "9528e1f72b036487d6747d6d3387df72",
-      "shared": "e5f6535a74bcd66ec146a47058905d07"
+      "com.spotify.music": "f9c6caf3e0e4b5835dbfdca3a91fbf38",
+      "shared": "44a28ce6f8a4a34d1fb2271a33b28792"
     }
   },
   "springfurst/morphe-patches": {
