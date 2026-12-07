@@ -1,7 +1,7 @@
 {
   "beta": {
     "truecaller-heval99-v26.46.7-arm64-v8a": {
-      "hash": "5608902bf029660c9d56d0b49995e195",
+      "hash": "2437b154cfebaa51c0335aab320c7c56",
       "kinds": [
         "apk"
       ]
@@ -19,7 +19,7 @@
       ]
     },
     "reddit-morphe-v2026.40.0-arm64-v8a": {
-      "hash": "581b245e45aa2cc413bf0d4e06a13219",
+      "hash": "da52e6ae26d3e965443351abc8efb723",
       "kinds": [
         "apk"
       ]
@@ -49,7 +49,7 @@
       ]
     },
     "youtube-morphe-v21.35.448-arm64-v8a": {
-      "hash": "e33c65009171ee26bf93abe4910cb3d0",
+      "hash": "19a745af1c5254bb50502ebc52b79911",
       "kinds": [
         "apk"
       ]
