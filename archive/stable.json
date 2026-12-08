@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-07T16:38:23Z"
+    "publishedAt": "2026-12-08T16:12:08Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3074,10 +3074,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.99.0.mpp"
+        "hxreborn/patches-1.100.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.100.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -3095,8 +3095,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260360",
-      "publishedAt": "2026-12-07T16:37:58Z"
+      "originBuild": "260365",
+      "publishedAt": "2026-12-08T16:11:53Z"
     },
     "instagram-hushgram-v457.0.0.55.73-arm64-v8a.apk": {
       "name": "instagram-hushgram",

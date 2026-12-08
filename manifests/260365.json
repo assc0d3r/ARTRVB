@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260365",
+    "channel": "stable",
+    "publishedAt": "2026-12-08T16:11:53Z"
+  },
+  "files": {
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
+      "name": "proton-vpn-hxreborn",
+      "version": "5.22.3.0",
+      "appKey": "protonvpn",
+      "appName": "Proton VPN",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonvpn.android",
+      "patchSources": [
+        "hxreborn/patches-1.100.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.100.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Disable telemetry",
+        "Hide upgrade promotions",
+        "Material 3 switches",
+        "Remove server change delay",
+        "Show free server locations",
+        "Split tunneling rules",
+        "Unlock LAN connections",
+        "Unlock NetShield",
+        "Unlock connection preferences",
+        "Unlock custom DNS",
+        "Unlock profiles",
+        "Unlock split tunneling"
+      ],
+      "originBuild": "260365",
+      "publishedAt": "2026-12-08T16:11:53Z"
+    }
+  }
+}
