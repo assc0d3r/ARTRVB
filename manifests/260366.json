@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260366",
+    "channel": "beta",
+    "publishedAt": "2026-12-08T20:25:27Z"
+  },
+  "files": {
+    "truecaller-heval99-v26.47.6-arm64-v8a.apk": {
+      "name": "truecaller-heval99",
+      "version": "26.47.6",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.4.0-dev.5.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.5"
+      ],
+      "appliedPatches": [
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "GmsCore support",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Wear OS settings",
+        "Hide family button",
+        "Hide promotions",
+        "Hide surveys",
+        "Privacy defaults",
+        "Spoof signature",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260366",
+      "publishedAt": "2026-12-08T20:25:27Z"
+    }
+  }
+}
