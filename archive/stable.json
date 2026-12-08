@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-08T16:12:08Z"
+    "publishedAt": "2026-12-08T20:30:45Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3333,8 +3333,8 @@
         "Zoom comment photos",
         "iOS look for shared posts"
       ],
-      "originBuild": "260357",
-      "publishedAt": "2026-12-06T17:13:24Z"
+      "originBuild": "260367",
+      "publishedAt": "2026-12-08T20:29:59Z"
     },
     "capcut-durgesh0505-v20.0.0-arm64-v8a.apk": {
       "name": "capcut-durgesh0505",
@@ -3689,8 +3689,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260349",
-      "publishedAt": "2026-12-05T02:30:09Z"
+      "originBuild": "260367",
+      "publishedAt": "2026-12-08T20:29:59Z"
     },
     "telegram-hushtelegram-v13.4.4-arm64-v8a.apk": {
       "name": "telegram-hushtelegram",
