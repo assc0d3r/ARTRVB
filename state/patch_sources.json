@@ -153,8 +153,8 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.101.1-dev.1",
-    "beta_date": "2026-12-09T18:01:29Z",
+    "beta": "v1.102.0-dev.1",
+    "beta_date": "2026-12-09T20:07:56Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
