@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-09T18:38:40Z"
+    "publishedAt": "2026-12-09T23:30:02Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1802,12 +1802,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.101.0-dev.2.mpp",
+        "hxreborn/patches-1.102.0-dev.1.mpp",
         "mirbyte/patches-1.6.0-dev.1.mpp",
         "sahilwasgood/patches-1.3.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0-dev.2",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0-dev.1",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0-dev.1",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.3.0-dev.1"
       ],
@@ -1831,8 +1831,8 @@
         "Strip permissions",
         "Unlock chart features"
       ],
-      "originBuild": "260370",
-      "publishedAt": "2026-12-09T11:16:06Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-09T23:29:43Z"
     },
     "gboard-glyphchemy-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-glyphchemy",
@@ -1973,10 +1973,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.101.1-dev.1.mpp"
+        "hxreborn/patches-1.102.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.1-dev.1"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0-dev.1"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -1995,8 +1995,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260371",
-      "publishedAt": "2026-12-09T18:38:27Z"
+      "originBuild": "260373",
+      "publishedAt": "2026-12-09T23:29:43Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
