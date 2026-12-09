@@ -113,8 +113,8 @@
     "blocked": false,
     "host": "github",
     "repo": "browzomje/browzomje-patches",
-    "stable": "v1.22.1",
-    "stable_date": "2026-12-06T00:24:20Z"
+    "stable": "v1.23.0",
+    "stable_date": "2026-12-09T16:55:39Z"
   },
   "crimera/piko": {
     "beta": "v3.12.0-dev.9",
@@ -153,13 +153,13 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.101.0-dev.2",
-    "beta_date": "2026-12-09T10:56:27Z",
+    "beta": "v1.101.1-dev.1",
+    "beta_date": "2026-12-09T18:01:29Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.100.0",
-    "stable_date": "2026-12-08T14:18:42Z"
+    "stable": "v1.101.0",
+    "stable_date": "2026-12-09T15:53:18Z"
   },
   "ihatenodejs/aidans-patches": {
     "beta": "v1.11.0-dev.2",
