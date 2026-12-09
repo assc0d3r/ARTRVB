@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-09T02:11:56Z"
+    "publishedAt": "2026-12-09T11:16:29Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1077,10 +1077,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.6.mpp"
+        "MorpheApp/patches-2.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -1105,8 +1105,7 @@
         "Disable screenshot popup",
         "Disable trackers",
         "Double-tap to upvote",
-        "Download all from gallery",
-        "Download location",
+        "Downloads",
         "Enable debugging",
         "Feed auto-scroll",
         "Feed media max height",
@@ -1161,6 +1160,7 @@
         "Settings in sidebar",
         "Share post content",
         "Show flairs in home feed",
+        "Show post text in feed",
         "Snap feed scrolling",
         "Spoof signature",
         "Start as guest",
@@ -1171,8 +1171,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260364",
-      "publishedAt": "2026-12-08T16:08:33Z"
+      "originBuild": "260370",
+      "publishedAt": "2026-12-09T11:16:06Z"
     },
     "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
       "name": "sonyliv-android-tv-chiggi",
@@ -1802,12 +1802,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.99.0-dev.2.mpp",
+        "hxreborn/patches-1.101.0-dev.2.mpp",
         "mirbyte/patches-1.6.0-dev.1.mpp",
         "sahilwasgood/patches-1.3.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0-dev.2",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0-dev.2",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0-dev.1",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.3.0-dev.1"
       ],
@@ -1831,8 +1831,8 @@
         "Strip permissions",
         "Unlock chart features"
       ],
-      "originBuild": "260358",
-      "publishedAt": "2026-12-06T21:06:39Z"
+      "originBuild": "260370",
+      "publishedAt": "2026-12-09T11:16:06Z"
     },
     "gboard-glyphchemy-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-glyphchemy",
@@ -1973,10 +1973,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.101.0-dev.1.mpp"
+        "hxreborn/patches-1.101.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0-dev.1"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0-dev.2"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -1994,8 +1994,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260368",
-      "publishedAt": "2026-12-09T00:00:23Z"
+      "originBuild": "260370",
+      "publishedAt": "2026-12-09T11:16:06Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -2051,10 +2051,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.6.mpp"
+        "MorpheApp/patches-2.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2098,6 +2098,7 @@
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Disable video codecs",
+        "Discord Rich Presence",
         "Double tap to seek",
         "Download post images",
         "Downloads",
@@ -2150,6 +2151,7 @@
         "Playback in feeds",
         "Playback speed",
         "Playlist button",
+        "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
         "PoToken provider",
@@ -2193,8 +2195,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260364",
-      "publishedAt": "2026-12-08T16:08:33Z"
+      "originBuild": "260370",
+      "publishedAt": "2026-12-09T11:16:06Z"
     },
     "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
