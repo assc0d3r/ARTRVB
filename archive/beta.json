@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-09T11:16:29Z"
+    "publishedAt": "2026-12-09T18:38:40Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1973,10 +1973,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.101.0-dev.2.mpp"
+        "hxreborn/patches-1.101.1-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0-dev.2"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.1-dev.1"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -1984,6 +1984,7 @@
         "Disable telemetry",
         "Hide upgrade promotions",
         "Material 3 switches",
+        "Pause VPN",
         "Remove server change delay",
         "Show free server locations",
         "Split tunneling rules",
@@ -1994,8 +1995,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260370",
-      "publishedAt": "2026-12-09T11:16:06Z"
+      "originBuild": "260371",
+      "publishedAt": "2026-12-09T18:38:27Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
