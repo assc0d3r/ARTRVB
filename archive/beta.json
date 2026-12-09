@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-09T00:00:37Z"
+    "publishedAt": "2026-12-09T02:11:56Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2253,8 +2253,8 @@
         "Timeline folder filter",
         "GmsCore support"
       ],
-      "originBuild": "260356",
-      "publishedAt": "2026-12-06T17:07:45Z"
+      "originBuild": "260369",
+      "publishedAt": "2026-12-09T02:11:35Z"
     },
     "truecaller-heval99-v26.47.6-arm64-v8a.apk": {
       "name": "truecaller-heval99",
