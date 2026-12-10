@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-10T14:28:53Z"
+    "publishedAt": "2026-12-10T20:26:49Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1171,8 +1171,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260374",
-      "publishedAt": "2026-12-10T14:28:26Z"
+      "originBuild": "260375",
+      "publishedAt": "2026-12-10T20:26:30Z"
     },
     "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
       "name": "sonyliv-android-tv-chiggi",
@@ -1973,10 +1973,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.102.0-dev.4.mpp"
+        "hxreborn/patches-1.103.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0-dev.4"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0-dev.1"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -1995,8 +1995,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260374",
-      "publishedAt": "2026-12-10T14:28:26Z"
+      "originBuild": "260375",
+      "publishedAt": "2026-12-10T20:26:30Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
