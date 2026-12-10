@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-09T23:30:02Z"
+    "publishedAt": "2026-12-10T14:28:53Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1077,10 +1077,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.7.mpp"
+        "MorpheApp/patches-2.6.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.7"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -1171,8 +1171,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260370",
-      "publishedAt": "2026-12-09T11:16:06Z"
+      "originBuild": "260374",
+      "publishedAt": "2026-12-10T14:28:26Z"
     },
     "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
       "name": "sonyliv-android-tv-chiggi",
@@ -1973,10 +1973,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.102.0-dev.1.mpp"
+        "hxreborn/patches-1.102.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0-dev.1"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0-dev.4"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -1995,8 +1995,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260373",
-      "publishedAt": "2026-12-09T23:29:43Z"
+      "originBuild": "260374",
+      "publishedAt": "2026-12-10T14:28:26Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -2052,10 +2052,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.6.0-dev.7.mpp"
+        "MorpheApp/patches-2.6.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.7"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.9"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2196,8 +2196,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260370",
-      "publishedAt": "2026-12-09T11:16:06Z"
+      "originBuild": "260374",
+      "publishedAt": "2026-12-10T14:28:26Z"
     },
     "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
