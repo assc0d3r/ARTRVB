@@ -37,13 +37,13 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "e4d76b32b195e1fc44af40675bfb920a",
+      "hash": "94946d57bb01a0c4ceb1c3a37e7403f6",
       "kinds": [
         "apk"
       ]
     },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
-      "hash": "2ba52f11dcf6c31a63288310f146e893",
+      "hash": "195af21166b5006366e63305cd6157c0",
       "kinds": [
         "apk"
       ]
@@ -68,6 +68,12 @@
     },
     "truecaller-heval99-v26.47.6-arm64-v8a": {
       "hash": "3057eef9e545d233d92e2d5ee15a76f0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-heval99-v26.48.7-arm64-v8a": {
+      "hash": "081c28a735a6851519965947186832d1",
       "kinds": [
         "apk"
       ]
