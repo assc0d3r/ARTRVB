@@ -33,7 +33,7 @@
     "keys": [
       "Facebook-HushFacebook"
     ],
-    "version": "589.0.0.103.55"
+    "version": "590.1.0.55.111"
   },
   "Facebook-Messenger-HushMessenger": {
     "keys": [
@@ -117,7 +117,7 @@
     "keys": [
       "SDMaidSE-kveld9"
     ],
-    "version": "2.2.3-rc0"
+    "version": "2.3.0-rc0"
   },
   "SonyLIV-TV-Chiggi": {
     "keys": [
@@ -195,6 +195,6 @@
     "keys": [
       "YouTube-Morphe"
     ],
-    "version": "21.49.127"
+    "version": "21.50.522-EXTENDED"
   }
 }
