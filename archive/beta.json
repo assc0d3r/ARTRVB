@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-12T01:35:50Z"
+    "publishedAt": "2026-12-12T06:24:23Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1244,10 +1244,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.12.0-dev.9.mpp"
+        "crimera/patches-3.13.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.9"
+        "https://github.com/crimera/piko/releases/tag/v3.13.0-dev.1"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -1325,8 +1325,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260353",
-      "publishedAt": "2026-12-06T07:31:22Z"
+      "originBuild": "260380",
+      "publishedAt": "2026-12-12T06:23:54Z"
     },
     "universal-tv-remote-rushiranpise-v1.8.1-arm64-v8a.apk": {
       "name": "universal-tv-remote-rushiranpise",
@@ -1997,47 +1997,6 @@
       ],
       "originBuild": "260379",
       "publishedAt": "2026-12-12T01:35:24Z"
-    },
-    "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.46.7",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.4.0-dev.2.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.2"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "GmsCore support",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Spoof signature",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260359",
-      "publishedAt": "2026-12-07T16:33:48Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
