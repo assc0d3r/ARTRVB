@@ -95,8 +95,8 @@
     "blocked": false,
     "host": "github",
     "repo": "assc0d3r/GLYPHCHEMY",
-    "stable": "v1.1.0",
-    "stable_date": "2026-12-10T15:00:09Z"
+    "stable": "v1.3.0",
+    "stable_date": "2026-12-12T05:41:22Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
@@ -117,8 +117,8 @@
     "stable_date": "2026-12-09T16:55:39Z"
   },
   "crimera/piko": {
-    "beta": "v3.12.0-dev.9",
-    "beta_date": "2026-12-06T02:51:59Z",
+    "beta": "v3.13.0-dev.1",
+    "beta_date": "2026-12-12T02:10:50Z",
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",

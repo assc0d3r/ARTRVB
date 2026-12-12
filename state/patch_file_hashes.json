@@ -12,8 +12,8 @@
   "assc0d3r/glyphchemy": {
     "beta": {},
     "stable": {
-      "com.google.android.inputmethod.latin": "31a232da28232b6cb7966e2bd6a12454",
-      "shared": "1b5d6d62895cbadba943b7cb50253596"
+      "com.google.android.inputmethod.latin": "303d1ab517c1ac238ed14ca02017f3b0",
+      "shared": "cf2e78fb390807effc697d53ad90eab1"
     }
   },
   "bearinmindcat/morphe-patches": {
@@ -35,7 +35,7 @@
   },
   "crimera/piko": {
     "beta": {
-      "com.twitter.android": "85803414135e4d91109324606af48fa1",
+      "com.twitter.android": "ffd5cb1e0592d8863563ecd057455c23",
       "shared": "d137aa2f035da05edb86a97ec52307f7"
     },
     "stable": {
