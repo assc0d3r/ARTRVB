@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-10T20:31:06Z"
+    "publishedAt": "2026-12-12T14:51:46Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -2379,12 +2379,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp",
+        "hxreborn/patches-1.103.0.mpp",
         "mirbyte/patches-1.6.0.mpp",
         "sahilwasgood/patches-1.5.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.5.0"
       ],
@@ -2413,8 +2413,8 @@
         "Unlock multi-chart layouts",
         "Watchlist Cloud Sync & Manager"
       ],
-      "originBuild": "260372",
-      "publishedAt": "2026-12-09T18:42:29Z"
+      "originBuild": "260382",
+      "publishedAt": "2026-12-12T14:51:25Z"
     },
     "gboard-combined-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-combined",
@@ -3074,10 +3074,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.102.0.mpp"
+        "hxreborn/patches-1.103.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -3096,8 +3096,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260376",
-      "publishedAt": "2026-12-10T20:30:47Z"
+      "originBuild": "260382",
+      "publishedAt": "2026-12-12T14:51:25Z"
     },
     "instagram-hushgram-v457.0.0.55.73-arm64-v8a.apk": {
       "name": "instagram-hushgram",
@@ -3951,6 +3951,43 @@
       ],
       "originBuild": "260357",
       "publishedAt": "2026-12-06T17:13:24Z"
+    },
+    "google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a.apk": {
+      "name": "google-photos-akashsriram",
+      "version": "8.3.0.1032258758",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.20.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "DCIM & backup folder control",
+        "External storage & USB media scanner",
+        "Floating tab bar",
+        "Google Photos toolkit",
+        "Morphe settings",
+        "Phenotype flag manager",
+        "Remove telemetry & analytics",
+        "Restore Made for You & creation downloads",
+        "Share privacy & EXIF scrubber",
+        "Spoof features",
+        "Story fonts & Memory carousel",
+        "Timeline folder filter",
+        "GmsCore support"
+      ],
+      "originBuild": "260382",
+      "publishedAt": "2026-12-12T14:51:25Z"
     }
   }
 }
