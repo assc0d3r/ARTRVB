@@ -5,8 +5,8 @@
     "blocked": false,
     "host": "github",
     "repo": "Akash-Sriram/morphe-google-photos",
-    "stable": "v1.19.0",
-    "stable_date": "2026-12-02T09:12:15Z"
+    "stable": "v1.20.0",
+    "stable_date": "2026-12-12T12:07:30Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v2.6.0-dev.11",
@@ -153,13 +153,13 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.103.0-dev.4",
-    "beta_date": "2026-12-12T00:03:17Z",
+    "beta": "v1.103.0-dev.6",
+    "beta_date": "2026-12-12T13:04:08Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.102.0",
-    "stable_date": "2026-12-10T16:23:34Z"
+    "stable": "v1.103.0",
+    "stable_date": "2026-12-12T13:11:16Z"
   },
   "ihatenodejs/aidans-patches": {
     "beta": "v1.11.0-dev.2",
