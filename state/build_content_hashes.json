@@ -183,7 +183,7 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "1031bf5329394bfffdb3dca0d1262141",
+      "hash": "9f1665a7a3a1bb81fbe50a98ed0fdf19",
       "kinds": [
         "apk"
       ]
@@ -213,7 +213,7 @@
       ]
     },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
-      "hash": "9c5d5859b72a90e795a7864e262f9b8a",
+      "hash": "18a00c5bbced3b668526af670ce922aa",
       "kinds": [
         "apk"
       ]
@@ -268,6 +268,12 @@
     },
     "facebook-hushfacebook-v589.0.0.103.55-arm64-v8a": {
       "hash": "2db23ce7a8dbc1153edcb71aa3c1626f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a": {
+      "hash": "44967e8cd2a887f31d776e5073f7714c",
       "kinds": [
         "apk"
       ]
