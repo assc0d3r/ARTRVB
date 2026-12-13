@@ -277,6 +277,12 @@
       "kinds": [
         "apk"
       ]
+    },
+    "telegram-hushtelegram-v13.4.6-arm64-v8a": {
+      "hash": "1aba1784d2d7b01e69068f08af3f44a7",
+      "kinds": [
+        "apk"
+      ]
     }
   }
 }
