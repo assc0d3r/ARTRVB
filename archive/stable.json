@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-13T00:11:46Z"
+    "publishedAt": "2026-12-13T06:44:03Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -2874,110 +2874,6 @@
       "originBuild": "260331",
       "publishedAt": "2026-12-01T23:40:52Z"
     },
-    "telegram-hushtelegram-v13.3.1-arm64-v8a.apk": {
-      "name": "telegram-hushtelegram",
-      "version": "13.3.1",
-      "appKey": "telegram",
-      "appName": "Telegram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hushtelegram",
-      "brandName": "HushTelegram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "org.telegram.messenger",
-      "patchSources": [
-        "SysAdminDoc/patches-0.0.27.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/SysAdminDoc/HushTelegram/releases/tag/v0.0.27"
-      ],
-      "appliedPatches": [
-        "AMOLED black",
-        "Add Repeat to the message menu",
-        "Allow chat blur on slower phones",
-        "Ask before sending a sticker",
-        "Auto-forwarding rules",
-        "Black and white launch logo",
-        "Bot token sign-in",
-        "Bypass channel restrictions",
-        "Bypass integrity check",
-        "Change sticker size",
-        "Chat preview buttons",
-        "Disable analytics",
-        "Disable call debug upload",
-        "Disable chat swipe actions",
-        "Disable double-tap reactions",
-        "Disable draft link previews",
-        "Disable pull to archive",
-        "Disable pull to next channel",
-        "Disable update checks",
-        "Exact numbers",
-        "Faster downloads",
-        "Folders by chat type",
-        "Free proxies",
-        "Gallery camera on tap",
-        "Hide Contacts tab",
-        "Hide Premium, gifts and Stars",
-        "Hide Send as button",
-        "Hide Stories",
-        "Hide Telegram Features and Invite Friends",
-        "Hide ads",
-        "Hide blocked users in groups",
-        "Hide channel bar buttons",
-        "Hide contacts on Telegram",
-        "Hide folder tab counters",
-        "Hide gallery camera tile",
-        "Hide greeting stickers",
-        "Hide keyboard on scroll",
-        "Hide messages by keyword",
-        "Hide phone number",
-        "Hide popular apps",
-        "Hide promotional banners",
-        "Hide recommendations",
-        "Hide sender names when forwarding",
-        "Hide sponsored proxy channel",
-        "Hide time on stickers",
-        "Hide translate bar",
-        "Holiday look all year",
-        "HushTelegram icon and name",
-        "HushTelegram settings",
-        "Ignore mentions in muted chats",
-        "Keep captions with their photos",
-        "Keep deleted messages",
-        "Keep videos muted on volume keys",
-        "Lyrics and song dates",
-        "Message times with seconds",
-        "My messages",
-        "Never send an uncropped photo",
-        "Open links externally",
-        "Play voice messages one at a time",
-        "Proxy in the chat list menu",
-        "Quiet contacts nag",
-        "Repair Firebase push registration",
-        "Reveal spoilers",
-        "Save downloaded files",
-        "Show user and chat IDs",
-        "Silence people outside your contacts",
-        "Start the camera on the rear lens",
-        "Suppress screenshot notification",
-        "Swipe back on profiles",
-        "Test server sign-in",
-        "Text direction",
-        "Translate with an outside service",
-        "Turn off haptic feedback",
-        "Turn off reaction effects",
-        "UnifiedPush notifications",
-        "Use normal paste",
-        "Use registered Maps API key",
-        "Use registered Telegram API credentials",
-        "Voice messages in the music player",
-        "Use system font",
-        "Strip link tracking"
-      ],
-      "originBuild": "260331",
-      "publishedAt": "2026-12-01T23:40:52Z"
-    },
     "spotify-spicetify-v9.2.4.2644-arm64-v8a.apk": {
       "name": "spotify-spicetify",
       "version": "9.2.4.2644",
@@ -3782,15 +3678,16 @@
       "subVariant": null,
       "packageName": "com.facebook.katana.hush",
       "patchSources": [
-        "SysAdminDoc/patches-0.27.0.mpp"
+        "SysAdminDoc/patches-0.28.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.27.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
       ],
       "appliedPatches": [
         "AMOLED black theme",
         "Allow screenshots",
         "Ask before a like",
+        "Audio delay",
         "Block Instant Games ads",
         "Block ad telemetry",
         "Block background ad prefetch",
@@ -3921,8 +3818,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260357",
-      "publishedAt": "2026-12-06T17:13:24Z"
+      "originBuild": "260386",
+      "publishedAt": "2026-12-13T06:43:39Z"
     },
     "google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
