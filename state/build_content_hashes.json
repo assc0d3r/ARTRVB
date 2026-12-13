@@ -283,6 +283,12 @@
       "kinds": [
         "apk"
       ]
+    },
+    "messenger-hushmessenger-v590.0.0.61.199-arm64-v8a": {
+      "hash": "67363411b46dc5862178cc69e6d336f0",
+      "kinds": [
+        "apk"
+      ]
     }
   }
 }
