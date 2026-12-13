@@ -53,8 +53,8 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "40d275166b7553ef3821b46753df5b09",
-      "com.truecaller": "b17a7720a1854a240931bb453929e6b0",
+      "com.astrapaging.vff": "6c43a72a66f9de9fa3e53e9ea12b7bc1",
+      "com.truecaller": "56e8219674a20022aab9031746527013",
       "shared": "7a416f0f7145260aaf7a1dcd953894bc"
     },
     "stable": {
@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "f10b76b7f3d7dec24d2bcbab041bdb3e",
-      "com.tradingview.tradingviewapp": "83d730d40c88e29a58b5f04e26d79a0f",
-      "shared": "338ef8b53775ff888207a52ad90ea0ff"
+      "ch.protonvpn.android": "3985ea76c7dcf9e15e91fc62db8544d9",
+      "com.tradingview.tradingviewapp": "79b9e5165b85414b179335a09c9ecccd",
+      "shared": "fa68cebb19f8aaa530b75d57e9b26bd5"
     },
     "stable": {
       "ch.protonvpn.android": "f10b76b7f3d7dec24d2bcbab041bdb3e",
@@ -202,8 +202,8 @@
   "sysadmindoc/hushtelegram": {
     "beta": {},
     "stable": {
-      "org.telegram.messenger": "b795b01d5de2f6fbeffae9de4ebbaa51",
-      "shared": "df2882482c5e4feeba1cd0f78baa714c"
+      "org.telegram.messenger": "a43f70f81feee08acbf778d6c1520237",
+      "shared": "6f7708a923f4bb6b16eabbc1b7a76e17"
     }
   },
   "v4n1x/morphe-patches": {
