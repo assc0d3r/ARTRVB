@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "3985ea76c7dcf9e15e91fc62db8544d9",
-      "com.tradingview.tradingviewapp": "79b9e5165b85414b179335a09c9ecccd",
-      "shared": "fa68cebb19f8aaa530b75d57e9b26bd5"
+      "ch.protonvpn.android": "f1fd21f70b61bd74cddd23841f76bf44",
+      "com.tradingview.tradingviewapp": "cd738bc0856936e0d3f5964143d79042",
+      "shared": "63814b195f4747ebeadf6423cd107328"
     },
     "stable": {
       "ch.protonvpn.android": "f10b76b7f3d7dec24d2bcbab041bdb3e",
