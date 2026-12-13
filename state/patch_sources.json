@@ -23,8 +23,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushFacebook",
-    "stable": "v0.27.0",
-    "stable_date": "2026-12-06T14:21:19Z"
+    "stable": "v0.28.0",
+    "stable_date": "2026-12-13T05:13:08Z"
   },
   "SysAdminDoc/HushGram": {
     "beta": "",
@@ -50,8 +50,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushPinterest",
-    "stable": "v0.0.16",
-    "stable_date": "2026-12-06T18:10:03Z"
+    "stable": "v0.0.17",
+    "stable_date": "2026-12-13T06:14:55Z"
   },
   "SysAdminDoc/HushTelegram": {
     "beta": "",
