@@ -32,8 +32,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushGram",
-    "stable": "v0.0.24",
-    "stable_date": "2026-12-06T14:45:18Z"
+    "stable": "v0.0.25",
+    "stable_date": "2026-12-14T20:49:27Z"
   },
   "SysAdminDoc/HushMessenger": {
     "beta": "",
@@ -153,8 +153,8 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.105.0-dev.6",
-    "beta_date": "2026-12-14T12:50:57Z",
+    "beta": "v1.105.0-dev.7",
+    "beta_date": "2026-12-14T16:19:28Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
