@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "338ebd964778b2304a6e434d0f2f3c06",
-      "com.tradingview.tradingviewapp": "66356a1f745040714adb59a59a7743bc",
-      "shared": "1ee6f9c399e447f4d54e2bcca65b34f9"
+      "ch.protonvpn.android": "9a7800db9763b82a424ab5aae36d8f28",
+      "com.tradingview.tradingviewapp": "7b163f4c41345b546321fd81e1005a6f",
+      "shared": "c36296ffe708d95f356249e2cf467e26"
     },
     "stable": {
       "ch.protonvpn.android": "55b5c81706d6ac98865792935daa0fd2",
@@ -111,9 +111,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "ec3228a2985fa17e7958982651305348",
-      "com.reddit.frontpage": "d1e3b5afc95a24070c42d50dca3c48c9",
-      "shared": "6ea5e42171dbffa5f85d911ceedf7594"
+      "com.google.android.youtube": "30f767188e320430dd3f8a0624bf469b",
+      "com.reddit.frontpage": "22a8b823a9c7a2670723824bb818a077",
+      "shared": "442ecc85fc637787b1c4fe5f61e3d6ba"
     },
     "stable": {
       "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
