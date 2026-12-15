@@ -111,9 +111,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "fc52bb7cf1f3f39d90b4b486f9b36f0a",
-      "com.reddit.frontpage": "765131cf8a5b3d293ebfe68baadf6b3a",
-      "shared": "9495912ea39121dc153a9e7e21c7174d"
+      "com.google.android.youtube": "fa6cf0ebae7895d940dfc12f1348b7a8",
+      "com.reddit.frontpage": "fc450c4f79607e9a3463b0f240add62a",
+      "shared": "fa73227d13b0819fd55ef7ed4ca0e5dd"
     },
     "stable": {
       "com.google.android.youtube": "1f5c0104b72c7e046d0a40e126ac8837",

@@ -8,7 +8,8 @@
       "attempts": 1,
       "parked": false,
       "run": 49466836823,
-      "ts": "2026-12-15T05:05:31Z"
+      "ts": "2026-12-15T05:05:31Z",
+      "cfg": "4c4d823800ab30da65632ffc0da2d6c37ac6e1a8"
     }
   },
   "beta": {}

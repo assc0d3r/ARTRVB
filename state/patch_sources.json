@@ -9,8 +9,8 @@
     "stable_date": "2026-12-12T12:07:30Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.6.1-dev.1",
-    "beta_date": "2026-12-14T10:27:18Z",
+    "beta": "v2.7.0-dev.1",
+    "beta_date": "2026-12-15T07:43:35Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
