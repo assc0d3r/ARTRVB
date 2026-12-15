@@ -183,7 +183,7 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "9f1665a7a3a1bb81fbe50a98ed0fdf19",
+      "hash": "45a28806b8f7c2b4527f7410a86abe8b",
       "kinds": [
         "apk"
       ]
@@ -213,7 +213,7 @@
       ]
     },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
-      "hash": "18a00c5bbced3b668526af670ce922aa",
+      "hash": "7eb9a796e3b07c16f4d70fdf6170264b",
       "kinds": [
         "apk"
       ]
@@ -225,7 +225,7 @@
       ]
     },
     "capcut-durgesh0505-v20.0.0-arm64-v8a": {
-      "hash": "8a0173f2957c741fbc64045395a81d08",
+      "hash": "4c95e6e4f4f3ef5491f0fec9528c0a23",
       "kinds": [
         "apk"
       ]
@@ -292,6 +292,12 @@
     },
     "instagram-hushgram-v458.0.0.58.163-arm64-v8a": {
       "hash": "c76d36b3ad04d7a95e3f858af3d66d31",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-heval99-v26.48.7-arm64-v8a": {
+      "hash": "ba7af149721efbb95d6711875fcf9a53",
       "kinds": [
         "apk"
       ]
