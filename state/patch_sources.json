@@ -32,8 +32,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushGram",
-    "stable": "v0.0.25",
-    "stable_date": "2026-12-14T20:49:27Z"
+    "stable": "v0.0.26",
+    "stable_date": "2026-12-15T11:57:34Z"
   },
   "SysAdminDoc/HushMessenger": {
     "beta": "",
