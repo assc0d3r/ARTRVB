@@ -37,19 +37,19 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
-      "hash": "fdf1b51001a057e7658f27e0aae8b141",
+      "hash": "fb79757ce03f5eafdbfa95ed4bec66ed",
       "kinds": [
         "apk"
       ]
     },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
-      "hash": "28348a0702a2702b973668b31e99a630",
+      "hash": "8cc95826e3f3e3bfa3dae74ab5fadbd7",
       "kinds": [
         "apk"
       ]
     },
     "youtube-morphe-v21.35.448-arm64-v8a": {
-      "hash": "6783f3fdf976595612819d59ef8bf932",
+      "hash": "a26e482bf45e945f64db9025da7d8c30",
       "kinds": [
         "apk"
       ]
@@ -74,6 +74,24 @@
     },
     "truecaller-heval99-v26.48.7-arm64-v8a": {
       "hash": "95005a30fbbe71a99f9e05f944928c94",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "netguard-rushi-v2.337-arm64-v8a": {
+      "hash": "967006f9ec9491a70f25e7284fc1210a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "accuweather-rushi-v21.1.15-3-rc-arm64-v8a": {
+      "hash": "f42624f4cc74b55641548d69fd78c9c2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "universal-tv-remote-rushiranpise-v1.8.1-arm64-v8a": {
+      "hash": "bafcc03326b54d6611ead9b559d695ff",
       "kinds": [
         "apk"
       ]
