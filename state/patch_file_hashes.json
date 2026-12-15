@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "ee601579c95991431db920616457ec08",
-      "com.tradingview.tradingviewapp": "08de0a78a76c097f8afee6b4e0e0fa8a",
-      "shared": "002d4a2d7decf060eaf1cc22e16ff105"
+      "ch.protonvpn.android": "6dd5ed8ba3f7f8b0ef80a16a42e3e446",
+      "com.tradingview.tradingviewapp": "0347df4ab98caf9c82d606b9f78b78cc",
+      "shared": "d8589c308059c82765a979624adef182"
     },
     "stable": {
       "ch.protonvpn.android": "ee601579c95991431db920616457ec08",
@@ -111,9 +111,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "fa6cf0ebae7895d940dfc12f1348b7a8",
-      "com.reddit.frontpage": "fc450c4f79607e9a3463b0f240add62a",
-      "shared": "fa73227d13b0819fd55ef7ed4ca0e5dd"
+      "com.google.android.youtube": "39ef61d2835c19a4b43cf24024ec2a9c",
+      "com.reddit.frontpage": "8d7b41c9c0a7c252747165fc4e9f6d49",
+      "shared": "80f18e97ee861fc61e21362d0755326e"
     },
     "stable": {
       "com.google.android.youtube": "1f5c0104b72c7e046d0a40e126ac8837",
@@ -130,11 +130,11 @@
   },
   "rushiranpise/morphe-patches": {
     "beta": {
-      "com.accuweather.android": "c3781a20c70fe00a997ce06bf25e8779",
-      "com.adobe.reader": "7baf3471abbc9cfbc7caf335035de76e",
-      "eu.faircode.netguard": "e42b622095b45f14f2a206f35e60ef94",
-      "sensustech.universal.tv.remote.control": "eb406649058c19516ed2b5fa1eb63607",
-      "shared": "b337cf3aa24d7635804a8e2fa9435a93"
+      "com.accuweather.android": "a08471744be56b69265a926687e344bd",
+      "com.adobe.reader": "39f386dedc3a2e05fe0800afd6ee69e5",
+      "eu.faircode.netguard": "db19b27b8ce7583aa77e34c7eab715c0",
+      "sensustech.universal.tv.remote.control": "6883db214efee63276d0d5a279eaf3d4",
+      "shared": "142f4b9ceb4675bd5bbb0397994772f5"
     },
     "stable": {
       "com.accuweather.android": "42a081e400d6cbbee9bc6d19c4c2e1b6",
