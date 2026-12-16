@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260406",
+    "channel": "beta",
+    "publishedAt": "2026-12-16T21:35:33Z"
+  },
+  "files": {
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
+      "name": "proton-vpn-hxreborn",
+      "version": "5.22.3.0",
+      "appKey": "protonvpn",
+      "appName": "Proton VPN",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonvpn.android",
+      "patchSources": [
+        "hxreborn/patches-1.107.0-dev.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.107.0-dev.1"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Disable telemetry",
+        "Hide upgrade promotions",
+        "Material 3 switches",
+        "Pause VPN",
+        "Remove server change delay",
+        "Show free server locations",
+        "Split tunneling rules",
+        "Unlock LAN connections",
+        "Unlock NetShield",
+        "Unlock connection preferences",
+        "Unlock custom DNS",
+        "Unlock profiles",
+        "Unlock split tunneling"
+      ],
+      "originBuild": "260406",
+      "publishedAt": "2026-12-16T21:35:33Z"
+    },
+    "truecaller-heval99-v26.48.7-arm64-v8a.apk": {
+      "name": "truecaller-heval99",
+      "version": "26.48.7",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.5.0-dev.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.3"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "Floating navigation bar",
+        "GmsCore support",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Wear OS settings",
+        "Hide You tab",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide inbox categories",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260406",
+      "publishedAt": "2026-12-16T21:35:33Z"
+    }
+  }
+}
