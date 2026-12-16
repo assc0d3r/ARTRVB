@@ -21,7 +21,8 @@
       "attempts": 1,
       "parked": false,
       "run": 49627405720,
-      "ts": "2026-12-15T19:37:14Z"
+      "ts": "2026-12-15T19:37:14Z",
+      "cfg": "1e28abeb89801739b9ebe2fa63f8fcbcfd1ee0bc"
     }
   }
 }
