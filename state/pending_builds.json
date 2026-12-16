@@ -18,11 +18,21 @@
       "arches": [
         "arm64-v8a"
       ],
+      "attempts": 2,
+      "parked": false,
+      "run": 49686634909,
+      "ts": "2026-12-16T00:59:46Z",
+      "cfg": "1e28abeb89801739b9ebe2fa63f8fcbcfd1ee0bc"
+    },
+    "VesselFinder-Heval": {
+      "reason": "retry",
+      "arches": [
+        "arm64-v8a"
+      ],
       "attempts": 1,
       "parked": false,
-      "run": 49627405720,
-      "ts": "2026-12-15T19:37:14Z",
-      "cfg": "1e28abeb89801739b9ebe2fa63f8fcbcfd1ee0bc"
+      "run": 49686634909,
+      "ts": "2026-12-16T00:59:46Z"
     }
   }
 }
