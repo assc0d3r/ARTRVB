@@ -6,10 +6,10 @@
       "arches": [
         "arm64-v8a"
       ],
-      "attempts": 2,
-      "parked": false,
-      "run": 49686634909,
-      "ts": "2026-12-16T00:59:46Z",
+      "attempts": 3,
+      "parked": true,
+      "run": 49711668368,
+      "ts": "2026-12-16T03:50:01Z",
       "cfg": "1e28abeb89801739b9ebe2fa63f8fcbcfd1ee0bc"
     },
     "VesselFinder-Heval": {
@@ -17,10 +17,10 @@
       "arches": [
         "arm64-v8a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 49686634909,
-      "ts": "2026-12-16T00:59:46Z",
+      "run": 49711668368,
+      "ts": "2026-12-16T03:50:01Z",
       "cfg": "4c4d823800ab30da65632ffc0da2d6c37ac6e1a8"
     }
   }
