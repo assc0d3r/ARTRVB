@@ -137,11 +137,11 @@
       "shared": "142f4b9ceb4675bd5bbb0397994772f5"
     },
     "stable": {
-      "com.accuweather.android": "42a081e400d6cbbee9bc6d19c4c2e1b6",
-      "com.adobe.reader": "dfa21e9a6594658071677df882af8676",
-      "eu.faircode.netguard": "eab6ec0b1f7439c1b533b57a15d40c78",
-      "sensustech.universal.tv.remote.control": "b30f8ab351cf76d23f1a86d653fa7049",
-      "shared": "b337cf3aa24d7635804a8e2fa9435a93"
+      "com.accuweather.android": "a08471744be56b69265a926687e344bd",
+      "com.adobe.reader": "39f386dedc3a2e05fe0800afd6ee69e5",
+      "eu.faircode.netguard": "db19b27b8ce7583aa77e34c7eab715c0",
+      "sensustech.universal.tv.remote.control": "6883db214efee63276d0d5a279eaf3d4",
+      "shared": "142f4b9ceb4675bd5bbb0397994772f5"
     }
   },
   "sahilwasgood/patches": {
