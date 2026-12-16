@@ -1,26 +1,15 @@
 {
   "stable": {},
   "beta": {
-    "AdobeAcrobat-Rushi": {
+    "VesselFinder-Heval": {
       "reason": "retry",
       "arches": [
         "arm64-v8a"
       ],
       "attempts": 3,
       "parked": true,
-      "run": 49711668368,
-      "ts": "2026-12-16T03:50:01Z",
-      "cfg": "1e28abeb89801739b9ebe2fa63f8fcbcfd1ee0bc"
-    },
-    "VesselFinder-Heval": {
-      "reason": "retry",
-      "arches": [
-        "arm64-v8a"
-      ],
-      "attempts": 2,
-      "parked": false,
-      "run": 49711668368,
-      "ts": "2026-12-16T03:50:01Z",
+      "run": 49732368598,
+      "ts": "2026-12-16T06:18:34Z",
       "cfg": "4c4d823800ab30da65632ffc0da2d6c37ac6e1a8"
     }
   }
