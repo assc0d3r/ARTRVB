@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-16T01:00:39Z"
+    "publishedAt": "2026-12-16T03:50:42Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2282,33 +2282,56 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.1.mpp"
+        "heval99/patches-3.5.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.1"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.2"
       ],
       "appliedPatches": [
+        "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
+        "Disable call button haptics",
         "Disable contact upload",
         "Disable nags",
         "Disable telemetry",
         "Disable update prompts",
         "Enable Premium",
+        "Fix T9 contact search",
+        "Floating navigation bar",
         "GmsCore support",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide You tab",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
         "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide inbox categories",
+        "Hide poor network warning",
+        "Hide profile menu items",
         "Hide promotions",
+        "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
+        "Show caller number in call log",
         "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260401",
-      "publishedAt": "2026-12-16T01:00:12Z"
+      "originBuild": "260402",
+      "publishedAt": "2026-12-16T03:50:22Z"
     }
   }
 }
