@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-17T12:52:18Z"
+    "publishedAt": "2026-12-17T15:09:18Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -2031,12 +2031,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.105.0.mpp",
+        "hxreborn/patches-1.107.0.mpp",
         "mirbyte/patches-1.6.0.mpp",
         "sahilwasgood/patches-1.5.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.107.0",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.5.0"
       ],
@@ -2066,108 +2066,8 @@
         "Unlock multi-chart layouts",
         "Watchlist Cloud Sync & Manager"
       ],
-      "originBuild": "260397",
-      "publishedAt": "2026-12-15T05:05:54Z"
-    },
-    "gboard-combined-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
-      "name": "gboard-combined",
-      "version": "18.6.3.1002251336-release-arm64-v8a",
-      "appKey": "gboard",
-      "appName": "Gboard",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "combined",
-      "brandName": "Combined",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.google.android.inputmethod.latin",
-      "patchSources": [
-        "assc0d3r/patches-1.0.60.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/assc0d3r/ART-GLIDGE-CUSTOMIZATION/releases/tag/v1.0.60"
-      ],
-      "appliedPatches": [
-        "AI Writing Tools",
-        "AMOLED Gboard Settings",
-        "AMOLED dark keyboard",
-        "Access Points menu style",
-        "Add Gboard Signature Bypass",
-        "Advanced Voice Typing",
-        "Backspace Repeat Haptic Feedback",
-        "Backup & Restore",
-        "Block App Hijacking",
-        "Change emoji size",
-        "Clipboard Custom Character Limit",
-        "Clipboard Enhancements",
-        "Close Proactive Suggestions",
-        "Cursor trackpad mode",
-        "Custom Symbols",
-        "Custom Theme",
-        "Developer options",
-        "Dictionaries & Predictions",
-        "Disable Cloud Backup",
-        "Emoji Key On Right",
-        "Emojis, stickers & GIFs Tab Order",
-        "Enable Inline Autofill Suggestions",
-        "Enable OCR / Scan Text",
-        "Enable accessibility layout",
-        "Enable split keyboard",
-        "English QWERTY Flick Case",
-        "Enter Key Tasker Event",
-        "FTP Server",
-        "Floating Web Search",
-        "Frosted Glass",
-        "G Logo on Spacebar",
-        "Gboard Theme Builder",
-        "Glass Panel",
-        "Glass Press Effect",
-        "Glide Trail Customization",
-        "Grammar Checker",
-        "Immersive Keyboard",
-        "Incognito Mode Toggle",
-        "Inline Suggestions",
-        "Key Mapper Watchdog",
-        "Key Shape Selection",
-        "Keyboard Icon Packs",
-        "Keypress Vibration Intensity Control",
-        "Long-Press Editing Shortcuts",
-        "Multilingual Suggestion",
-        "Parakeet personal dictionary",
-        "Parakeet voice typing",
-        "Per-app profiles",
-        "Punctuation spacing",
-        "Quick Insert",
-        "Rambler app context",
-        "Rambler contact names",
-        "Rambler cursor-aware editing",
-        "Rambler custom instructions",
-        "Rambler personal dictionary",
-        "Rambler stop after silence",
-        "Rambler voice typing",
-        "Remove Extra Files",
-        "Rounded Keyboard Panel",
-        "Settings Homepage Override",
-        "Simple Calculator",
-        "Smart bar case swipe",
-        "Spacebar double-tap tab/undo",
-        "Swipe Down to Dismiss Keyboard",
-        "Swipe Left to Delete",
-        "Swipeable Custom Top Row",
-        "Theme Follows Dark Mode",
-        "Toolbar Editing Buttons",
-        "Top Toolbar Item Count",
-        "Translucent Bottom Bar",
-        "Use Bluetooth Microphone",
-        "Web Clipboard",
-        "Zhuyin Bottom Row Key Sizes",
-        "Zhuyin Quick Traditional/Simplified Toggle",
-        "Zhuyin Slide Input",
-        "iOS QWERTY layout",
-        "iOS flick layout"
-      ],
-      "originBuild": "260278",
-      "publishedAt": "2026-11-23T12:44:06Z"
+      "originBuild": "260412",
+      "publishedAt": "2026-12-17T15:08:52Z"
     },
     "proton-vpn-hxreborn-v5.21.57.0-arm64-v8a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -2582,10 +2482,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.106.0.mpp"
+        "hxreborn/patches-1.107.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.107.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2604,8 +2504,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260404",
-      "publishedAt": "2026-12-16T09:21:51Z"
+      "originBuild": "260412",
+      "publishedAt": "2026-12-17T15:08:52Z"
     },
     "capcut-durgesh0505-v20.0.0-arm64-v8a.apk": {
       "name": "capcut-durgesh0505",
