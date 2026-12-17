@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T19:03:28Z"
+    "publishedAt": "2026-12-17T01:36:20Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -218,8 +218,8 @@
         "Remove Attribution",
         "Remove Login"
       ],
-      "originBuild": "260331",
-      "publishedAt": "2026-12-01T23:40:52Z"
+      "originBuild": "260409",
+      "publishedAt": "2026-12-17T01:35:48Z"
     },
     "adobe-scan-rushi-v26.08.01-arm64-v8a.apk": {
       "name": "adobe-scan-rushi",
