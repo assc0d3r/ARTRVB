@@ -9,6 +9,7 @@ inclusive-patches = false
 patches-version = "both"
 version = "auto"
 build-mode = "apk"
+patcher-args = "--continue-on-error"
 included-patches = " 'iOS flick layout' 'iOS QWERTY layout' 'Better translate UX' 'Key Mapper Watchdog' 'Disable Gboard floating and one-handed modes' "
 excluded-patches = " 'Clear Unpinned Clipboard Button' 'Change package name' 'Remove Translate Limit' 'Stop Remote Updates'  'Keyboard Settings' 'Block trackers' "
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/gboard/"
