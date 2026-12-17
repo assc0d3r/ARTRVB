@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-17T11:25:47Z"
+    "publishedAt": "2026-12-17T18:17:06Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2285,10 +2285,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.4.mpp"
+        "heval99/patches-3.5.0-dev.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.6"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -2308,8 +2308,10 @@
         "Hide Messages tab",
         "Hide Premium tab",
         "Hide Scam feed",
+        "Hide Search in Truecaller",
         "Hide Wear OS settings",
         "Hide You tab",
+        "Hide ad controls in Privacy Center",
         "Hide after-call screen for contacts",
         "Hide business media",
         "Hide call log filters",
@@ -2330,11 +2332,12 @@
         "Spoof signature",
         "Swap call answer and decline buttons",
         "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260407",
-      "publishedAt": "2026-12-16T23:20:16Z"
+      "originBuild": "260413",
+      "publishedAt": "2026-12-17T18:16:41Z"
     }
   }
 }
