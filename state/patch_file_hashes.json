@@ -53,9 +53,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "62a377bd8268b21a275c706eee5f5e50",
-      "com.truecaller": "6d8326aa3dc36e4e51a850436639fa23",
-      "shared": "b190a3c4b6c301013e02877446e523ff"
+      "com.astrapaging.vff": "051308397ab1c72f7db6332004c9492e",
+      "com.truecaller": "6c1b7c6c3a7257618f5f38f0aa628b51",
+      "shared": "703a9de98dc617cda204d5107e610c88"
     },
     "stable": {
       "com.astrapaging.vff": "65f8aeea623f9bb31fc28ef3dff8dc19",
@@ -101,11 +101,11 @@
   },
   "mirbyte/morphe-patches": {
     "beta": {
-      "com.tradingview.tradingviewapp": "ec22aa958c94ea3e8d6363e1bf6b246a",
+      "com.tradingview.tradingviewapp": "286dca855969d927abfd043d08eed3d1",
       "shared": "4947a6fefc78844bef985aaa36ddba40"
     },
     "stable": {
-      "com.tradingview.tradingviewapp": "ec22aa958c94ea3e8d6363e1bf6b246a",
+      "com.tradingview.tradingviewapp": "286dca855969d927abfd043d08eed3d1",
       "shared": "4947a6fefc78844bef985aaa36ddba40"
     }
   },
