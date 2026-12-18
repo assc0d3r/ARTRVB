@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-18T11:00:48Z"
+    "publishedAt": "2026-12-18T15:04:22Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2237,47 +2237,6 @@
       "originBuild": "260369",
       "publishedAt": "2026-12-09T02:11:35Z"
     },
-    "truecaller-heval99-v26.47.6-arm64-v8a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.47.6",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.4.0-dev.5.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.5"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "GmsCore support",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Spoof signature",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260366",
-      "publishedAt": "2026-12-08T20:25:27Z"
-    },
     "truecaller-heval99-v26.48.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
       "version": "26.48.7",
@@ -2358,10 +2317,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.8.mpp"
+        "heval99/patches-3.5.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.8"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.9"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -2410,8 +2369,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260418",
-      "publishedAt": "2026-12-18T11:00:23Z"
+      "originBuild": "260420",
+      "publishedAt": "2026-12-18T15:03:58Z"
     }
   }
 }
