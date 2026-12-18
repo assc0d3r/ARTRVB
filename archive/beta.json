@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-17T23:40:35Z"
+    "publishedAt": "2026-12-18T05:19:03Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2285,10 +2285,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0-dev.6.mpp"
+        "heval99/patches-3.5.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -2336,8 +2336,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260413",
-      "publishedAt": "2026-12-17T18:16:41Z"
+      "originBuild": "260417",
+      "publishedAt": "2026-12-18T05:18:40Z"
     }
   }
 }
