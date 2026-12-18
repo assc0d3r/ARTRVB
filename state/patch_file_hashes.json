@@ -53,8 +53,8 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "33a244ce05bd57a3a28722131e6102f9",
-      "com.truecaller": "a09f38e1d00148516f7bd5dcdc645547",
+      "com.astrapaging.vff": "7e679a35edcd6331ebf082b537e7d9aa",
+      "com.truecaller": "546780f53f98d3c9dead573c3de782ff",
       "shared": "765357715859ee2625c91baaa5ca58c2"
     },
     "stable": {
