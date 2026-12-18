@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-17T23:44:42Z"
+    "publishedAt": "2026-12-18T11:06:15Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -1364,8 +1364,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260394",
-      "publishedAt": "2026-12-14T14:10:36Z"
+      "originBuild": "260419",
+      "publishedAt": "2026-12-18T11:05:45Z"
     },
     "youtube-morphe-v21.30.216-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2441,8 +2441,8 @@
         "Spicetify extensions",
         "Theme colors"
       ],
-      "originBuild": "260360",
-      "publishedAt": "2026-12-07T16:37:58Z"
+      "originBuild": "260419",
+      "publishedAt": "2026-12-18T11:05:45Z"
     },
     "tasker-kinoosaki-v6.7.8-arm64-v8a.apk": {
       "name": "tasker-kinoosaki",
