@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-18T05:19:03Z"
+    "publishedAt": "2026-12-18T11:00:48Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1810,13 +1810,13 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.106.0-dev.3.mpp",
-        "mirbyte/patches-1.6.0-dev.1.mpp",
+        "hxreborn/patches-1.108.0-dev.4.mpp",
+        "mirbyte/patches-1.7.0-dev.1.mpp",
         "sahilwasgood/patches-1.3.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0-dev.3",
-        "https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0-dev.1",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.108.0-dev.4",
+        "https://github.com/mirbyte/morphe-patches/releases/tag/v1.7.0-dev.1",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.3.0-dev.1"
       ],
       "appliedPatches": [
@@ -1826,13 +1826,17 @@
         "Disable analytics",
         "Disable brokers feature",
         "Fix Google sign-in",
+        "Floating navigation bar",
         "Force local Pro plan",
+        "Hide Community tab",
+        "Hide Minds and Ideas tabs",
         "Hide ads",
         "Hide broker UI",
         "Hide broker UI",
         "Hide profile upsell banner",
         "Hide referral and rating rows",
         "Hide upgrade promotions",
+        "Hide watchlist bar",
         "Holy larp",
         "Skip chart tour",
         "Skip sign-up screen",
@@ -1840,8 +1844,8 @@
         "Strip permissions",
         "Unlock chart features"
       ],
-      "originBuild": "260400",
-      "publishedAt": "2026-12-15T19:37:45Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-12-18T11:00:23Z"
     },
     "gboard-glyphchemy-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-glyphchemy",
@@ -1982,10 +1986,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.108.0-dev.2.mpp"
+        "hxreborn/patches-1.108.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.108.0-dev.2"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.108.0-dev.4"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2004,8 +2008,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260415",
-      "publishedAt": "2026-12-17T23:40:21Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-12-18T11:00:23Z"
     },
     "youtube-morphe-v21.35.448-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2020,10 +2024,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.5.mpp"
+        "MorpheApp/patches-2.7.0-dev.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2102,6 +2106,7 @@
         "Hide timestamp",
         "Hide video action buttons",
         "Hold gesture",
+        "Keyboard shortcuts",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -2132,6 +2137,7 @@
         "Remove background playback restrictions",
         "Remove viewer discretion dialog",
         "Replay slower button",
+        "Restore home feed",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -2168,8 +2174,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260410",
-      "publishedAt": "2026-12-17T11:25:22Z"
+      "originBuild": "260418",
+      "publishedAt": "2026-12-18T11:00:23Z"
     },
     "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
@@ -2338,6 +2344,74 @@
       ],
       "originBuild": "260417",
       "publishedAt": "2026-12-18T05:18:40Z"
+    },
+    "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
+      "name": "truecaller-heval99",
+      "version": "26.49.9",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.5.0-dev.8.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0-dev.8"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "Floating navigation bar",
+        "GmsCore support",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Search in Truecaller",
+        "Hide Verify on LinkedIn",
+        "Hide Wear OS settings",
+        "Hide You tab",
+        "Hide ad controls in Privacy Center",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide inbox categories",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260418",
+      "publishedAt": "2026-12-18T11:00:23Z"
     }
   }
 }
