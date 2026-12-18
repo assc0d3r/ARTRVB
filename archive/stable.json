@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-18T11:06:15Z"
+    "publishedAt": "2026-12-18T18:09:19Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -1924,10 +1924,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1963,8 +1963,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260331",
-      "publishedAt": "2026-12-01T23:40:52Z"
+      "originBuild": "260422",
+      "publishedAt": "2026-12-18T18:08:57Z"
     },
     "whatsapp-xposed-modules-repo-v2.26.45.94-all.apk": {
       "name": "whatsapp-xposed-modules-repo",
