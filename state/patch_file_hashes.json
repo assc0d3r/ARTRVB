@@ -19,7 +19,7 @@
   "bearinmindcat/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.google.android.apps.maps": "97162041f3c0be92113a7e10440a6f84",
+      "com.google.android.apps.maps": "19796106c45a826ea2e6b1937cdb314e",
       "shared": "9cb52e51214a14f78120cd24098fe63b"
     }
   },
@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "d57372319665fa0f3e42917a86032930",
-      "com.tradingview.tradingviewapp": "94e5a482ce02154987168f37abc051eb",
-      "shared": "fbfd298108031d69998f7345a0cd32db"
+      "ch.protonvpn.android": "e96da4c6c89200afea21e0d8524bb491",
+      "com.tradingview.tradingviewapp": "050eaa98fb1cef5e04bd13d29b1f2567",
+      "shared": "e485cf6074c97cae4e9d835d7d322d0c"
     },
     "stable": {
       "ch.protonvpn.android": "eac8a280c0134d4e93ddabfa6b72f938",
