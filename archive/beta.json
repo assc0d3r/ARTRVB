@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-23T20:16:43Z"
+    "publishedAt": "2026-12-23T21:38:33Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1759,44 +1759,6 @@
       "originBuild": "260218",
       "publishedAt": "2026-11-17T00:31:14Z"
     },
-    "proton-vpn-hxreborn-v5.21.57.0-arm64-v8a.apk": {
-      "name": "proton-vpn-hxreborn",
-      "version": "5.21.57.0",
-      "appKey": "protonvpn",
-      "appName": "Proton VPN",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonvpn.android",
-      "patchSources": [
-        "hxreborn/patches-1.92.0-dev.3.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.92.0-dev.3"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Disable telemetry",
-        "Floating navigation bar",
-        "Hide upgrade promotions",
-        "Material 3 switches",
-        "Remove server change delay",
-        "Show free server locations",
-        "Split tunneling rules",
-        "Unlock LAN connections",
-        "Unlock NetShield",
-        "Unlock connection preferences",
-        "Unlock custom DNS",
-        "Unlock profiles",
-        "Unlock split tunneling"
-      ],
-      "originBuild": "260319",
-      "publishedAt": "2026-11-29T22:56:11Z"
-    },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a.apk": {
       "name": "tradingview-tradingview",
       "version": "1.20.86.0.1002565",
@@ -2024,10 +1986,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.2.mpp"
+        "MorpheApp/patches-2.8.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2175,8 +2137,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260423",
-      "publishedAt": "2026-12-23T20:14:17Z"
+      "originBuild": "260425",
+      "publishedAt": "2026-12-23T21:36:59Z"
     },
     "google-photos-akashsriram-v8.2.1.1030301731-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
@@ -2318,10 +2280,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.4.mpp"
+        "heval99/patches-4.0.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.4"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.5"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -2373,8 +2335,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260423",
-      "publishedAt": "2026-12-23T20:14:17Z"
+      "originBuild": "260425",
+      "publishedAt": "2026-12-23T21:36:59Z"
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -2389,10 +2351,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.111.0-dev.1.mpp"
+        "hxreborn/patches-1.111.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0-dev.1"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0-dev.2"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2412,8 +2374,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260423",
-      "publishedAt": "2026-12-23T20:14:17Z"
+      "originBuild": "260425",
+      "publishedAt": "2026-12-23T21:36:59Z"
     }
   }
 }
