@@ -129,7 +129,7 @@
       ]
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a": {
-      "hash": "8d0c82180d126d111022733c843551bf",
+      "hash": "6fd61f9dda78462271bee5833978027c",
       "kinds": [
         "apk"
       ]
@@ -255,7 +255,7 @@
       ]
     },
     "capcut-durgesh0505-v20.0.0-arm64-v8a": {
-      "hash": "4c95e6e4f4f3ef5491f0fec9528c0a23",
+      "hash": "770c7ed2151e1c52fcf47f89481f8077",
       "kinds": [
         "apk"
       ]
@@ -285,7 +285,7 @@
       ]
     },
     "youtube-morphe-v21.35.448-arm64-v8a": {
-      "hash": "094f4459be3d9f0f1990f56668c7246d",
+      "hash": "b3820875892c4830a8ce3b5748facd26",
       "kinds": [
         "apk"
       ]
@@ -333,13 +333,37 @@
       ]
     },
     "instagram-hushgram-v459.0.0.47.68-arm64-v8a": {
-      "hash": "7ff507879f49021dc183270a0b7610eb",
+      "hash": "78b97b6e9ee58277e43115d39a74c07b",
       "kinds": [
         "apk"
       ]
     },
     "gboard-combined-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
       "hash": "2c23a8fec4dbbd45ba7d8e4792a62a2c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-heval99-v26.49.9-arm64-v8a": {
+      "hash": "2f5d015367635aea177ff1a1fd0a98ec",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-v591.1.0.61.56-arm64-v8a": {
+      "hash": "bf8b9f1467d55436fa721499dd7615f8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "gboard-glyphchemy-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a": {
+      "hash": "eab09f7fb7894ea819b6052e74e40d29",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a": {
+      "hash": "5ad96188d8cf39e436bea5bcbe4874b6",
       "kinds": [
         "apk"
       ]
