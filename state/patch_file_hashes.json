@@ -54,8 +54,8 @@
   "heval99/heval-morphe-patches": {
     "beta": {
       "com.astrapaging.vff": "a6c8dd8905827855440961dddff14dad",
-      "com.truecaller": "3bd61a8fff09fa3ea789fd527a258b3e",
-      "shared": "071cc0dd21373bb0ca5d2fbc3a56dd68"
+      "com.truecaller": "90aea6401690231d801aba4c5e2ae3a6",
+      "shared": "c6de5b84bc26ee9a3ca7b942faa8dfb1"
     },
     "stable": {
       "com.astrapaging.vff": "9057cfa723fb32302a60f313f45424f5",
@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "87b2841643d282ec2f26c5f912a76dfd",
-      "com.tradingview.tradingviewapp": "4e9c4d9b91b1a6a64660e910fb1bee15",
-      "shared": "3f1751411aea0d9af08e3921f54b4b8f"
+      "ch.protonvpn.android": "053a530c55015bf2712a6fc06d0aebe0",
+      "com.tradingview.tradingviewapp": "f1b96ffc5b166251c45badce530dfa3a",
+      "shared": "dbae856671b397871dbb8c363d9b83d3"
     },
     "stable": {
       "ch.protonvpn.android": "e06824e2c402522806cd961190f07051",
@@ -111,9 +111,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "84bd94fe9b688be647d6b8bfffa24e51",
-      "com.reddit.frontpage": "cdd0fbf6f998659aba611e720a497413",
-      "shared": "3f278e5040b839a3f039f0de9ad95623"
+      "com.google.android.youtube": "ab60facc703f5316d8ac0d6b9c21c0f1",
+      "com.reddit.frontpage": "c05d4246155769686b3f28f07bc0df92",
+      "shared": "87a131f798b9324abd28011a4b5cb0b3"
     },
     "stable": {
       "com.google.android.youtube": "9ba99be8b8058de7cb9791c449415f0e",
