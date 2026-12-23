@@ -25,7 +25,7 @@
       ]
     },
     "twitter-piko-v12.19.1-release.0-arm64-v8a": {
-      "hash": "5e229e813eeaf3af16ab3d9a41431b47",
+      "hash": "390e7a8190ec06348574b01f94e0c5e2",
       "kinds": [
         "apk"
       ]
@@ -49,7 +49,7 @@
       ]
     },
     "youtube-morphe-v21.35.448-arm64-v8a": {
-      "hash": "c98a936839461bb9b7e0e55d9506d200",
+      "hash": "4d4b3e63270fed2af9ac562c95e21a9a",
       "kinds": [
         "apk"
       ]
@@ -97,7 +97,13 @@
       ]
     },
     "truecaller-heval99-v26.49.9-arm64-v8a": {
-      "hash": "a8045bddbb71f8a3b9af1d3f1dea367c",
+      "hash": "e67e43388d435c823caf25f205cdb5ca",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a": {
+      "hash": "84c7ade58d592ad55758d5b013fd347e",
       "kinds": [
         "apk"
       ]
