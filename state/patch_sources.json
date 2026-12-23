@@ -9,13 +9,13 @@
     "stable_date": "2026-12-12T12:07:30Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.7.0-dev.6",
-    "beta_date": "2026-12-18T09:37:45Z",
+    "beta": "v2.8.0-dev.2",
+    "beta_date": "2026-12-23T12:46:04Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
-    "stable": "v2.6.0",
-    "stable_date": "2026-12-14T09:40:44Z"
+    "stable": "v2.7.0",
+    "stable_date": "2026-12-22T10:31:41Z"
   },
   "SysAdminDoc/HushFacebook": {
     "beta": "",
@@ -23,8 +23,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushFacebook",
-    "stable": "v0.28.0",
-    "stable_date": "2026-12-13T05:13:08Z"
+    "stable": "v0.29.0",
+    "stable_date": "2026-12-23T00:45:46Z"
   },
   "SysAdminDoc/HushGram": {
     "beta": "",
@@ -68,8 +68,8 @@
     "blocked": false,
     "host": "github",
     "repo": "V4n1X/morphe-patches",
-    "stable": "v1.7.0",
-    "stable_date": "2026-12-18T01:08:53Z"
+    "stable": "v1.8.4",
+    "stable_date": "2026-12-21T20:00:38Z"
   },
   "VenusIsJaded/Venus-Patches": {
     "beta": "",
@@ -83,7 +83,7 @@
   "VipinVIP/railone-patches": {
     "beta": "",
     "beta_date": "",
-    "blocked": false,
+    "blocked": true,
     "host": "github",
     "repo": "VipinVIP/railone-patches",
     "stable": "v1.2.2",
@@ -95,8 +95,8 @@
     "blocked": false,
     "host": "github",
     "repo": "assc0d3r/GLYPHCHEMY",
-    "stable": "v1.5.6",
-    "stable_date": "2026-12-16T06:08:35Z"
+    "stable": "v1.5.14",
+    "stable_date": "2026-12-22T05:57:44Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "bearinmindcat/morphe-patches",
-    "stable": "v2.10.5",
-    "stable_date": "2026-12-18T15:12:46Z"
+    "stable": "v2.10.6",
+    "stable_date": "2026-12-22T14:08:52Z"
   },
   "browzomje/browzomje-patches": {
     "beta": "v1.21.4-dev.5",
@@ -117,8 +117,8 @@
     "stable_date": "2026-12-09T16:55:39Z"
   },
   "crimera/piko": {
-    "beta": "v3.13.0-dev.2",
-    "beta_date": "2026-12-13T22:23:27Z",
+    "beta": "v3.13.0-dev.5",
+    "beta_date": "2026-12-23T16:37:03Z",
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
@@ -135,13 +135,13 @@
     "stable_date": "2026-11-09T19:03:42Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v3.5.0-dev.9",
-    "beta_date": "2026-12-18T13:00:48Z",
+    "beta": "v4.0.0-dev.4",
+    "beta_date": "2026-12-23T17:44:26Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
-    "stable": "v3.4.0",
-    "stable_date": "2026-12-15T02:39:07Z"
+    "stable": "v3.6.0",
+    "stable_date": "2026-12-20T14:17:02Z"
   },
   "hsd-dles/morphe-patches": {
     "beta": "",
@@ -153,13 +153,13 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.108.0-dev.5",
-    "beta_date": "2026-12-18T15:58:12Z",
+    "beta": "v1.111.0-dev.1",
+    "beta_date": "2026-12-23T12:57:55Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.107.0",
-    "stable_date": "2026-12-17T12:50:06Z"
+    "stable": "v1.110.0",
+    "stable_date": "2026-12-23T00:09:22Z"
   },
   "ihatenodejs/aidans-patches": {
     "beta": "v1.11.0-dev.2",

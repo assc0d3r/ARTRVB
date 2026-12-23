@@ -3,13 +3,13 @@
     "keys": [
       "AccuWeather-Rushi"
     ],
-    "version": "21.2.2-1-rc"
+    "version": "21.2.3-1-rc"
   },
   "AdobeAcrobat-Rushi": {
     "keys": [
       "AdobeAcrobat-Rushi"
     ],
-    "version": "26.12.2"
+    "version": "26.12.2.52610"
   },
   "AdobeScan-Aidan": {
     "keys": [
@@ -21,19 +21,19 @@
     "keys": [
       "CapCut"
     ],
-    "version": "20.6.0"
+    "version": "20.7.0"
   },
   "Discord-Venus": {
     "keys": [
       "Discord-Venus"
     ],
-    "version": "358.15 - Stable"
+    "version": "359.24 - Stable"
   },
   "Facebook-HushFacebook": {
     "keys": [
       "Facebook-HushFacebook"
     ],
-    "version": "590.1.0.55.111"
+    "version": "591.1.0.61.56"
   },
   "Facebook-Messenger-HushMessenger": {
     "keys": [
@@ -69,7 +69,7 @@
     "keys": [
       "Instagram-HushGram"
     ],
-    "version": "459.1.0.56.68"
+    "version": "460.0.0.45.74"
   },
   "NetGuard-Rushi": {
     "keys": [
@@ -81,13 +81,13 @@
     "keys": [
       "NovaLauncher-MightyMich"
     ],
-    "version": "9.0.7)"
+    "version": "9.0.8)"
   },
   "Pdbee-madushas": {
     "keys": [
       "Pdbee-madushas"
     ],
-    "version": "2.143.0"
+    "version": "2.144.0"
   },
   "Pinterest": {
     "keys": [
@@ -99,7 +99,7 @@
     "keys": [
       "ProtonVPN-hxreborn"
     ],
-    "version": "5.22.3.0"
+    "version": "5.22.38.0"
   },
   "RailOne-VipinVIP": {
     "keys": [
@@ -165,7 +165,7 @@
     "keys": [
       "Twitter-Piko"
     ],
-    "version": "12.52.0-prod.01"
+    "version": "12.54.0-prod.01"
   },
   "UiMote-rushiranpise": {
     "keys": [
@@ -195,6 +195,6 @@
     "keys": [
       "YouTube-Morphe"
     ],
-    "version": "21.51.367"
+    "version": "21.51.370"
   }
 }
