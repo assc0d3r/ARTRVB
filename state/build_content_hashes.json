@@ -110,12 +110,6 @@
     }
   },
   "stable": {
-    "truecaller-heval99-v26.45.5-arm64-v8a": {
-      "hash": "64a9febc13494e64bfa8a7f40b6d5b67",
-      "kinds": [
-        "apk"
-      ]
-    },
     "discord-venus-v351.11-Stable-arm64-v8a": {
       "hash": "70a1f1f7bdc84d87502f511cb0ff3a22",
       "kinds": [
@@ -134,20 +128,8 @@
         "apk"
       ]
     },
-    "facebook-hushfacebook-v588.0.0.42.55-arm64-v8a": {
-      "hash": "21560e176c8f6bce8278b4fae2c45af2",
-      "kinds": [
-        "apk"
-      ]
-    },
     "youtube-morphe-v21.30.216-arm64-v8a": {
       "hash": "fccf3f143faeb8c592550285ee4d8bea",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "google-photos-akashsriram-v7.99.0.1007655401-arm64-v8a": {
-      "hash": "f25ecc8512ba2662511d95e60ca4d5c0",
       "kinds": [
         "apk"
       ]
@@ -244,12 +226,6 @@
     },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
       "hash": "d0f113440941a38c3d3a9a6e3f2763cb",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "telegram-hushtelegram-v13.3.1-arm64-v8a": {
-      "hash": "dca183d1d48de022d7b4f6226c6b3a95",
       "kinds": [
         "apk"
       ]
