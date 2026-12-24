@@ -18,10 +18,10 @@
       "arches": [
         "arm64-v8a"
       ],
-      "attempts": 3,
+      "attempts": 4,
       "parked": true,
-      "run": 51469982806,
-      "ts": "2026-12-24T00:17:39Z",
+      "run": 51580101273,
+      "ts": "2026-12-24T12:09:09Z",
       "cfg": "4c4d823800ab30da65632ffc0da2d6c37ac6e1a8"
     }
   }
