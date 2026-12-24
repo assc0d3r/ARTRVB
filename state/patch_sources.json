@@ -9,8 +9,8 @@
     "stable_date": "2026-12-12T12:07:30Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.8.0-dev.3",
-    "beta_date": "2026-12-23T19:46:41Z",
+    "beta": "v2.8.0-dev.4",
+    "beta_date": "2026-12-24T11:10:28Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -122,8 +122,8 @@
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
-    "stable": "v3.12.0",
-    "stable_date": "2026-12-06T15:00:52Z"
+    "stable": "v3.13.0",
+    "stable_date": "2026-12-24T11:03:01Z"
   },
   "durgesh0505/chiggi_morphe_patches": {
     "beta": "",
@@ -135,8 +135,8 @@
     "stable_date": "2026-11-09T19:03:42Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v4.0.0-dev.5",
-    "beta_date": "2026-12-23T20:59:03Z",
+    "beta": "v4.0.0-dev.6",
+    "beta_date": "2026-12-24T09:00:48Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
@@ -153,8 +153,8 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.111.0-dev.2",
-    "beta_date": "2026-12-23T20:43:27Z",
+    "beta": "v1.111.0-dev.4",
+    "beta_date": "2026-12-24T11:53:09Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
