@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260426",
+    "channel": "stable",
+    "publishedAt": "2026-12-24T00:23:56Z"
+  },
+  "files": {
+    "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a.apk": {
+      "name": "tradingview-tradingview",
+      "version": "1.20.86.0.1002565",
+      "appKey": "tradingview",
+      "appName": "TradingView",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "tradingview",
+      "brandName": "TradingView",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.tradingview.tradingviewapp",
+      "patchSources": [
+        "hxreborn/patches-1.110.0.mpp",
+        "mirbyte/patches-1.8.0.mpp",
+        "sahilwasgood/patches-1.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.110.0",
+        "https://github.com/mirbyte/morphe-patches/releases/tag/v1.8.0",
+        "https://github.com/sahilwasgood/patches/releases/tag/v1.5.0"
+      ],
+      "appliedPatches": [
+        "Disable AdMob",
+        "Disable GoPro ad fallback",
+        "Disable analytics",
+        "Disable analytics",
+        "Disable analytics",
+        "Disable brokers feature",
+        "Fix Google sign-in",
+        "Floating navigation bar",
+        "Force local Pro plan",
+        "Hide Community tab",
+        "Hide Minds and Ideas tabs",
+        "Hide ads",
+        "Hide ads and upgrade promotions",
+        "Hide broker UI",
+        "Hide broker UI",
+        "Hide profile upsell banner",
+        "Hide referral and rating rows",
+        "Hide upgrade promotions",
+        "Hide watchlist bar",
+        "Holy larp",
+        "Material You colors",
+        "Skip chart tour",
+        "Skip sign-up screen",
+        "Spoof signature",
+        "Strip permissions",
+        "Ultimate user badge",
+        "Unlock chart features",
+        "Unlock multi-chart layouts",
+        "Watchlist Cloud Sync & Manager"
+      ],
+      "originBuild": "260426",
+      "publishedAt": "2026-12-24T00:23:56Z"
+    }
+  }
+}
