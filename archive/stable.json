@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-24T00:24:15Z"
+    "publishedAt": "2026-12-24T12:15:06Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -417,10 +417,10 @@
       "subVariant": null,
       "packageName": "com.twitter.android",
       "patchSources": [
-        "crimera/patches-3.12.0.mpp"
+        "crimera/patches-3.13.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0"
+        "https://github.com/crimera/piko/releases/tag/v3.13.0"
       ],
       "appliedPatches": [
         "Add ability to copy media link",
@@ -498,8 +498,8 @@
         "Support external downloader",
         "Disable Play Store updates"
       ],
-      "originBuild": "260357",
-      "publishedAt": "2026-12-06T17:13:24Z"
+      "originBuild": "260428",
+      "publishedAt": "2026-12-24T12:14:06Z"
     },
     "vn-video-editor-riky-v2.20.0-arm64-v8a.apk": {
       "name": "vn-video-editor-riky",
