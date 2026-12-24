@@ -151,7 +151,7 @@
     },
     "stable": {
       "com.tradingview.tradingviewapp": "60d05a6f103cbdd8fa04ed9147b4e7cd",
-      "shared": "049e865f2d4ac02602712125eb9e1859"
+      "shared": "2ce608e5cba88ce544d6be5f703ee865"
     }
   },
   "spicetify/morphe-patches": {
