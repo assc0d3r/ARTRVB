@@ -101,11 +101,11 @@
   },
   "mirbyte/morphe-patches": {
     "beta": {
-      "com.tradingview.tradingviewapp": "286dca855969d927abfd043d08eed3d1",
+      "com.tradingview.tradingviewapp": "cd08e95638c381ff29d8022ea532f680",
       "shared": "4947a6fefc78844bef985aaa36ddba40"
     },
     "stable": {
-      "com.tradingview.tradingviewapp": "286dca855969d927abfd043d08eed3d1",
+      "com.tradingview.tradingviewapp": "cd08e95638c381ff29d8022ea532f680",
       "shared": "4947a6fefc78844bef985aaa36ddba40"
     }
   },
@@ -188,7 +188,7 @@
   "sysadmindoc/hushmessenger": {
     "beta": {},
     "stable": {
-      "com.facebook.orca": "a732dbeecb70ec5f1d1b01c503123e88",
+      "com.facebook.orca": "ff45563325c1e01326bcc7132ac85e08",
       "shared": "e4bd6faa292bd8ca4a790e035f549fd5"
     }
   },

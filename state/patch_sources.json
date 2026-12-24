@@ -41,8 +41,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushMessenger",
-    "stable": "v0.33.0",
-    "stable_date": "2026-12-13T06:58:19Z"
+    "stable": "v0.34.0",
+    "stable_date": "2026-12-23T23:46:45Z"
   },
   "SysAdminDoc/HushPinterest": {
     "beta": "",
@@ -198,13 +198,13 @@
     "stable_date": "2026-11-29T22:33:25Z"
   },
   "mirbyte/morphe-patches": {
-    "beta": "v1.7.0-dev.1",
-    "beta_date": "2026-12-17T16:21:56Z",
+    "beta": "v1.8.0-dev.1",
+    "beta_date": "2026-12-23T21:59:48Z",
     "blocked": false,
     "host": "github",
     "repo": "mirbyte/morphe-patches",
-    "stable": "v1.7.0",
-    "stable_date": "2026-12-17T16:30:42Z"
+    "stable": "v1.8.0",
+    "stable_date": "2026-12-23T22:15:01Z"
   },
   "o0b/morphe-patches": {
     "beta": "",
