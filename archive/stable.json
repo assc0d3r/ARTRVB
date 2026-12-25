@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-25T00:15:37Z"
+    "publishedAt": "2026-12-25T06:04:13Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -4250,10 +4250,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.110.0.mpp"
+        "hxreborn/patches-1.111.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.110.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -4273,8 +4273,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260424",
-      "publishedAt": "2026-12-23T20:31:21Z"
+      "originBuild": "260435",
+      "publishedAt": "2026-12-25T06:03:38Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
