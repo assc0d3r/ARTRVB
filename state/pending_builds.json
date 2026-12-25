@@ -1,4 +1,15 @@
 {
   "stable": {},
-  "beta": {}
+  "beta": {
+    "VesselFinder-Heval": {
+      "reason": "retry",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 1,
+      "parked": false,
+      "run": 51734574600,
+      "ts": "2026-12-25T05:59:18Z"
+    }
+  }
 }
