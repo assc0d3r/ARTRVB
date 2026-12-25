@@ -117,7 +117,7 @@
     "apkpure-dlurl": "https://apkpure.com/gboard-the-google-keyboard-app/com.google.android.inputmethod.latin"
   },
   "YouTube-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": " 'MorpheApp/morphe-patches' ",
@@ -144,7 +144,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "Twitter-Piko": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "patches-source": "crimera/piko",
@@ -469,7 +469,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/joaomgcd/tasker"
   },
   "CapCut": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.lemon.lvoverseas",
     "app-name": "CapCut",
     "brand": "durgesh0505",
