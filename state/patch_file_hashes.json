@@ -53,9 +53,9 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.astrapaging.vff": "b1165315c25c31c8983f7868a35c58b4",
-      "com.truecaller": "bca8389d14347ca4894ea8246c829d20",
-      "shared": "7dee3eb29fde5736075c810d526c3262"
+      "com.astrapaging.vff": "e9aa2b18192a94f55b181c6e20e78cf3",
+      "com.truecaller": "5e8602042f6363eca5760646e0b44cac",
+      "shared": "8055347f9b71845eaac71bc901074a90"
     },
     "stable": {
       "com.astrapaging.vff": "9057cfa723fb32302a60f313f45424f5",
@@ -70,9 +70,9 @@
       "shared": "dd102753289beda01fc1ebe72e6474f2"
     },
     "stable": {
-      "ch.protonvpn.android": "e06824e2c402522806cd961190f07051",
-      "com.tradingview.tradingviewapp": "5c82ceac9df3ba7caa720a1a9c06aeae",
-      "shared": "09fa647cdbb302a2a1d8175444ead8de"
+      "ch.protonvpn.android": "01c5ffd3244dd0ca404a2bac8cb7d14c",
+      "com.tradingview.tradingviewapp": "6cb7007e202a995050868a876f07f6c7",
+      "shared": "5f0631c0720c0346dfaf056ac9d0bb5a"
     }
   },
   "ihatenodejs/aidans-patches": {
