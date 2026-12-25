@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "bfb2edd556d73bd335509bd50da5025e",
-      "com.tradingview.tradingviewapp": "52a36132e9973f01dff37a8238381f53",
-      "shared": "ab7055dd7cd367ce774d69c71f8978b4"
+      "ch.protonvpn.android": "94368311adbdb51151c9d60220e06360",
+      "com.tradingview.tradingviewapp": "0d9abd0ba5f7b6e88663f3b4a66fa996",
+      "shared": "80336493bd09bbf488917d583b0f0fe8"
     },
     "stable": {
       "ch.protonvpn.android": "01c5ffd3244dd0ca404a2bac8cb7d14c",
@@ -116,9 +116,9 @@
       "shared": "11a6946451fc1d9c9a185beccea78422"
     },
     "stable": {
-      "com.google.android.youtube": "9ba99be8b8058de7cb9791c449415f0e",
-      "com.reddit.frontpage": "eeb619c6fddf0b6b6e3e4df6e965ddba",
-      "shared": "9af8f7c94a6ae647a8405b883c48ac4f"
+      "com.google.android.youtube": "8a9809b083985909193e3bfa8345d81d",
+      "com.reddit.frontpage": "3bdbdb6da7cb6231fdb828ba67c9a500",
+      "shared": "11a6946451fc1d9c9a185beccea78422"
     }
   },
   "o0b/morphe-patches": {
