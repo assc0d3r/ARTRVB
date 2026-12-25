@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-24T17:24:24Z"
+    "publishedAt": "2026-12-25T00:15:37Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -1924,10 +1924,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.6.mpp"
+        "bearinmindcat/patches-2.10.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -1945,6 +1945,7 @@
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
+        "Hide reviews",
         "Legacy icon",
         "Light map",
         "Location provider toggle",
@@ -1961,11 +1962,12 @@
         "Speeding chime",
         "Trim account menu",
         "Waze alerts",
+        "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260424",
-      "publishedAt": "2026-12-23T20:31:21Z"
+      "originBuild": "260433",
+      "publishedAt": "2026-12-25T00:15:12Z"
     },
     "whatsapp-xposed-modules-repo-v2.26.45.94-all.apk": {
       "name": "whatsapp-xposed-modules-repo",
