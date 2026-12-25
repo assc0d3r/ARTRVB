@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-25T06:04:13Z"
+    "publishedAt": "2026-12-25T15:54:02Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -1265,15 +1265,17 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.6.0.mpp"
+        "MorpheApp/patches-2.8.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0"
       ],
       "appliedPatches": [
         "Always show Hide",
         "App icon",
         "AutoModerator comments",
+        "Change start page",
+        "Chat bubbles",
         "Collapse all comments",
         "Collapsed page headers",
         "Colorize comment indent lines",
@@ -1291,6 +1293,7 @@
         "Disable post detail swipe",
         "Disable refresh on back to exit",
         "Disable screenshot popup",
+        "Disable swipe to delete notifications",
         "Disable trackers",
         "Double-tap to upvote",
         "Downloads",
@@ -1320,9 +1323,12 @@
         "Hide interactive posts",
         "Hide media viewer components",
         "Hide navigation buttons",
+        "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
+        "Hide viewed posts",
         "High quality avatars",
         "High-contrast navigation buttons",
         "Home feed tabs",
@@ -1332,6 +1338,7 @@
         "Keyword filters",
         "Media viewer black background",
         "Media viewer fade",
+        "Navigation icon size",
         "Navigation label size",
         "Open links directly",
         "Open links externally",
@@ -1340,6 +1347,7 @@
         "Post quick buttons",
         "Post side panel",
         "Private browsing mode",
+        "Recently visited community limit",
         "Redgifs audio",
         "Remember collapsed comments",
         "Remove subreddit dialog",
@@ -1357,6 +1365,7 @@
         "Spoof signature",
         "Start as guest",
         "Subreddit filters",
+        "Swipe posts",
         "Swipe up for comments",
         "Tablet grid feed",
         "Theme",
@@ -1364,8 +1373,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260419",
-      "publishedAt": "2026-12-18T11:05:45Z"
+      "originBuild": "260438",
+      "publishedAt": "2026-12-25T15:53:04Z"
     },
     "youtube-morphe-v21.30.216-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2360,8 +2369,8 @@
         "Unlock Ultra HD Export",
         "Unlock Ultra Plan"
       ],
-      "originBuild": "260424",
-      "publishedAt": "2026-12-23T20:31:21Z"
+      "originBuild": "260438",
+      "publishedAt": "2026-12-25T15:53:04Z"
     },
     "google-photos-akashsriram-v8.0.0.1011730683-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
@@ -2496,10 +2505,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0.mpp"
+        "MorpheApp/patches-2.8.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2561,7 +2570,6 @@
         "Glass menus",
         "Glass player control buttons",
         "Glass thumbnail badges",
-        "GmsCore support",
         "Hide Shorts components",
         "Hide ads",
         "Hide autoplay preview",
@@ -2579,10 +2587,12 @@
         "Hide video action buttons",
         "Hold gesture",
         "Keyboard shortcuts",
+        "Liquid glass",
         "Loop count",
         "Loop video",
         "Mark as watched",
         "Media notification controls",
+        "MicroG support",
         "Miniplayer",
         "Mute button",
         "Niconico comments",
@@ -2603,13 +2613,13 @@
         "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
-        "PoToken provider",
         "Reload video",
         "Remember live stream playback position",
         "Remove background playback restrictions",
         "Remove viewer discretion dialog",
         "Replay slower button",
         "Restore home feed",
+        "Restore old YouTube font",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -2646,8 +2656,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260424",
-      "publishedAt": "2026-12-23T20:31:21Z"
+      "originBuild": "260438",
+      "publishedAt": "2026-12-25T15:53:04Z"
     },
     "telegram-hushtelegram-v13.4.4-arm64-v8a.apk": {
       "name": "telegram-hushtelegram",
