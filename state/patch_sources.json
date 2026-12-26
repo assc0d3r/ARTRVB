@@ -9,8 +9,8 @@
     "stable_date": "2026-12-12T12:07:30Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.8.0-dev.7",
-    "beta_date": "2026-12-25T11:32:43Z",
+    "beta": "v2.9.0-dev.1",
+    "beta_date": "2026-12-26T08:37:45Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -32,8 +32,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushGram",
-    "stable": "v0.0.26",
-    "stable_date": "2026-12-15T11:57:34Z"
+    "stable": "v0.0.27",
+    "stable_date": "2026-12-26T05:43:08Z"
   },
   "SysAdminDoc/HushMessenger": {
     "beta": "",
@@ -41,8 +41,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushMessenger",
-    "stable": "v0.34.0",
-    "stable_date": "2026-12-23T23:46:45Z"
+    "stable": "v0.35.0",
+    "stable_date": "2026-12-26T08:31:38Z"
   },
   "SysAdminDoc/HushPinterest": {
     "beta": "",
@@ -135,8 +135,8 @@
     "stable_date": "2026-11-09T19:03:42Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v4.0.0-dev.7",
-    "beta_date": "2026-12-25T02:21:31Z",
+    "beta": "v4.0.0-dev.8",
+    "beta_date": "2026-12-26T07:37:45Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
