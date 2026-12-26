@@ -54,8 +54,8 @@
   "heval99/heval-morphe-patches": {
     "beta": {
       "com.astrapaging.vff": "21d28402f66bbbcbb256a2a9d0cf5096",
-      "com.truecaller": "0ee0a7dcea15607ce475f8990c76e4aa",
-      "shared": "b05497b2daf5d38213185c48bff57389"
+      "com.truecaller": "900126be8fb4887c36981df7348d5d7e",
+      "shared": "6c0fb122b69946a82c09bbe229045c5c"
     },
     "stable": {
       "com.astrapaging.vff": "9057cfa723fb32302a60f313f45424f5",
@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "6bfa7fe8116a04ac7600284828c9a7c6",
-      "com.tradingview.tradingviewapp": "653969d33385584e623632973c85ef14",
-      "shared": "9cebf4f177a3a52ef08f5ae4c212bb5d"
+      "ch.protonvpn.android": "889c6a6cf3e3190d7b4e637c5a755e87",
+      "com.tradingview.tradingviewapp": "7363a89ca2824c40a6aa42ebba2fe6a1",
+      "shared": "a9e9b82efbcd2fa6557760656cdc03f0"
     },
     "stable": {
       "ch.protonvpn.android": "3d103673887e7d37d4786ecfa4d53517",
