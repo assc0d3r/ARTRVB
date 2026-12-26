@@ -158,8 +158,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.111.0",
-    "stable_date": "2026-12-25T00:07:54Z"
+    "stable": "v1.112.0",
+    "stable_date": "2026-12-26T00:08:11Z"
   },
   "ihatenodejs/aidans-patches": {
     "beta": "v1.11.0-dev.2",
