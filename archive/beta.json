@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-26T15:01:32Z"
+    "publishedAt": "2026-12-26T20:25:49Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2356,10 +2356,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.113.0-dev.5.mpp"
+        "hxreborn/patches-1.113.0-dev.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0-dev.5"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0-dev.6"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2380,8 +2380,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260444",
-      "publishedAt": "2026-12-26T15:00:54Z"
+      "originBuild": "260446",
+      "publishedAt": "2026-12-26T20:25:35Z"
     }
   }
 }
