@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "bearinmindcat/morphe-patches",
-    "stable": "v2.10.7",
-    "stable_date": "2026-12-24T22:08:52Z"
+    "stable": "v2.10.8",
+    "stable_date": "2026-12-26T14:40:40Z"
   },
   "browzomje/browzomje-patches": {
     "beta": "v1.21.4-dev.5",
@@ -153,8 +153,8 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.112.0-dev.8",
-    "beta_date": "2026-12-25T23:24:27Z",
+    "beta": "v1.113.0-dev.5",
+    "beta_date": "2026-12-26T14:46:05Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
