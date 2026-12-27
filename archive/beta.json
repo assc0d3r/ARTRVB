@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-26T23:42:02Z"
+    "publishedAt": "2026-12-27T05:43:31Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2283,10 +2283,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-4.0.0-dev.9.mpp"
+        "heval99/patches-4.0.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.9"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0-dev.10"
       ],
       "appliedPatches": [
         "Block number patterns",
@@ -2302,6 +2302,7 @@
         "Fix T9 contact search",
         "Floating navigation bar",
         "GmsCore support",
+        "Group calls",
         "Hide Assistant tab",
         "Hide Blocking tab",
         "Hide Messages tab",
@@ -2318,6 +2319,7 @@
         "Hide family button",
         "Hide frequently called contacts",
         "Hide important senders",
+        "Hide in recent apps",
         "Hide inbox cards",
         "Hide inbox categories",
         "Hide poor network warning",
@@ -2340,8 +2342,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260447",
-      "publishedAt": "2026-12-26T23:41:10Z"
+      "originBuild": "260448",
+      "publishedAt": "2026-12-27T05:42:49Z"
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a.apk": {
       "name": "proton-vpn-hxreborn",
