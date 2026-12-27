@@ -131,12 +131,12 @@
     "blocked": false,
     "host": "github",
     "repo": "durgesh0505/chiggi_morphe_patches",
-    "stable": "v1.27.8",
-    "stable_date": "2026-11-09T19:03:42Z"
+    "stable": "v1.28.0",
+    "stable_date": "2026-12-27T00:52:49Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v4.0.0-dev.9",
-    "beta_date": "2026-12-26T21:26:23Z",
+    "beta": "v4.0.0-dev.10",
+    "beta_date": "2026-12-27T02:56:17Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
@@ -158,8 +158,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.112.0",
-    "stable_date": "2026-12-26T00:08:11Z"
+    "stable": "v1.113.0",
+    "stable_date": "2026-12-27T00:10:20Z"
   },
   "ihatenodejs/aidans-patches": {
     "beta": "v1.11.0-dev.2",
