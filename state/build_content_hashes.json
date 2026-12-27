@@ -97,13 +97,19 @@
       ]
     },
     "truecaller-heval99-v26.49.9-arm64-v8a": {
-      "hash": "72d128ddedb4a76e079c78f527f599f0",
+      "hash": "a9c61c638f6fd3ffd34f41f8cab2b702",
       "kinds": [
         "apk"
       ]
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a": {
       "hash": "ac53e41ab4f1257c8437f3b0aa597015",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-morphe-v21.40.166-arm64-v8a": {
+      "hash": "e67542129074cda2a2d5c5fc4c36f7b7",
       "kinds": [
         "apk"
       ]
