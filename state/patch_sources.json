@@ -9,8 +9,8 @@
     "stable_date": "2026-12-12T12:07:30Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.9.0-dev.1",
-    "beta_date": "2026-12-26T08:37:45Z",
+    "beta": "v2.9.0-dev.2",
+    "beta_date": "2026-12-27T10:03:14Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -95,8 +95,8 @@
     "blocked": false,
     "host": "github",
     "repo": "assc0d3r/GLYPHCHEMY",
-    "stable": "v1.5.15",
-    "stable_date": "2026-12-24T16:04:27Z"
+    "stable": "v1.6.0",
+    "stable_date": "2026-12-27T07:56:27Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
