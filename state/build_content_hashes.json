@@ -225,7 +225,7 @@
       ]
     },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
-      "hash": "d0f113440941a38c3d3a9a6e3f2763cb",
+      "hash": "e64bd3e9afe4a38a92e2e8cda674e6e4",
       "kinds": [
         "apk"
       ]
@@ -339,13 +339,19 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a": {
-      "hash": "1eabd5a108b33d0bf2dbc09e918a2cfb",
+      "hash": "cc36c6c30ce7d05a2c487632b0ff4d04",
       "kinds": [
         "apk"
       ]
     },
     "instagram-hushgram-v460.0.0.45.74-arm64-v8a": {
       "hash": "1299e5e6aa93b65869033f151af72455",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "capcut-durgesh0505-v20.7.0-arm64-v8a": {
+      "hash": "ca03faee00f1e7708e99d2eeb0e81f4c",
       "kinds": [
         "apk"
       ]
