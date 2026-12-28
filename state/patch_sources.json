@@ -96,7 +96,7 @@
     "host": "github",
     "repo": "assc0d3r/GLYPHCHEMY",
     "stable": "v1.7.0",
-    "stable_date": "2026-12-27T07:56:27Z"
+    "stable_date": "2026-12-28T04:49:40Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
@@ -135,8 +135,8 @@
     "stable_date": "2026-12-27T00:52:49Z"
   },
   "heval99/Heval-Morphe-Patches": {
-    "beta": "v4.0.0-dev.11",
-    "beta_date": "2026-12-27T14:59:24Z",
+    "beta": "v4.0.0-dev.12",
+    "beta_date": "2026-12-28T03:27:12Z",
     "blocked": false,
     "host": "github",
     "repo": "heval99/Heval-Morphe-Patches",
@@ -225,13 +225,13 @@
     "stable_date": ""
   },
   "rushiranpise/morphe-patches": {
-    "beta": "v1.24.0-dev.1",
-    "beta_date": "2026-12-15T18:33:54Z",
+    "beta": "v1.25.0-dev.1",
+    "beta_date": "2026-12-28T00:34:38Z",
     "blocked": false,
     "host": "github",
     "repo": "rushiranpise/morphe-patches",
-    "stable": "v1.24.0",
-    "stable_date": "2026-12-16T17:57:20Z"
+    "stable": "v1.25.0",
+    "stable_date": "2026-12-28T01:12:09Z"
   },
   "sahilwasgood/patches": {
     "beta": "v1.3.0-dev.1",

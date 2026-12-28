@@ -55,7 +55,7 @@
     "beta": {
       "com.astrapaging.vff": "37ffbf029499080308d11767c2cedc33",
       "com.truecaller": "106d98ffb54edd29b7d9426968dfd199",
-      "shared": "4f9cc2ae41dda9eb90312ac293b8168f"
+      "shared": "1a68c58466c1e1d8090dabcf29a7423a"
     },
     "stable": {
       "com.astrapaging.vff": "9057cfa723fb32302a60f313f45424f5",
@@ -130,18 +130,18 @@
   },
   "rushiranpise/morphe-patches": {
     "beta": {
-      "com.accuweather.android": "a08471744be56b69265a926687e344bd",
-      "com.adobe.reader": "39f386dedc3a2e05fe0800afd6ee69e5",
-      "eu.faircode.netguard": "db19b27b8ce7583aa77e34c7eab715c0",
-      "sensustech.universal.tv.remote.control": "6883db214efee63276d0d5a279eaf3d4",
-      "shared": "142f4b9ceb4675bd5bbb0397994772f5"
+      "com.accuweather.android": "f8969244e2e06bb04104c77b32518d41",
+      "com.adobe.reader": "1536bab5fd9d397a2275ecc9856afd7e",
+      "eu.faircode.netguard": "ffc8fc2ee9d5b78499fd8891af6e1b53",
+      "sensustech.universal.tv.remote.control": "eb53a52f44f680efcb76da027acd31b3",
+      "shared": "04be0678c4736c06e4bad7d9aa51481a"
     },
     "stable": {
-      "com.accuweather.android": "a08471744be56b69265a926687e344bd",
-      "com.adobe.reader": "39f386dedc3a2e05fe0800afd6ee69e5",
-      "eu.faircode.netguard": "db19b27b8ce7583aa77e34c7eab715c0",
-      "sensustech.universal.tv.remote.control": "6883db214efee63276d0d5a279eaf3d4",
-      "shared": "142f4b9ceb4675bd5bbb0397994772f5"
+      "com.accuweather.android": "b5d6d4f7bba28224605023354f99f140",
+      "com.adobe.reader": "ef02ccb9535e5056bb756c04a58d8552",
+      "eu.faircode.netguard": "c044d719d8728341cde9f1dba040b270",
+      "sensustech.universal.tv.remote.control": "fdd8d7ac998af1d46994c61346108d2c",
+      "shared": "04be0678c4736c06e4bad7d9aa51481a"
     }
   },
   "sahilwasgood/patches": {
