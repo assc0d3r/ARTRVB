@@ -1,11 +1,5 @@
 {
   "beta": {
-    "truecaller-heval99-v26.46.7-arm64-v8a": {
-      "hash": "2437b154cfebaa51c0335aab320c7c56",
-      "kinds": [
-        "apk"
-      ]
-    },
     "youtube-morphe-v21.30.216-arm64-v8a": {
       "hash": "6a9253ce7785cecb7ec669fd0d77573b",
       "kinds": [
@@ -256,12 +250,6 @@
     },
     "gboard-combined-v18.8.1.1022711984-beta-arm64-v8a-arm64-v8a": {
       "hash": "2fc1939a916843401dcf97a287795828",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "truecaller-heval99-v26.46.7-arm64-v8a": {
-      "hash": "e9e74d9ced3dbb10cca433b8b748baf8",
       "kinds": [
         "apk"
       ]
