@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-28T06:21:30Z"
+    "publishedAt": "2026-12-28T06:41:49Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3684,8 +3684,8 @@
         "App Name & ID",
         "Gboard Flag Family Composer"
       ],
-      "originBuild": "260453",
-      "publishedAt": "2026-12-28T05:58:12Z"
+      "originBuild": "260456",
+      "publishedAt": "2026-12-28T06:41:11Z"
     },
     "facebook-hushfacebook-v591.1.0.61.56-arm64-v8a.apk": {
       "name": "facebook-hushfacebook",
