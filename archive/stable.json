@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-27T15:28:50Z"
+    "publishedAt": "2026-12-28T05:58:50Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3525,10 +3525,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin.clone",
       "patchSources": [
-        "assc0d3r/patches-1.5.15.mpp"
+        "assc0d3r/patches-1.7.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/assc0d3r/GLYPHCHEMY/releases/tag/v1.5.15"
+        "https://github.com/assc0d3r/GLYPHCHEMY/releases/tag/v1.7.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -3584,9 +3584,11 @@
         "Field adaptation",
         "Floating Web Search",
         "Frosted Glass",
+        "Full Transcript Chip",
         "G Logo on Spacebar",
         "Gboard Default (Gradient) Listening Bar",
         "Gboard Theme Builder",
+        "GigaAM-Dev & Cloud Voice",
         "Glass Panel",
         "Glass Press Effect",
         "Glide Trail Customization",
@@ -3626,7 +3628,6 @@
         "Rambler cursor-aware editing",
         "Rambler custom instructions",
         "Rambler personal dictionary",
-        "Rambler stop after silence",
         "Rambler voice typing",
         "Remove Extra Files",
         "Remove Google components",
@@ -3636,9 +3637,12 @@
         "Second Toolbar Row",
         "Selection Caps Cycling",
         "Settings Homepage Override",
+        "Shift + Backspace Forward Delete",
+        "Shift Recase Guard Selection Hook",
         "Show All Emoji",
         "Simple Calculator",
         "Smart Pair Auto-Close & Wrap Selection",
+        "Smart Space Commit Hook",
         "Smart bar case swipe",
         "Smooth Suggestion Animations",
         "Snippets & Scripts",
@@ -3680,8 +3684,8 @@
         "App Name & ID",
         "Gboard Flag Family Composer"
       ],
-      "originBuild": "260429",
-      "publishedAt": "2026-12-24T17:23:49Z"
+      "originBuild": "260453",
+      "publishedAt": "2026-12-28T05:58:12Z"
     },
     "facebook-hushfacebook-v591.1.0.61.56-arm64-v8a.apk": {
       "name": "facebook-hushfacebook",
