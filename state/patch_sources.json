@@ -9,8 +9,8 @@
     "stable_date": "2026-12-12T12:07:30Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.9.0-dev.3",
-    "beta_date": "2026-12-27T13:55:01Z",
+    "beta": "v2.9.0-dev.4",
+    "beta_date": "2026-12-28T12:15:16Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -95,8 +95,8 @@
     "blocked": false,
     "host": "github",
     "repo": "assc0d3r/GLYPHCHEMY",
-    "stable": "v1.7.0",
-    "stable_date": "2026-12-28T04:49:40Z"
+    "stable": "v1.8.1",
+    "stable_date": "2026-12-28T07:12:44Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
@@ -153,13 +153,13 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.114.0-dev.1",
-    "beta_date": "2026-12-27T13:24:42Z",
+    "beta": "v1.115.0-dev.2",
+    "beta_date": "2026-12-28T09:56:13Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.114.0",
-    "stable_date": "2026-12-27T13:42:10Z"
+    "stable": "v1.115.0",
+    "stable_date": "2026-12-28T10:04:42Z"
   },
   "ihatenodejs/aidans-patches": {
     "beta": "v1.11.0-dev.2",
