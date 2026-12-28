@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-28T07:34:15Z"
+    "publishedAt": "2026-12-28T07:42:56Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3523,7 +3523,7 @@
       "brandName": "Combined",
       "variant": null,
       "subVariant": null,
-      "packageName": "com.google.android.inputmethod.latin.clone",
+      "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
         "assc0d3r/patches-1.7.0.mpp"
       ],
@@ -3595,7 +3595,6 @@
         "Immersive Keyboard",
         "Incognito Mode Toggle",
         "Inline Suggestions",
-        "Install a Copy",
         "Key Mapper Watchdog",
         "Key Press Visual Effects",
         "Key Shape Selection",
@@ -3626,7 +3625,6 @@
         "Rambler custom instructions",
         "Rambler personal dictionary",
         "Rambler voice typing",
-        "Remove Permissions",
         "Rounded Keyboard Panel",
         "Samsung Spacebar Gestures",
         "Second Toolbar Row",
@@ -3678,8 +3676,8 @@
         "Gboard Pointer Owner Composer",
         "Gboard Flag Family Composer"
       ],
-      "originBuild": "260458",
-      "publishedAt": "2026-12-28T07:33:24Z"
+      "originBuild": "260459",
+      "publishedAt": "2026-12-28T07:42:22Z"
     },
     "facebook-hushfacebook-v591.1.0.61.56-arm64-v8a.apk": {
       "name": "facebook-hushfacebook",
