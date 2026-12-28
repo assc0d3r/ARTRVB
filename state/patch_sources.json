@@ -95,8 +95,8 @@
     "blocked": false,
     "host": "github",
     "repo": "assc0d3r/GLYPHCHEMY",
-    "stable": "v1.8.1",
-    "stable_date": "2026-12-28T07:12:44Z"
+    "stable": "v1.9.0",
+    "stable_date": "2026-12-28T13:57:08Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "bearinmindcat/morphe-patches",
-    "stable": "v2.10.8",
-    "stable_date": "2026-12-26T14:40:40Z"
+    "stable": "v2.10.9",
+    "stable_date": "2026-12-28T14:36:06Z"
   },
   "browzomje/browzomje-patches": {
     "beta": "v1.21.4-dev.5",

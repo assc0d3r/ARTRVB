@@ -12,14 +12,14 @@
   "assc0d3r/glyphchemy": {
     "beta": {},
     "stable": {
-      "com.google.android.inputmethod.latin": "e5c2bdba82856f2b1304565ad8412b7b",
-      "shared": "349a4c7785d00cb0c1144f787982fa3a"
+      "com.google.android.inputmethod.latin": "42e364349740adbb12eb5660c8f6e0cd",
+      "shared": "ef133c1132bd60eec1023a090fe25962"
     }
   },
   "bearinmindcat/morphe-patches": {
     "beta": {},
     "stable": {
-      "com.google.android.apps.maps": "955ec9140c05256072d0a762f1eebe46",
+      "com.google.android.apps.maps": "fbe7e7e1e6a2f19a7ff1aee6de8f6337",
       "shared": "2bc732434d1783258c5eb39e0dd9bc06"
     }
   },
