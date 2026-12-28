@@ -1,5 +1,16 @@
 {
-  "stable": {},
+  "stable": {
+    "AdobeAcrobat-Rushi": {
+      "reason": "retry",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 1,
+      "parked": false,
+      "run": 52236665415,
+      "ts": "2026-12-28T06:20:49Z"
+    }
+  },
   "beta": {
     "VesselFinder-Heval": {
       "reason": "retry",
