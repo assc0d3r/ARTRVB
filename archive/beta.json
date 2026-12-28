@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-28T06:16:33Z"
+    "publishedAt": "2026-12-28T13:55:38Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2254,10 +2254,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.3.mpp"
+        "MorpheApp/patches-2.9.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.4"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2269,7 +2269,6 @@
         "Bypass image region restrictions",
         "Bypass link redirects",
         "Captions",
-        "Casting",
         "Change form factor",
         "Change header",
         "Change picture-in-picture actions",
@@ -2406,10 +2405,11 @@
         "Player icon style",
         "Navigation bar",
         "Enable debugging",
+        "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260451",
-      "publishedAt": "2026-12-27T15:24:57Z"
+      "originBuild": "260460",
+      "publishedAt": "2026-12-28T13:53:41Z"
     }
   }
 }
