@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-28T05:58:50Z"
+    "publishedAt": "2026-12-28T06:21:30Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -588,23 +588,23 @@
       "subVariant": null,
       "packageName": "sensustech.universal.tv.remote.control",
       "patchSources": [
-        "rushiranpise/patches-1.24.0.mpp"
+        "rushiranpise/patches-1.25.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0"
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
       ],
       "appliedPatches": [
         "Disable PairIP license check",
         "Fix Firebase after re-signing",
-        "GmsCore support (MicroG)",
+        "MicroG support (universal)",
         "Provide Original app certificate",
         "Spoof Widevine / DRM level",
         "Spoof app signature",
         "Spoof install source",
         "Unlock Premium"
       ],
-      "originBuild": "260405",
-      "publishedAt": "2026-12-16T19:03:12Z"
+      "originBuild": "260455",
+      "publishedAt": "2026-12-28T06:21:17Z"
     },
     "vesselfinder-heval-v6.7.8-arm64-v8a.apk": {
       "name": "vesselfinder-heval",
