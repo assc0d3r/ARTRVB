@@ -114,7 +114,7 @@
         "app-name": "Gboard",
         "pkg-name": "com.google.android.inputmethod.latin",
         "included-patches": " 'AMOLED dark keyboard' 'Access Points menu style' 'iOS flick layout' 'iOS QWERTY layout' 'Better translate UX' 'Key Mapper Watchdog' 'Disable Gboard floating and one-handed modes' ",
-        "excluded-patches": " 'Install a Copy' 'Change package name' 'Remove Translate Limit' 'Stop Remote Updates'  'Keyboard Settings' 'Block trackers' ",
+        "excluded-patches": " 'Disable Cloud Backup' 'Disable Play Services' 'Block App Hijacking' 'Remove Google components' 'App Name & ID' 'Remove Extra Files' 'Install a Copy' 'Change package name' 'Remove Translate Limit' 'Stop Remote Updates'  'Keyboard Settings' 'Block trackers' ",
         "inclusive-patches": "false",
         "arch": "arm64-v8a",
         "build-mode": "apk",
