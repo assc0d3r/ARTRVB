@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-28T07:09:40Z"
+    "publishedAt": "2026-12-28T07:34:15Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3543,7 +3543,6 @@
         "Backspace Repeat Haptic Feedback",
         "Backup & Restore",
         "Bigger Toolbar",
-        "Block App Hijacking",
         "Candidate Emoji Vibrancy",
         "Change Emoji Size",
         "Clean clipboard links",
@@ -3562,9 +3561,7 @@
         "Custom branding",
         "Developer options",
         "Dictation filler cleaner",
-        "Disable Cloud Backup",
         "Disable One-Handed Mode on Long-Press Enter",
-        "Disable Play Services",
         "Emoji Frequent Enhancements",
         "Emoji Key On Right",
         "Emoji Kitchen Browse",
@@ -3629,8 +3626,6 @@
         "Rambler custom instructions",
         "Rambler personal dictionary",
         "Rambler voice typing",
-        "Remove Extra Files",
-        "Remove Google components",
         "Remove Permissions",
         "Rounded Keyboard Panel",
         "Samsung Spacebar Gestures",
@@ -3681,11 +3676,10 @@
         "Toolbar ID Admission",
         "Learned words backup",
         "Gboard Pointer Owner Composer",
-        "App Name & ID",
         "Gboard Flag Family Composer"
       ],
-      "originBuild": "260457",
-      "publishedAt": "2026-12-28T07:09:14Z"
+      "originBuild": "260458",
+      "publishedAt": "2026-12-28T07:33:24Z"
     },
     "facebook-hushfacebook-v591.1.0.61.56-arm64-v8a.apk": {
       "name": "facebook-hushfacebook",
