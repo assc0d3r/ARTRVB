@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-28T13:55:38Z"
+    "publishedAt": "2026-12-29T13:16:35Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2254,10 +2254,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.4.mpp"
+        "MorpheApp/patches-2.9.0-dev.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2318,6 +2318,7 @@
         "Glass menus",
         "Glass player control buttons",
         "Glass thumbnail badges",
+        "Glass top bar",
         "Hide Shorts components",
         "Hide ads",
         "Hide autoplay preview",
@@ -2381,6 +2382,7 @@
         "Settings menu filter",
         "Shorts action buttons",
         "Shorts autoplay",
+        "Shorts duration",
         "Skip silence",
         "Sleep timer button",
         "Snackbar",
@@ -2408,8 +2410,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260460",
-      "publishedAt": "2026-12-28T13:53:41Z"
+      "originBuild": "260463",
+      "publishedAt": "2026-12-29T13:15:02Z"
     }
   }
 }
