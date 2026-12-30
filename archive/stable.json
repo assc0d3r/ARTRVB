@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-30T06:16:25Z"
+    "publishedAt": "2026-12-30T12:33:08Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -386,10 +386,10 @@
       "subVariant": null,
       "packageName": "com.sonyliv",
       "patchSources": [
-        "durgesh0505/patches-1.27.8.mpp"
+        "durgesh0505/patches-1.28.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.27.8"
+        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.28.0"
       ],
       "appliedPatches": [
         "Auto skip intro and recap",
@@ -401,8 +401,8 @@
         "Remove video ads",
         "Suppress geo / VPN block"
       ],
-      "originBuild": "260331",
-      "publishedAt": "2026-12-01T23:40:52Z"
+      "originBuild": "260471",
+      "publishedAt": "2026-12-30T12:32:37Z"
     },
     "twitter-piko-v12.19.1-release.0-arm64-v8a.apk": {
       "name": "twitter-piko",

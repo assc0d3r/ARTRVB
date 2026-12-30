@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260471",
+    "channel": "stable",
+    "publishedAt": "2026-12-30T12:32:37Z"
+  },
+  "files": {
+    "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
+      "name": "sonyliv-android-tv-chiggi",
+      "version": "6.23.1",
+      "appKey": "sonylivandroidtv",
+      "appName": "SonyLIV (Android TV)",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "chiggi",
+      "brandName": "Chiggi",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.sonyliv",
+      "patchSources": [
+        "durgesh0505/patches-1.28.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.28.0"
+      ],
+      "appliedPatches": [
+        "Auto skip intro and recap",
+        "Auto-skip Up Next",
+        "Disable AppsFlyer tracking",
+        "Disable Firebase tracking",
+        "Disable forced update",
+        "Hide promo banners",
+        "Remove video ads",
+        "Suppress geo / VPN block"
+      ],
+      "originBuild": "260471",
+      "publishedAt": "2026-12-30T12:32:37Z"
+    }
+  }
+}
