@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-30T12:29:48Z"
+    "publishedAt": "2026-12-30T16:06:56Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1630,12 +1630,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.118.0-dev.10.mpp",
+        "hxreborn/patches-1.118.0-dev.12.mpp",
         "mirbyte/patches-1.8.0-dev.1.mpp",
         "sahilwasgood/patches-1.3.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.0-dev.10",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.0-dev.12",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.8.0-dev.1",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.3.0-dev.1"
       ],
@@ -1669,8 +1669,8 @@
         "Strip permissions",
         "Unlock chart features"
       ],
-      "originBuild": "260470",
-      "publishedAt": "2026-12-30T12:28:22Z"
+      "originBuild": "260472",
+      "publishedAt": "2026-12-30T16:05:16Z"
     },
     "gboard-glyphchemy-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-glyphchemy",
@@ -2221,10 +2221,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.118.0-dev.10.mpp"
+        "hxreborn/patches-1.118.0-dev.12.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.0-dev.10"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.0-dev.12"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2251,8 +2251,8 @@
         "Unlock split tunneling",
         "Warn when VPN disconnects"
       ],
-      "originBuild": "260470",
-      "publishedAt": "2026-12-30T12:28:22Z"
+      "originBuild": "260472",
+      "publishedAt": "2026-12-30T16:05:16Z"
     },
     "youtube-morphe-v21.40.166-arm64-v8a.apk": {
       "name": "youtube-morphe",
