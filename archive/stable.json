@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-29T16:36:19Z"
+    "publishedAt": "2026-12-30T06:16:25Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -3695,10 +3695,10 @@
       "subVariant": null,
       "packageName": "com.facebook.katana.hush",
       "patchSources": [
-        "SysAdminDoc/patches-0.29.0.mpp"
+        "SysAdminDoc/patches-0.30.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.29.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.30.0"
       ],
       "appliedPatches": [
         "AMOLED black theme",
@@ -3836,13 +3836,14 @@
         "Use the system font",
         "Video buffer",
         "View stories anonymously",
+        "Text and splash colors",
         "Material You theme",
         "Disable Play Store updates",
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260424",
-      "publishedAt": "2026-12-23T20:31:21Z"
+      "originBuild": "260469",
+      "publishedAt": "2026-12-30T06:14:53Z"
     },
     "gboard-glyphchemy-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-glyphchemy",
@@ -4406,8 +4407,8 @@
         "Unlock Ultra HD Export",
         "Unlock Ultra Plan"
       ],
-      "originBuild": "260449",
-      "publishedAt": "2026-12-27T05:47:54Z"
+      "originBuild": "260469",
+      "publishedAt": "2026-12-30T06:14:53Z"
     }
   }
 }
