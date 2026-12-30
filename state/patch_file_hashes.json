@@ -174,8 +174,8 @@
   "sysadmindoc/hushfacebook": {
     "beta": {},
     "stable": {
-      "com.facebook.katana": "1fa2130db374eed6716361c224964c8d",
-      "shared": "13494402106de42d4b2792fd477e6734"
+      "com.facebook.katana": "1a750d44af408a9a790663fbc4a6f983",
+      "shared": "ca4524a51f32c5edd3863dfd858ccd93"
     }
   },
   "sysadmindoc/hushgram": {
