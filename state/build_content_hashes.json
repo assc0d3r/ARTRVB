@@ -37,7 +37,7 @@
       ]
     },
     "tradingview-tradingview-v1.20.86.0.1002565-arm64-v8a": {
-      "hash": "3e0fb3ad2ba17371f04619a40b578b50",
+      "hash": "1e1165a79b11561530a2ff78070f8913",
       "kinds": [
         "apk"
       ]
@@ -91,13 +91,19 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a": {
-      "hash": "a57bf34f187b1cad11aaa6db5b759d02",
+      "hash": "6b116a5db9ce5fd3151a2de6f36c6579",
       "kinds": [
         "apk"
       ]
     },
     "youtube-morphe-v21.40.166-arm64-v8a": {
       "hash": "4621cc9276c3bd4e075c0e73e79a5541",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitter-piko-v12.54.3-prod.01-arm64-v8a": {
+      "hash": "62994f09a058245ffa1ea453ab6ff4c7",
       "kinds": [
         "apk"
       ]
