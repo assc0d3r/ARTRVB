@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-30T16:06:56Z"
+    "publishedAt": "2026-12-30T20:06:33Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1630,12 +1630,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.118.0-dev.12.mpp",
+        "hxreborn/patches-1.118.1-dev.2.mpp",
         "mirbyte/patches-1.8.0-dev.1.mpp",
         "sahilwasgood/patches-1.3.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.0-dev.12",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1-dev.2",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.8.0-dev.1",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.3.0-dev.1"
       ],
@@ -1669,8 +1669,8 @@
         "Strip permissions",
         "Unlock chart features"
       ],
-      "originBuild": "260472",
-      "publishedAt": "2026-12-30T16:05:16Z"
+      "originBuild": "260473",
+      "publishedAt": "2026-12-30T20:05:12Z"
     },
     "gboard-glyphchemy-v18.6.3.1002251336-release-arm64-v8a-arm64-v8a.apk": {
       "name": "gboard-glyphchemy",
@@ -2221,10 +2221,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.118.0-dev.12.mpp"
+        "hxreborn/patches-1.118.1-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.0-dev.12"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1-dev.2"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2251,8 +2251,8 @@
         "Unlock split tunneling",
         "Warn when VPN disconnects"
       ],
-      "originBuild": "260472",
-      "publishedAt": "2026-12-30T16:05:16Z"
+      "originBuild": "260473",
+      "publishedAt": "2026-12-30T20:05:12Z"
     },
     "youtube-morphe-v21.40.166-arm64-v8a.apk": {
       "name": "youtube-morphe",
@@ -2428,6 +2428,81 @@
       ],
       "originBuild": "260470",
       "publishedAt": "2026-12-30T12:28:22Z"
+    },
+    "twitter-piko-v12.54.3-prod.01-arm64-v8a.apk": {
+      "name": "twitter-piko",
+      "version": "12.54.3-prod.01",
+      "appKey": "twitter",
+      "appName": "Twitter",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "piko",
+      "brandName": "Piko",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.twitter.android",
+      "patchSources": [
+        "crimera/patches-3.14.0-dev.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/crimera/piko/releases/tag/v3.14.0-dev.2"
+      ],
+      "appliedPatches": [
+        "NewX: Client-side bookmark folders",
+        "NewX: Crash logs",
+        "NewX: Custom font",
+        "NewX: Custom sharing domain",
+        "NewX: Customize drawer items",
+        "NewX: Customize inline actions",
+        "NewX: Customize media menu items",
+        "NewX: Customize navigation bar",
+        "NewX: Customize post menu items",
+        "NewX: Customize profile tabs",
+        "NewX: Customize timeline tabs",
+        "NewX: Disable auto-return to Home",
+        "NewX: Disable automatic timeline refresh",
+        "NewX: Disable blur effects",
+        "NewX: Disable video player scrolling",
+        "NewX: Enable quality-of-life feature flags",
+        "NewX: Feature switch overrides",
+        "NewX: Filter For You by topic",
+        "NewX: Filter posts by keyword",
+        "NewX: Gallery profile Photos tab",
+        "NewX: Hide AI-generated posts",
+        "NewX: Hide Discover more",
+        "NewX: Hide Spaces bar",
+        "NewX: Hide Videos for you",
+        "NewX: Hide compose button",
+        "NewX: Hide new posts pill",
+        "NewX: Hide post author actions",
+        "NewX: Hide post reply bar",
+        "NewX: Hide posts by verified account type",
+        "NewX: Hide premium upsell",
+        "NewX: Hide profile Grok button",
+        "NewX: Hide timeline tabs bar",
+        "NewX: Hide who to follow",
+        "NewX: Inline download button",
+        "NewX: Native text selection menu",
+        "NewX: Open canonical URLs",
+        "NewX: Permanent share links",
+        "NewX: Redirect downloads to chosen folder",
+        "NewX: Remove ads",
+        "NewX: Remove share tracking parameters",
+        "NewX: Restore pinned home tab",
+        "NewX: Restore timeline position",
+        "NewX: Set default media tab",
+        "NewX: Set default profile post sorting",
+        "NewX: Set default reply sorting",
+        "NewX: Show poll results",
+        "NewX: Show sensitive media",
+        "NewX: Theme",
+        "NewX: Translator",
+        "NewX: Unlock color customization",
+        "NewX: Unlock downloads",
+        "Disable Play Store updates"
+      ],
+      "originBuild": "260473",
+      "publishedAt": "2026-12-30T20:05:12Z"
     }
   }
 }
