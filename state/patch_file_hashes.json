@@ -67,12 +67,12 @@
     "beta": {
       "ch.protonvpn.android": "ed155c10d246d60d941f0735c721f1a9",
       "com.tradingview.tradingviewapp": "1cae7c8a11f7c0a5c209beb99286b615",
-      "shared": "f1e1496d4b42b6bf7169869ef735d65a"
+      "shared": "78fe653e9355194ef62ac1fad1af9bfe"
     },
     "stable": {
-      "ch.protonvpn.android": "bc03d6ff0dc2fe2f0352e0c7114404a0",
-      "com.tradingview.tradingviewapp": "8a53aff49c1f7e39a3e29511c60d2c92",
-      "shared": "9578515ee9e8b1b1a58231aec996fa91"
+      "ch.protonvpn.android": "ed155c10d246d60d941f0735c721f1a9",
+      "com.tradingview.tradingviewapp": "1cae7c8a11f7c0a5c209beb99286b615",
+      "shared": "abba8ff787ef7ebf33111817fc488054"
     }
   },
   "ihatenodejs/aidans-patches": {
