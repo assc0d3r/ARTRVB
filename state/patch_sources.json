@@ -9,8 +9,8 @@
     "stable_date": "2026-12-12T12:07:30Z"
   },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.9.0-dev.7",
-    "beta_date": "2026-12-30T08:13:41Z",
+    "beta": "v2.9.0-dev.8",
+    "beta_date": "2026-12-31T11:40:05Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -95,8 +95,8 @@
     "blocked": false,
     "host": "github",
     "repo": "assc0d3r/GLYPHCHEMY",
-    "stable": "v2.0.2",
-    "stable_date": "2026-12-31T05:53:03Z"
+    "stable": "v2.1.1",
+    "stable_date": "2026-12-31T09:17:43Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
@@ -117,8 +117,8 @@
     "stable_date": "2026-12-31T03:28:10Z"
   },
   "crimera/piko": {
-    "beta": "v3.14.0-dev.2",
-    "beta_date": "2026-12-30T18:32:56Z",
+    "beta": "v3.14.0-dev.3",
+    "beta_date": "2026-12-31T09:02:30Z",
     "blocked": false,
     "host": "github",
     "repo": "crimera/piko",
@@ -153,8 +153,8 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.118.1-dev.3",
-    "beta_date": "2026-12-30T23:27:05Z",
+    "beta": "v1.119.0-dev.1",
+    "beta_date": "2026-12-31T11:48:24Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",

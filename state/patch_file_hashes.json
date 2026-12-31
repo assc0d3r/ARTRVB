@@ -12,8 +12,8 @@
   "assc0d3r/glyphchemy": {
     "beta": {},
     "stable": {
-      "com.google.android.inputmethod.latin": "26ccddc0eb29e75db3d30f91aafd247a",
-      "shared": "1854b0b2d6b9e6978f0c55d5f66df709"
+      "com.google.android.inputmethod.latin": "704a47ce6ab073081670f0b5632c1d06",
+      "shared": "4e7151239c1a75d857d5473a4e926d95"
     }
   },
   "bearinmindcat/morphe-patches": {
@@ -36,7 +36,7 @@
   "crimera/piko": {
     "beta": {
       "com.twitter.android": "8314c27c7f849c34c952388e6de809fb",
-      "shared": "50118ec002b9a5782e8881c61cee0afd"
+      "shared": "a492be015af9043b52af207b8ddb74e0"
     },
     "stable": {
       "com.twitter.android": "3b81f874b7c900c90867fc1b8c0bc24e",
@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "ed155c10d246d60d941f0735c721f1a9",
-      "com.tradingview.tradingviewapp": "1cae7c8a11f7c0a5c209beb99286b615",
-      "shared": "78fe653e9355194ef62ac1fad1af9bfe"
+      "ch.protonvpn.android": "3cd8a4f4d563299a1c16af855e19a639",
+      "com.tradingview.tradingviewapp": "d1be8f43fa3c4dc96919a894b72e336c",
+      "shared": "957dbc8d68e8837764355b963beae342"
     },
     "stable": {
       "ch.protonvpn.android": "ed155c10d246d60d941f0735c721f1a9",
@@ -111,9 +111,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.youtube": "2e55e2da53fc525e1b9861a5efb4f404",
-      "com.reddit.frontpage": "c31d3805edc2e8ee230b6d5f261d7a63",
-      "shared": "5b19806e4f7b9d082c57e7bf99854c07"
+      "com.google.android.youtube": "2d5bb797408fc8418a3e742664af777e",
+      "com.reddit.frontpage": "7bb8dffd62b50507826bb3889fa2a57e",
+      "shared": "28149d1fce3b5b3fa2b37b73ddc0eab7"
     },
     "stable": {
       "com.google.android.youtube": "8a9809b083985909193e3bfa8345d81d",
