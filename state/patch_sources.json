@@ -95,8 +95,8 @@
     "blocked": false,
     "host": "github",
     "repo": "assc0d3r/GLYPHCHEMY",
-    "stable": "v2.0.0",
-    "stable_date": "2026-12-29T13:31:50Z"
+    "stable": "v2.0.2",
+    "stable_date": "2026-12-31T05:53:03Z"
   },
   "bearinmindcat/morphe-patches": {
     "beta": "",
@@ -108,13 +108,13 @@
     "stable_date": "2026-12-30T17:32:30Z"
   },
   "browzomje/browzomje-patches": {
-    "beta": "v1.21.4-dev.5",
-    "beta_date": "2026-12-01T02:18:59Z",
+    "beta": "v1.24.0-dev.3",
+    "beta_date": "2026-12-31T03:22:15Z",
     "blocked": false,
     "host": "github",
     "repo": "browzomje/browzomje-patches",
-    "stable": "v1.23.0",
-    "stable_date": "2026-12-09T16:55:39Z"
+    "stable": "v1.24.0",
+    "stable_date": "2026-12-31T03:28:10Z"
   },
   "crimera/piko": {
     "beta": "v3.14.0-dev.2",

@@ -12,8 +12,8 @@
   "assc0d3r/glyphchemy": {
     "beta": {},
     "stable": {
-      "com.google.android.inputmethod.latin": "487710bbde1cd2eb2aa8f36ff9f0d9b7",
-      "shared": "d8fcc12f8eeaa464e73185b3ed6d98cf"
+      "com.google.android.inputmethod.latin": "26ccddc0eb29e75db3d30f91aafd247a",
+      "shared": "1854b0b2d6b9e6978f0c55d5f66df709"
     }
   },
   "bearinmindcat/morphe-patches": {
@@ -25,11 +25,11 @@
   },
   "browzomje/browzomje-patches": {
     "beta": {
-      "com.pinterest": "ecc98c02bf69d909d83f89110ede1e9d",
+      "com.pinterest": "e2b8b51bd026628fe5beb9f5e4aa5156",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     },
     "stable": {
-      "com.pinterest": "6cbf2f5942bdd6c7ccff4cae61b8dff6",
+      "com.pinterest": "ffb263016e8448f88411d7a044444218",
       "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
     }
   },
