@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-30T20:09:37Z"
+    "publishedAt": "2026-12-31T01:06:08Z"
   },
   "files": {
     "pinterest-browzomje-v14.39.0-arm64-v8a.apk": {
@@ -2046,12 +2046,12 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.118.0.mpp",
+        "hxreborn/patches-1.118.1.mpp",
         "mirbyte/patches-1.8.0.mpp",
         "sahilwasgood/patches-1.6.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.0",
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1",
         "https://github.com/mirbyte/morphe-patches/releases/tag/v1.8.0",
         "https://github.com/sahilwasgood/patches/releases/tag/v1.6.1"
       ],
@@ -2090,8 +2090,8 @@
         "Unlock multi-chart layouts",
         "Watchlist Cloud Sync & Manager"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-30T20:09:15Z"
+      "originBuild": "260475",
+      "publishedAt": "2026-12-31T01:05:26Z"
     },
     "nova-launcher-mightymich-v89700-arm64-v8a.apk": {
       "name": "nova-launcher-mightymich",
@@ -4025,10 +4025,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.118.0.mpp"
+        "hxreborn/patches-1.118.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -4055,8 +4055,8 @@
         "Unlock split tunneling",
         "Warn when VPN disconnects"
       ],
-      "originBuild": "260474",
-      "publishedAt": "2026-12-30T20:09:15Z"
+      "originBuild": "260475",
+      "publishedAt": "2026-12-31T01:05:26Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
