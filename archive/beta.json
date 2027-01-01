@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-31T22:11:30Z"
+    "publishedAt": "2027-01-01T13:22:31Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2152,10 +2152,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.119.0-dev.3.mpp"
+        "hxreborn/patches-1.119.0-dev.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.119.0-dev.3"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.119.0-dev.4"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -2173,6 +2173,7 @@
         "Reconnect when stuck",
         "Remove server change delay",
         "Show free server locations",
+        "Sort servers by latency",
         "Split tunneling rules",
         "Unlock LAN connections",
         "Unlock NetShield",
@@ -2182,8 +2183,8 @@
         "Unlock split tunneling",
         "Warn when VPN disconnects"
       ],
-      "originBuild": "260478",
-      "publishedAt": "2026-12-31T22:10:45Z"
+      "originBuild": "270001",
+      "publishedAt": "2027-01-01T13:22:04Z"
     },
     "youtube-morphe-v21.40.166-arm64-v8a.apk": {
       "name": "youtube-morphe",
