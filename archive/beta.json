@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2027-01-01T13:22:31Z"
+    "publishedAt": "2027-01-01T16:41:24Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -1077,10 +1077,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.7.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -1099,6 +1099,8 @@
         "Custom font",
         "Customize navigation bar",
         "Customize post layout",
+        "Customize search bar",
+        "Customize shapes and text",
         "Default video quality",
         "Disable bottom bar auto-hide",
         "Disable home feed auto-refresh",
@@ -1121,7 +1123,6 @@
         "Full-screen reply",
         "Hide Answers preview",
         "Hide Ask button",
-        "Hide People also search for section",
         "Hide Related Posts section",
         "Hide Trending shelves",
         "Hide Videos for you shelf",
@@ -1139,6 +1140,7 @@
         "Hide pinned posts",
         "Hide post buttons",
         "Hide search bar logo",
+        "Hide search sections",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -1190,8 +1192,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260470",
-      "publishedAt": "2026-12-30T12:28:22Z"
+      "originBuild": "270002",
+      "publishedAt": "2027-01-01T16:40:31Z"
     },
     "sonyliv-android-tv-chiggi-v6.23.1-arm64-v8a.apk": {
       "name": "sonyliv-android-tv-chiggi",
@@ -2199,10 +2201,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.8.mpp"
+        "MorpheApp/patches-2.9.0-dev.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -2227,6 +2229,7 @@
         "Custom branding",
         "Custom font",
         "Custom player overlay opacity",
+        "Customize feed video menu order",
         "Daily video limit",
         "DeArrow",
         "Disable DRC audio",
@@ -2358,8 +2361,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260476",
-      "publishedAt": "2026-12-31T12:53:05Z"
+      "originBuild": "270002",
+      "publishedAt": "2027-01-01T16:40:31Z"
     },
     "twitter-piko-v12.54.3-prod.01-arm64-v8a.apk": {
       "name": "twitter-piko",
