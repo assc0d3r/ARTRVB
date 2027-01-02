@@ -107,6 +107,12 @@
       "kinds": [
         "apk"
       ]
+    },
+    "vesselfinder-heval-v6.8.0-arm64-v8a": {
+      "hash": "e93ee70a3ba9e84d9785b5ee91b62432",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "stable": {
