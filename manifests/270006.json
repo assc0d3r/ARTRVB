@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "270006",
+    "channel": "stable",
+    "publishedAt": "2027-01-02T01:20:27Z"
+  },
+  "files": {
+    "vesselfinder-heval-v6.8.0-arm64-v8a.apk": {
+      "name": "vesselfinder-heval",
+      "version": "6.8.0",
+      "appKey": "vesselfinder",
+      "appName": "VesselFinder",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval",
+      "brandName": "Heval",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.astrapaging.vff",
+      "patchSources": [
+        "heval99/patches-4.0.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0"
+      ],
+      "appliedPatches": [
+        "Disable ads",
+        "Disable license check",
+        "Disable telemetry"
+      ],
+      "originBuild": "270006",
+      "publishedAt": "2027-01-02T01:20:27Z"
+    }
+  }
+}
