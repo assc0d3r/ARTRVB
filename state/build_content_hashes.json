@@ -91,7 +91,7 @@
       ]
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm64-v8a": {
-      "hash": "ebe964f0b3535b3274622442b17a3215",
+      "hash": "2e4afe02e4eb783dae8ac737a60b6913",
       "kinds": [
         "apk"
       ]
@@ -110,6 +110,12 @@
     },
     "vesselfinder-heval-v6.8.0-arm64-v8a": {
       "hash": "e93ee70a3ba9e84d9785b5ee91b62432",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tradingview-tradingview-v1.20.89.0.1002655-arm64-v8a": {
+      "hash": "07143af0a103b7cf6d3f099a826cf9a5",
       "kinds": [
         "apk"
       ]
