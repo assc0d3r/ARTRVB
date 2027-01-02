@@ -361,6 +361,12 @@
       "kinds": [
         "apk"
       ]
+    },
+    "youtube-morphe-v21.40.166-arm64-v8a": {
+      "hash": "c7a5df86c1117c1a22a9dc3bc9794138",
+      "kinds": [
+        "apk"
+      ]
     }
   }
 }
