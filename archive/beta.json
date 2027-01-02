@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2027-01-01T20:43:24Z"
+    "publishedAt": "2027-01-02T01:18:19Z"
   },
   "files": {
     "reddit-morphe-v2026.24.0-arm64-v8a.apk": {
@@ -2438,6 +2438,32 @@
       ],
       "originBuild": "260476",
       "publishedAt": "2026-12-31T12:53:05Z"
+    },
+    "vesselfinder-heval-v6.8.0-arm64-v8a.apk": {
+      "name": "vesselfinder-heval",
+      "version": "6.8.0",
+      "appKey": "vesselfinder",
+      "appName": "VesselFinder",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval",
+      "brandName": "Heval",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.astrapaging.vff",
+      "patchSources": [
+        "heval99/patches-4.1.0-dev.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.1.0-dev.1"
+      ],
+      "appliedPatches": [
+        "Disable ads",
+        "Disable license check",
+        "Disable telemetry"
+      ],
+      "originBuild": "270005",
+      "publishedAt": "2027-01-02T01:17:54Z"
     }
   }
 }
