@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "bearinmindcat/morphe-patches",
-    "stable": "v2.11.1",
-    "stable_date": "2026-12-30T17:32:30Z"
+    "stable": "v2.12.0",
+    "stable_date": "2027-01-02T04:46:32Z"
   },
   "browzomje/browzomje-patches": {
     "beta": "v1.24.0-dev.3",
