@@ -65,9 +65,9 @@
   },
   "hxreborn/morphe-patches": {
     "beta": {
-      "ch.protonvpn.android": "b4c9cde2534f78c80becf691ace51803",
-      "com.tradingview.tradingviewapp": "e339482270f30460816f20c846eeba02",
-      "shared": "29461bf7d3e1ec9dfdb8477966c01c69"
+      "ch.protonvpn.android": "4938c27a4922c6d530105c66e28143eb",
+      "com.tradingview.tradingviewapp": "142550f5e51876475be3f7c59a2b5970",
+      "shared": "16f5a76f214c6bb93e32b4d11676b444"
     },
     "stable": {
       "ch.protonvpn.android": "b4c9cde2534f78c80becf691ace51803",
@@ -77,8 +77,8 @@
   },
   "ihatenodejs/aidans-patches": {
     "beta": {
-      "com.adobe.scan.android": "59ffe8c49c598a926bef1f11ff3480d2",
-      "shared": "dae224875cfcaa6ad090ea9f367cdc06"
+      "com.adobe.scan.android": "9c6481401aa7a10f38e96068d8f9f80f",
+      "shared": "3eadf4e862c5dea3df24c99ff13fbddc"
     },
     "stable": {
       "com.adobe.scan.android": "9faf261f994a320a1383ef502720d825",
