@@ -153,8 +153,8 @@
     "stable_date": ""
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.120.0-dev.3",
-    "beta_date": "2027-01-02T14:36:19Z",
+    "beta": "v1.120.0-dev.5",
+    "beta_date": "2027-01-02T16:37:49Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
@@ -162,8 +162,8 @@
     "stable_date": "2027-01-01T20:54:29Z"
   },
   "ihatenodejs/aidans-patches": {
-    "beta": "v1.11.0-dev.3",
-    "beta_date": "2027-01-02T13:12:33Z",
+    "beta": "v1.11.0-dev.4",
+    "beta_date": "2027-01-02T15:44:52Z",
     "blocked": false,
     "host": "github",
     "repo": "ihatenodejs/aidans-patches",
