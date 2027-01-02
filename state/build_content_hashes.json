@@ -1,11 +1,5 @@
 {
   "beta": {
-    "youtube-morphe-v21.30.216-arm64-v8a": {
-      "hash": "6a9253ce7785cecb7ec669fd0d77573b",
-      "kinds": [
-        "apk"
-      ]
-    },
     "google-photos-akashsriram-v8.0.0.1011730683-arm64-v8a": {
       "hash": "e2782f39b008f5daebedf56234d76801",
       "kinds": [
@@ -130,12 +124,6 @@
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a": {
       "hash": "c07b8666693a5ca9c010ffe5e674d25e",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "youtube-morphe-v21.30.216-arm64-v8a": {
-      "hash": "fccf3f143faeb8c592550285ee4d8bea",
       "kinds": [
         "apk"
       ]
